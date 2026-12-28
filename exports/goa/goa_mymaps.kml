@@ -1,0 +1,831 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Goa - Affiliated Colleges</name>
+    <Folder>
+      <name>Goa University, Goa</name>
+      <Placemark>
+        <name>AGNEL INSTITUTE OF TECHNOLOGY AND DESIGN</name>
+        <description>AISHE: C-46329
+University: Goa University, Goa
+Management: Private Un-Aided
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.aitdgoa.edu.in
+Source: photon (1)</description>
+        <Point><coordinates>73.7948836,15.5946557,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>ALL INDIA INSTITUTE OF AYURVEDA</name>
+        <description>AISHE: C-68553
+University: Goa University, Goa
+Management: Central Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: aiiagoa.org
+Source: photon (0.45)</description>
+        <Point><coordinates>73.834589,15.6884941,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Carmel College of Arts Science &amp; Commerce for Women</name>
+        <description>AISHE: C-33103
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.carmelcollegegoa.org
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>DNYANVARDHINI DIVYANG TRAINING COLLEGE</name>
+        <description>AISHE: C-65490
+University: Goa University, Goa
+Management: State Government
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: ddtc.co.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>DON BOSCO COLLEGE OF ENGINEERING</name>
+        <description>AISHE: C-46324
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.dbcegoa.ac.in
+Source: photon (1)</description>
+        <Point><coordinates>73.9696007,15.2921682,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dempo Charities Trust Dhempe College of Arts &amp; Science Miramar</name>
+        <description>AISHE: C-30842
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.dhempecollege.edu.in
+Source: photon (0.15)</description>
+        <Point><coordinates>73.8273632,15.4910309,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Devi Sharvani Education Societys V.M. Salgaocar College of Law Miramar Panaji</name>
+        <description>AISHE: C-30825
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.vmslaw.edu.in
+Source: photon (0.397)</description>
+        <Point><coordinates>73.8108656,15.4826557,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dnyan Prabodhini Mandals SHREE MALLIKARJUN &amp; Shri. Chetan Manju Desai College</name>
+        <description>AISHE: C-30865
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://www.shreemallikarjuncollege.ac.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dnyanprassarak Mandal's College and Research Centre</name>
+        <description>AISHE: C-30843
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: dmscollege.ac.in
+Source: photon (1)</description>
+        <Point><coordinates>73.796976,15.5973637,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Fr. Agnel College of Arts &amp; Commerce Pilar</name>
+        <description>AISHE: C-30863
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.fragnelcollege.edu.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9967006,15.6038925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOA COLLEGE OF AGRICULTURE</name>
+        <description>AISHE: C-68552
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://goacollegeofagriculture.edu.in/
+Source: photon (0.45)</description>
+        <Point><coordinates>73.9169783,15.4932616,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOA COLLEGE OF ENGINEERING (GOVERNMENT OF GOA)</name>
+        <description>AISHE: C-30821
+University: Goa University, Goa
+Management: State Government
+District: South Goa, Goa
+NIRF: #89 (Pharmacy)
+NAAC: N/A
+Website: www.gec.ac.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.9804854,15.4202821,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOA COLLEGE OF HOSPITALITY AND CULINARY EDUCATION</name>
+        <description>AISHE: C-46325
+University: Goa University, Goa
+Management: Private Un-Aided
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.goahospitalitycollege.com
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9967006,15.6038925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOA COLLEGE OF NATUROPATHY AND YOGIC SCIENCE</name>
+        <description>AISHE: C-70326
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://gcpnygoa.com/
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9967006,15.6038925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOA COLLEGE OF PHYSIOTHERAPY</name>
+        <description>AISHE: C-76334
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://gcpnygoa.com/
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8167243,15.5900562,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa College of Architecture Altinho Panaji</name>
+        <description>AISHE: C-30832
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: gcarch.goa.gov.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8273465,15.4846866,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa College of Art Altinho Panaji</name>
+        <description>AISHE: C-30835
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.goacollegeofart.com
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8252157,15.4837534,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa College of Home Science Campal Panaji</name>
+        <description>AISHE: C-30824
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.goahomescience.gov.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8169183,15.4882015,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa College of Music Altinho Panaji</name>
+        <description>AISHE: C-30869
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://www.facebook.com/profile.php?id=100057567694763
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8271335,15.4853781,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa College of Pharmacy Panaji</name>
+        <description>AISHE: C-30858
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gcp.goa.gov.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8219331,15.4951342,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa Dental College &amp; Hospital Bambolim</name>
+        <description>AISHE: C-30817
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gdch.goa.gov.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.85623,15.465729,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa Medical College Bambolim</name>
+        <description>AISHE: C-30851
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gmc.goa.gov.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8583781,15.4637689,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa Salesian Societys Don Bosco College Panaji</name>
+        <description>AISHE: C-30823
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.donboscogoa.ac.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8212584,15.496816,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa Vidyaprasarak Mandal's Dr. Dada Vaidya College of Education</name>
+        <description>AISHE: C-35084
+University: Goa University, Goa
+Management: University
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: http://www.gvmcollege.com
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goa Vidyaprasarak Mandals Gopal Govind Poy Raiturcar College of Commerce and Economics Farmagudi Ponda</name>
+        <description>AISHE: C-30818
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gvmcommercecollege.ac.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.992971,15.4067623,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government of Goas Autonomous College of Multidisciplinary Studies and Research</name>
+        <description>AISHE: C-30848
+University: Goa University, Goa
+Management: State Government
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gccem.ac.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.College of Arts Science &amp; Commerce Khandola</name>
+        <description>AISHE: C-35081
+University: Goa University, Goa
+Management: State Government
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.khandolacollege.edu.in
+Source: photon (0.15)</description>
+        <Point><coordinates>74.0173535,15.5591254,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.College of Arts Science &amp; Commerce Quepem</name>
+        <description>AISHE: C-30845
+University: Goa University, Goa
+Management: State Government
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://gcq.ac.in
+Source: photon (0.15)</description>
+        <Point><coordinates>74.0173535,15.5591254,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.College of Arts Science &amp; Commerce Sanquelim</name>
+        <description>AISHE: C-30847
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gcascs.ac.in
+Source: photon (0.15)</description>
+        <Point><coordinates>74.077866,15.2248827,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>HARMAL PANCHAKROSHI SHIKSHAN MANDALS COLLEGE OF NURSING</name>
+        <description>AISHE: C-70729
+University: Goa University, Goa
+Management: Private Un-Aided
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://hpsmcollegeofnursing.com/
+Source: photon (0.45)</description>
+        <Point><coordinates>74.0043756,15.4049816,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Harmal Panchakroshi Shikshan Mandals Ganpat Parsekar College of Education</name>
+        <description>AISHE: C-58207
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gpcoe.edu.in
+Source: photon (1)</description>
+        <Point><coordinates>73.7228154,15.6951989,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Institute of Nursing Education Bambolim</name>
+        <description>AISHE: C-30836
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.principal-ine.goa@nic.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8645732,15.454662,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Institute of Psychiatry &amp; Human Behaviour Bambolim</name>
+        <description>AISHE: C-30855
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.iphb.goa.gov.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8608604,15.4525233,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>JD SCHOOL OF DESIGN</name>
+        <description>AISHE: C-65489
+University: Goa University, Goa
+Management: Private Un-Aided
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://www.jdinstitute.edu.in
+Source: photon (0.15)</description>
+        <Point><coordinates>73.789906,15.597616,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KAMAXI COLLEGE OF CULINARY ARTS</name>
+        <description>AISHE: C-65884
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.kamaxicollege.edu.in
+Source: photon (0.15)</description>
+        <Point><coordinates>73.9649649,15.2553499,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kala Academy Goa's College of Theatre Arts</name>
+        <description>AISHE: C-60881
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://kagcta.ac.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Murgaon Education Society's Vasant Joshi College of Arts &amp; Commerce</name>
+        <description>AISHE: C-30864
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: mescollege.edu.in
+Source: photon (0.15)</description>
+        <Point><coordinates>74.0173535,15.5591254,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>National Institute of Hydrography</name>
+        <description>AISHE: C-30849
+University: Goa University, Goa
+Management: Central Government
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.indiannavy.gov.in
+Source: photon (0.417)</description>
+        <Point><coordinates>73.80193,15.4602066,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nirmala Institute of Education Altinho Panaji</name>
+        <description>AISHE: C-30850
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.nirmalainstitute.org
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8229608,15.4917999,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PADMINI COLLEGE OF PHARMACY</name>
+        <description>AISHE: C-75563
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://pcpgoa.co.in/
+Source: photon (0.417)</description>
+        <Point><coordinates>73.8219331,15.4951342,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Padre Conceicao College of Engineering Agnel Ashram Verna</name>
+        <description>AISHE: C-30819
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.pccegoa.edu.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ponda Education Society's Rajaram and Tarabai Bandekar College of Pharmacy</name>
+        <description>AISHE: C-35083
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.pespharma.com
+Source: photon (0.45)</description>
+        <Point><coordinates>73.9881978,15.4151754,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ponda Education Society's Ravi S Naik College of Arts &amp; Science</name>
+        <description>AISHE: C-30860
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: pesrsncollege.edu.in
+Source: photon (0.309)</description>
+        <Point><coordinates>73.9890131,15.4136654,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ponda Education Societys College of Education Farmagudi Ponda</name>
+        <description>AISHE: C-30868
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.pescoe.com
+Source: photon (0.45)</description>
+        <Point><coordinates>73.99353,15.4071193,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>RAMANATA CRISNA PAI RAIKAR SCHOOL OF AGRICULTURE</name>
+        <description>AISHE: C-63889
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.rcpragrischool.org
+Source: photon (0.45)</description>
+        <Point><coordinates>74.02011,15.480233,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rosary College of Commerce &amp; Arts Navelim</name>
+        <description>AISHE: C-30852
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.rosarycollege.ac.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.9649649,15.2553499,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SANT SOHIROBANATH AMBIYE GOVERNMENT COLLEGE AND RESEARCH CENTRE</name>
+        <description>AISHE: C-30862
+University: Goa University, Goa
+Management: State Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: ssagcpernem.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9967006,15.6038925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SHREE SATERI PISSANI EDUCATION SOCEITY'S SHRI GOPAL GAONKAR MEMORIAL GOA MULTI FACULTY COLLEGE</name>
+        <description>AISHE: C-49982
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gmfc.ac.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SHRI BHUMIKA NURSING COLLEGE</name>
+        <description>AISHE: C-70325
+University: Goa University, Goa
+Management: Private Un-Aided
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.shribhumikanursingcollegeparye.com
+Source: photon (0.333)</description>
+        <Point><coordinates>73.727867,15.6860212,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SWAMI BRAHMANAND MAHAVIDYALAYA</name>
+        <description>AISHE: C-64489
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://www.brahmanandmahavidyalaya.in/
+Source: photon (0.333)</description>
+        <Point><coordinates>73.90167,15.327827,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SWAMI VIVEKANAND VIDYA PRASARAK MANDALS COLLEGE OF COMMERCE,</name>
+        <description>AISHE: C-46327
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.svvmcollege.com
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Saraswat Education Societys Sridora Caculo College of Commerce &amp; Management Studies</name>
+        <description>AISHE: C-30834
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.caculocollege.ac.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9967006,15.6038925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shivgram Education Societys Shri Kamaxidevi Homoeopathic Medical College &amp; Hospital Shiroda</name>
+        <description>AISHE: C-30856
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.homoeopathycollegegoa.org
+Source: photon (0.45)</description>
+        <Point><coordinates>74.029314,15.319883,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shree Bharateeya Sanskriti Prabodhinis Gomantak Ayurveda Mahavidyalaya &amp; Research Centre Shiroda</name>
+        <description>AISHE: C-30874
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.gamrc.org
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shree Rayeshwar Institute of Engineering &amp; Information Technology Shiroda</name>
+        <description>AISHE: C-44947
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.ritgoa.com
+Source: photon (0.45)</description>
+        <Point><coordinates>74.020617,15.321318,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Srinivassa Sinai Dempo College (Autonomous)</name>
+        <description>AISHE: C-30828
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.dempocollege.edu.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8614843,15.4705527,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Joseph Vaz College</name>
+        <description>AISHE: C-59784
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.stjosephvazcollege.in
+Source: photon (1)</description>
+        <Point><coordinates>73.907286,15.3963667,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Xavier's College</name>
+        <description>AISHE: C-30875
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.xavierscollegegoa.ac.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8071703,15.5994232,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>The Cuncolim Educational Societys College of Arts &amp; Commerce Cuncolim</name>
+        <description>AISHE: C-30867
+University: Goa University, Goa
+Management: Local Body
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://cescollege.ac.in/
+Source: photon (0.15)</description>
+        <Point><coordinates>73.9649649,15.2553499,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>V M SALGAOCAR INSTITUTE OF INTERNATIONAL HOSPITALITY EDUCATION</name>
+        <description>AISHE: C-50710
+University: Goa University, Goa
+Management: Private Un-Aided
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.vmsiihe.edu.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.9643789,15.3072332,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VIDYA PRABODHINI COLLEGE OF COMMERCE, EDUCATION, COMPUTER AND MANAGEMENT</name>
+        <description>AISHE: C-46328
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://vidyaprabodhinicollege.edu.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9967006,15.6038925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VIKAS PARISHAD MANDRE COLLEGE OF COMMERCE AND ECONOMICS</name>
+        <description>AISHE: C-46326
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.mandrecollege.ac.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.8614843,15.4705527,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vidya Vikas Mandals Govind Ramnath Kare College of Law Margao</name>
+        <description>AISHE: C-30838
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.grkarelaw.edu.in
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9937035,15.3376121,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vidya Vikas Mandals Shree Damodar College of Commerce &amp; Economics Margao</name>
+        <description>AISHE: C-30846
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: South Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.damodarcollege.edu.in
+Source: photon (0.45)</description>
+        <Point><coordinates>73.9517088,15.2741975,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vrundavan Institute of Nursing Education &amp; College of Nursing Colvale Bardez</name>
+        <description>AISHE: C-30872
+University: Goa University, Goa
+Management: Private Un-Aided
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.vrundavaninstituteofnursing.com
+Source: district_centroid (0.35)</description>
+        <Point><coordinates>73.9967006,15.6038925,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Zanyte Brothers Educational Foundations Narayan Zantye College of Commerce</name>
+        <description>AISHE: C-30873
+University: Goa University, Goa
+Management: Private Aided (Government Aided)
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.zantyecollege.ac.in
+Source: photon (1)</description>
+        <Point><coordinates>73.9657563,15.5833435,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>SMT. NATHIBAI DAMODAR THACKERSEY WOMEN'S UNIVERSITY, MUMBAI</name>
+      <Placemark>
+        <name>Pragati Women's College of Education</name>
+        <description>AISHE: C-44330
+University: SMT. NATHIBAI DAMODAR THACKERSEY WOMEN'S UNIVERSITY, MUMBAI
+Management: Private Un-Aided
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: www.pragatiwomencollege.com
+Source: photon (0.15)</description>
+        <Point><coordinates>73.7228154,15.6951989,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>University of Mumbai</name>
+      <Placemark>
+        <name>NAVAL WAR COLLEGE</name>
+        <description>AISHE: C-75374
+University: University of Mumbai
+Management: Central Government
+District: North Goa, Goa
+NIRF: N/A
+NAAC: N/A
+Website: https://indiannavy.gov.in/content/naval-war-college
+Source: photon (0.15)</description>
+        <Point><coordinates>73.8583781,15.4637689,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -1,0 +1,846 @@
+aishe_code,clean_name,state,district,pincode,university_name,lat,lng,geocode_source,confidence,dist_from_centroid_km,nirf_rank,naac_grade,hil_priority,triage_bucket
+C-1331,M S Ramaiah Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0310597,77.5654523,photon,1,9.581,31,,1,VERIFIED
+C-20934,Jain College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9496369,77.5769836,nominatim,1,2.908,73,,1,VERIFIED
+C-17514,Government College,Karnataka,Hassan,,Hassan University,13.010368,76.1208049,photon,1,6.22,35,,1,VERIFIED
+C-1263,National Institute of Engineering,Karnataka,Mysuru,,"Visvesvaraya Technological University, Belagavi",12.2839716,76.6415174,photon,1,2.797,17,,1,VERIFIED
+C-40067,Mysore Medical College,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.31617,76.649265,photon,1,1.39,37,,1,VERIFIED
+C-51697,MYSORE SCHOOL OF ARCHITECTURE,Karnataka,Mysuru,,"Visvesvaraya Technological University, Belagavi",12.267265,76.6058454,photon,1,6.835,27,,1,VERIFIED
+C-10007,BASAVESHWARA SCIENCE COLLEGE BAGALKOT,Karnataka,Bagalkote,,BAGALKOT UNIVERSITY,16.1723183,75.6590487,manual,1,14.973,,,3,VERIFIED
+C-10030,"B.V.V.Sangha's BASAVESHWAR COMMERCE, COLLEGE",Karnataka,Bagalkote,,BAGALKOT UNIVERSITY,13.0047575,77.5504334,manual,1,421.746,,,3,VERIFIED
+C-40167,BVV Sangha’s Ayurvedic Medical College,Karnataka,Bagalkote,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.9140286,75.677313,photon,1,42.837,,,3,VERIFIED
+C-40219,Sajjalashree Institute of Nursing Science,Karnataka,Bagalkote,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.1143913,77.6089399,manual,1,414.463,,,3,VERIFIED
+C-40338,BVV Sangha’s S. Nijalingappa Medical College,Karnataka,Bagalkote,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.1660623,75.672718,photon,1,16.312,,,3,VERIFIED
+C-40466,SDM Trust Ayurvedic Medical College,Karnataka,Bagalkote,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.9140286,75.677313,photon,1,42.837,,,3,VERIFIED
+C-65481,AJUMAN REFAHE AAM ANJUMAN DEGREE COLLEGE NAVANAGAR BAGALKOT,Karnataka,Bagalkote,,BAGALKOT UNIVERSITY,16.1592,75.65583,manual,1,16.117,,,3,VERIFIED
+C-75183,ASHOK BHEEMAPPA NAYAK DEGREE COLLEGE,Karnataka,Bagalkote,,BAGALKOT UNIVERSITY,16.33354,75.28305,manual,1,33.274,,,3,VERIFIED
+C-9907,BVV SANGH INST. OF MANAGEMENT STUDIES,Karnataka,Bagalkote,,BAGALKOT UNIVERSITY,16.1756049,75.6586295,photon,1,14.631,,,3,VERIFIED
+C-40520,Government Dental College,Karnataka,Ballari,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.158105,76.8933417,photon,1,23.155,,,3,VERIFIED
+C-54006,SHREE MEDHA DEGREE COLLEGE,Karnataka,Ballari,,"Vijayanagara Sri Krishnadevaraya University, Bellary",15.1435719,76.9184176,photon,1,25.789,,,3,VERIFIED
+C-8552,VIJAYANAGAR COLLEGE,Karnataka,Ballari,,"Vijayanagara Sri Krishnadevaraya University, Bellary",15.1568563,76.8895105,photon,1,23.119,,,3,VERIFIED
+C-8575,Veerashaiva College,Karnataka,Ballari,,"Vijayanagara Sri Krishnadevaraya University, Bellary",15.1542432,76.891288,photon,1,23.461,,,3,VERIFIED
+C-1321,S G Balekundri Institute of Technology,Karnataka,Belagavi,,"Visvesvaraya Technological University, Belagavi",15.8806682,74.5186038,photon,1,50.223,,,3,VERIFIED
+C-1357,Maratha Mandal Engineering College,Karnataka,Belagavi,,"Visvesvaraya Technological University, Belagavi",15.8756168,74.5164404,photon,1,50.752,,,3,VERIFIED
+C-1423,Angadi Institute of Technology & Mgmt,Karnataka,Belagavi,,"Visvesvaraya Technological University, Belagavi",15.8459912,74.4744894,photon,1,56.315,,,3,VERIFIED
+C-1439,Gogte Institute of Technology,Karnataka,Belagavi,,"Visvesvaraya Technological University, Belagavi",15.8152708,74.4874436,photon,1,57.448,,,3,VERIFIED
+C-40592,Belgaum Institute of Medical Sciences,Karnataka,Belagavi,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.8708398,74.5109548,photon,1,51.542,,,3,VERIFIED
+C-9775,Raja Lakhamgouda Law College,Karnataka,Belagavi,,"Karnataka State Law University, Hubli",15.8335516,74.5094531,photon,1,54.337,,,3,VERIFIED
+C-1389,Rajiv Gandhi Institute of Technology,Karnataka,Bengaluru Rural,,"Visvesvaraya Technological University, Belagavi",13.0332655,77.5979698,photon,1,32.541,,,3,VERIFIED
+C-20626,Govt. First Grade College,Karnataka,Bengaluru Rural,562110,BENGALURU NORTH UNIVERSITY,13.0457333,77.5192112,photon,1,24.702,,,3,VERIFIED
+C-57152,SRI KONGADIYAPPA COLLEGE OF EDUCATION,Karnataka,Bengaluru Rural,,BENGALURU NORTH UNIVERSITY,13.2887728,77.530918,photon,1,23.839,,,3,VERIFIED
+C-1253,Global Academy of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9272239,77.5262876,nominatim,1,3.354,,,3,VERIFIED
+C-1255,Jnana Vikas Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.7995125,77.3946448,photon,1,23.471,,,3,VERIFIED
+C-1258,Don Bosco Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.8822649,77.4449417,photon,1,13.456,,,3,VERIFIED
+C-1260,Bangalore College of Engineering & Tech,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.8132595,77.710186,photon,1,22.769,,,3,VERIFIED
+C-1262,BMS College of Engineering,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.941559,77.5659889,photon,1,1.767,,,3,VERIFIED
+C-1276,K N S Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0884659,77.6371081,photon,1,18.403,,,3,VERIFIED
+C-1291,Dr. Ambedkar Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9645978,77.5065863,photon,1,5.17,,,3,VERIFIED
+C-1319,Acharya Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0857201,77.4818554,photon,1,17.203,,,3,VERIFIED
+C-1327,Sir M Visvesvaraya Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.1510057,77.6099657,photon,1,23.675,,,3,VERIFIED
+C-1332,R N S Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9006694,77.5178581,photon,1,6.165,,,3,VERIFIED
+C-1352,Nitte Meenakshi Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.1288782,77.5872496,nominatim,1,20.707,,,3,VERIFIED
+C-1359,Sapthagiri College of Engineering,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0674701,77.5043645,nominatim,1,14.382,,,3,VERIFIED
+C-1371,New Horizon College of Engineering,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9343108,77.6925122,nominatim,1,15.459,,,3,VERIFIED
+C-1377,The Oxford College of Engineering,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9020523,77.631261,nominatim,1,10.044,,,3,VERIFIED
+C-1378,R R Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0710077,77.5107201,nominatim,1,14.533,,,3,VERIFIED
+C-1383,East Point College of Engg,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0500005,77.7163341,nominatim,1,21.369,,,3,VERIFIED
+C-1395,H K B K College of Engineering,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.036045,77.6201041,nominatim,1,12.529,,,3,VERIFIED
+C-1398,B N M Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9220573,77.5669083,nominatim,1,3.223,,,3,VERIFIED
+C-1406,C M R Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9666543,77.7116234,nominatim,1,17.621,,,3,VERIFIED
+C-1410,J S S Academy of Technical Education,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9025783,77.5051451,nominatim,1,6.893,,,3,VERIFIED
+C-1414,Acharya's NRV School of Architecture,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0840667,77.4820909,nominatim,1,17.027,,,3,VERIFIED
+C-1416,Cambridge Institute of Technology,Karnataka,Bengaluru Urban,560036,"Visvesvaraya Technological University, Belagavi",13.0118325,77.7053377,nominatim,1,18.309,,,3,VERIFIED
+C-1424,Sambhram Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0895405,77.5458419,nominatim,1,15.951,,,3,VERIFIED
+C-1440,ACS College of Engineering,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.8910127,77.4654614,nominatim,1,11.059,,,3,VERIFIED
+C-20595,Government First Grade College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0090376,77.5698072,nominatim,1,7.302,,,3,VERIFIED
+C-20596,VIVEKANANDA DEGREE COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0090144,77.5548088,nominatim,1,7.006,,,3,VERIFIED
+C-20601,Seshadripuram First Grade College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0998329,77.5879726,nominatim,1,17.567,,,3,VERIFIED
+C-20627,Noble Evening College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9107379,77.5793932,nominatim,1,5.039,,,3,VERIFIED
+C-20634,BALDWIN WOMEN'S METHODIST COLLEGE,Karnataka,Bengaluru Urban,560025,BENGALURU CITY UNIVERSITY,12.9650363,77.600442,nominatim,1,5.817,,,3,VERIFIED
+C-20644,United Mission Degree College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.964179,77.5873348,nominatim,1,4.478,,,3,VERIFIED
+C-20653,Kristu Jayanti College,Karnataka,Bengaluru Urban,560077,BENGALURU NORTH UNIVERSITY,13.0590376,77.642862,nominatim,1,16.06,,,3,VERIFIED
+C-20686,Presidency College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0506278,77.5980086,nominatim,1,12.711,,,3,VERIFIED
+C-20700,Bishop Cotton Academy of Professional management,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0994466,77.5867655,nominatim,1,17.495,,,3,VERIFIED
+C-20702,Hasnath College for Women,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9793318,77.6151279,nominatim,1,7.926,,,3,VERIFIED
+C-20710,Sri Sai College for Women,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9973953,77.5546151,nominatim,1,5.716,,,3,VERIFIED
+C-20739,New Horizon College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.005383,77.6607617,nominatim,1,13.653,,,3,VERIFIED
+C-20743,Mariyappa First Grade College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9983766,77.5584649,nominatim,1,5.872,,,3,VERIFIED
+C-20744,Bangalore City College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9533506,77.5700275,nominatim,1,2.274,,,3,VERIFIED
+C-20757,RV Institute of Management,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9223874,77.5927455,nominatim,1,5.297,,,3,VERIFIED
+C-20770,Rajajinagar First Grade College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9815956,77.5529529,nominatim,1,3.951,,,3,VERIFIED
+C-20774,Mount Carmel College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9932859,77.5878406,nominatim,1,6.629,,,3,VERIFIED
+C-20781,Lowry Adventist College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9994188,77.6769089,nominatim,1,14.934,,,3,VERIFIED
+C-20782,SURANA COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9364188,77.5782324,nominatim,1,3.206,,,3,VERIFIED
+C-20793,Vijaya College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.928024,77.5869376,nominatim,1,4.445,,,3,VERIFIED
+C-20817,The Oxford College of Hotel Management,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9096963,77.5808492,nominatim,1,5.228,,,3,VERIFIED
+C-20845,SJR Women College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9821957,77.5612946,nominatim,1,4.178,,,3,VERIFIED
+C-20854,Florida College of Education,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.0269256,77.6329391,nominatim,1,12.676,,,3,VERIFIED
+C-20861,Noble College,Karnataka,Bengaluru Urban,560078,BENGALURU CITY UNIVERSITY,12.9107379,77.5793932,nominatim,1,5.039,,,3,VERIFIED
+C-20865,SRUSHTI College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9692353,77.7006739,nominatim,1,16.487,,,3,VERIFIED
+C-20870,Brindavan College,Karnataka,Bengaluru Urban,560063,BENGALURU CITY UNIVERSITY,13.0439246,77.580082,nominatim,1,11.338,,,3,VERIFIED
+C-20897,Anupama College of Management and Science,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0066617,77.5449837,nominatim,1,6.753,,,3,VERIFIED
+C-20910,T. John College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.851061,77.5947135,nominatim,1,11.614,,,3,VERIFIED
+C-20931,Silicon City College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.0111707,77.7016691,nominatim,1,17.916,,,3,VERIFIED
+C-20956,ISBR College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.8434069,77.6638135,nominatim,1,16.784,,,3,VERIFIED
+C-20977,St. Claret College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0435812,77.5446984,nominatim,1,10.851,,,3,VERIFIED
+C-20986,ASC Degree College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9761551,77.5305492,nominatim,1,3.968,,,3,VERIFIED
+C-21004,K.L.E Society S. Nijalingappa College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9955829,77.5533759,nominatim,1,5.506,,,3,VERIFIED
+C-21021,Sri Aurobindo College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9990996,77.5502801,nominatim,1,5.887,,,3,VERIFIED
+C-21043,Seshadripuram College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0998329,77.5879726,nominatim,1,17.567,,,3,VERIFIED
+C-21084,GEAR B.Ed. College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9186883,77.6978976,nominatim,1,16.276,,,3,VERIFIED
+C-21096,B.T.L College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0506278,77.5980086,photon,1,12.711,,,3,VERIFIED
+C-21115,St.Josephs College of Commerce,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9699075,77.6075084,photon,1,6.73,,,3,VERIFIED
+C-21121,S.L.N College of Arts and Commerce,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9541058,77.5741524,photon,1,2.723,,,3,VERIFIED
+C-21127,Smt. Gangamma Hombegowda First Grade College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9479231,77.5965312,photon,1,5.005,,,3,VERIFIED
+C-21131,Sri Venkateshwara College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0726932,77.4376407,photon,1,18.633,,,3,VERIFIED
+C-21151,S.B. College of Management Studies,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0279929,77.633825,photon,1,12.828,,,3,VERIFIED
+C-21152,Hasnath College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9793318,77.6151279,photon,1,7.926,,,3,VERIFIED
+C-21155,East West College of Management,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.97713,77.4824667,photon,1,8.126,,,3,VERIFIED
+C-21163,THE NATIONAL COLLEGE,Karnataka,Bengaluru Urban,560070,"Bangalore University, Bangalore",12.9255075,77.5788375,photon,1,3.844,,,3,VERIFIED
+C-21171,Baldwin Methodist College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9615238,77.6063752,photon,1,6.304,,,3,VERIFIED
+C-21209,Govt. Arts College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9738939,77.5850362,photon,1,4.859,,,3,VERIFIED
+C-21222,G.T. Institute Management Studies & Research,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9895933,77.554684,photon,1,4.852,,,3,VERIFIED
+C-40072,Bangalore College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,1,3.243,,,3,VERIFIED
+C-40091,College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9646222,77.6108665,photon,1,6.868,,,3,VERIFIED
+C-40098,Government Ayurvedic Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9795051,77.5734767,photon,1,4.474,,,3,VERIFIED
+C-40160,Kidwai Memorial Inst. of Oncology,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9364252,77.5981658,photon,1,5.29,,,3,VERIFIED
+C-40178,Government Dental College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9636143,77.5758543,photon,1,3.374,,,3,VERIFIED
+C-40185,Sri Venkateshwara College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,1,18.633,,,3,VERIFIED
+C-40216,Sri Rajiv Gandhi College of Dental Sciences,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0339529,77.5975115,photon,1,11.017,,,3,VERIFIED
+C-40251,Karnataka College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,1,3.243,,,3,VERIFIED
+C-40271,East west College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.97713,77.4824667,photon,1,8.126,,,3,VERIFIED
+C-40304,Government College of Pharmacy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9610674,77.5903845,photon,1,4.641,,,3,VERIFIED
+C-40321,The Oxford Dental College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9001507,77.630134,photon,1,10.044,,,3,VERIFIED
+C-40326,Sri Sri Ayurvedic Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9650437,77.5435022,photon,1,2.229,,,3,VERIFIED
+C-40342,K L E Society’s Institute of Dental Sciences,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9441664,77.5969354,photon,1,5.05,,,3,VERIFIED
+C-40345,M.S Ramaiah Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0305486,77.5667364,photon,1,9.55,,,3,VERIFIED
+C-40387,Ranebennur Taluk Education Society's College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,1,3.243,,,3,VERIFIED
+C-40417,Bangalore Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9608798,77.5694699,photon,1,2.638,,,3,VERIFIED
+C-40442,R R College of Pharmacy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0736383,77.5109087,photon,1,14.807,,,3,VERIFIED
+C-40453,St. John's Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9306772,77.6194308,photon,1,7.678,,,3,VERIFIED
+C-40469,East West College of Pharmacy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9764149,77.4825255,photon,1,8.087,,,3,VERIFIED
+C-40483,Dr. B R Ambedkar Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0250774,77.6140174,photon,1,11.16,,,3,VERIFIED
+C-40499,Kempegowda Institute of Medical Sciences,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9564316,77.5741194,photon,1,2.814,,,3,VERIFIED
+C-40502,S.J.E.S. College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9646222,77.6108665,photon,1,6.868,,,3,VERIFIED
+C-40527,Jayadeva Inst. of Cardiology,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9180569,77.5991875,photon,1,6.143,,,3,VERIFIED
+C-44855,Command Hospital,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9640877,77.6262034,photon,1,8.455,,,3,VERIFIED
+C-44874,Indira Gandhi Institute of Child Health,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9371781,77.59199,photon,1,4.618,,,3,VERIFIED
+C-44934,Institute Of Nephro-Urology Bangalore,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9620313,77.5726079,photon,1,2.986,,,3,VERIFIED
+C-50738,ARUNODAYA COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9918353,77.4989425,photon,1,7.541,,,3,VERIFIED
+C-51646,RR School of Architecture,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0709989,77.5111244,photon,1,14.519,,,3,VERIFIED
+C-53596,ESIC College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,1,9.637,,,3,VERIFIED
+C-56180,S.E.T. DEGREE COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0282133,77.6306485,photon,1,12.605,,,3,VERIFIED
+C-56691,Bengaluru Law College,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.998833,77.5616836,photon,1,5.984,,,3,VERIFIED
+C-56843,SDM Institute of Ayurveda and Hospital,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8938906,77.4570107,photon,1,11.67,,,3,VERIFIED
+C-57357,GOVERNMENT FIRST GRADE COLLEGE FOR WOMEN,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.988312,77.5906058,photon,1,6.401,,,3,VERIFIED
+C-57772,UNITED DEGREE COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.964179,77.5873348,photon,1,4.478,,,3,VERIFIED
+C-57952,BMS COLLEGE OF ARCHITECTURE,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.942245,77.5666673,photon,1,1.817,,,3,VERIFIED
+C-58550,BANGALORE COLLEGE OF MANAGEMENT STUDIES,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.0279929,77.633825,photon,1,12.828,,,3,VERIFIED
+C-61870,Santosh Institute of Nursing Research,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9916626,77.6024335,photon,1,7.577,,,3,VERIFIED
+C-62186,S.E.A. LAW COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,1,6.318,,,3,VERIFIED
+C-62242,Cambridge College,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9738168,77.62579,photon,1,8.731,,,3,VERIFIED
+C-62917,Bangalore Baptist Hospital,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0357887,77.589498,photon,1,10.83,,,3,VERIFIED
+C-64801,MOUNT CARMEL COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9516069,77.4718966,photon,1,8.527,,,3,VERIFIED
+C-65049,MOUNT SHEPHERD COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0491279,77.5082522,photon,1,12.326,,,3,VERIFIED
+C-65058,SACRED HEART COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0473955,77.50291,photon,1,12.377,,,3,VERIFIED
+C-66062,ASTER CMI HOSPITAL,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0545589,77.5916468,photon,1,12.856,,,3,VERIFIED
+C-67738,Carmel College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9516069,77.4718966,photon,1,8.527,,,3,VERIFIED
+C-69911,SDS TUBERCULOSIS RESEARCH CENTRE AND RAJIV GANDHI INSTITUTE OF CHEST DISEASES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9367955,77.5907094,photon,1,4.492,,,3,VERIFIED
+C-70073,KARNATAKA COLLEGE OF EDUCATION,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0269256,77.6329391,photon,1,12.676,,,3,VERIFIED
+C-70074,ROYAL COLLEGE OF MANAGEMENT STUDIES,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.0279929,77.633825,photon,1,12.828,,,3,VERIFIED
+C-72010,BANGALORE INTEGRATED MANAGEMENT ACADEMY,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9243793,77.4964883,photon,1,6.323,,,3,VERIFIED
+C-72380,SRI SHANKARA CANCER HOSPITAL AND RESEARCH CENTRE,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9542601,77.5711745,photon,1,2.427,,,3,VERIFIED
+C-72430,BANGALORE COLLEGE OF ARTS AND SCIENCE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0054048,77.5635097,photon,1,6.74,,,3,VERIFIED
+C-73410,DEVANGA SANGHA COLLEGE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",13.0029512,77.5725512,photon,1,6.757,,,3,VERIFIED
+C-76700,NATIONAL INSTITUTE OF UNANI MEDICINE BANGALORE,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9910923,77.5139058,photon,1,6.371,,,3,VERIFIED
+C-9780,Vivekananda College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.998833,77.5616836,photon,1,5.984,,,3,VERIFIED
+C-9816,B.E.S. College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,1,6.318,,,3,VERIFIED
+C-9830,Rajiv Gandhi College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",13.0029512,77.5725512,photon,1,6.757,,,3,VERIFIED
+C-9831,Seshadripuram Law College,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.991181,77.5751354,photon,1,5.68,,,3,VERIFIED
+C-9860,Shri Balaji College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9856725,77.537031,photon,1,4.626,,,3,VERIFIED
+C-9866,K.L.E. Society Law College,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.998833,77.5616836,photon,1,5.984,,,3,VERIFIED
+C-1246,Guru Nanak Dev Engineering College,Karnataka,Bidar,,"Visvesvaraya Technological University, Belagavi",17.8968292,77.5108078,photon,1,30.958,,,3,VERIFIED
+C-40130,Bidar Institute of Medical Sciences,Karnataka,Bidar,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.9191351,77.515793,photon,1,30.424,,,3,VERIFIED
+C-40547,RRK Samithi's College of Pharmacy,Karnataka,Bidar,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.2607741,76.8104643,photon,1,96.423,,,3,VERIFIED
+C-40596,Karnataka College of Pharmacy,Karnataka,Bidar,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.2607741,76.8104643,photon,1,96.423,,,3,VERIFIED
+C-68030,GOVERNMENT ENGINEERING COLLEGE BIDAR,Karnataka,Bidar,,"Visvesvaraya Technological University, Belagavi",17.8968292,77.5108078,photon,1,30.958,,,3,VERIFIED
+C-9179,"S.B.C.S. Arts, S.V. Commerce & Science College",Karnataka,Bidar,,Bidar University,17.9085356,77.5259017,photon,1,31.862,,,3,VERIFIED
+C-20681,Govt. First Grade College,Karnataka,Chikkaballapura,,BENGALURU NORTH UNIVERSITY,13.4370453,77.7232668,photon,1,18.015,,,3,VERIFIED
+C-17740,Government Science College,Karnataka,Chitradurga,,"Davangere University, Davangere",14.2174218,76.4130632,photon,1,15.892,,,3,VERIFIED
+C-40477,Basaveshwara Medical College & Hospital,Karnataka,Chitradurga,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.2231458,76.414488,photon,1,15.386,,,3,VERIFIED
+C-52492,S.G.M. DEGREE COLLEGE,Karnataka,Chitradurga,,"Davangere University, Davangere",14.0420408,76.1789051,photon,1,47.796,,,3,VERIFIED
+C-57036,BITS HI-TECH COLLEGE,Karnataka,Chitradurga,,"Davangere University, Davangere",14.2281316,76.4047489,photon,1,15.941,,,3,VERIFIED
+C-1281,Srinivas Institute of Technology,Karnataka,Dakshina Kannada,,"Visvesvaraya Technological University, Belagavi",12.8741309,74.9397108,photon,1,31.614,,,3,VERIFIED
+C-1311,P A College of Engineering,Karnataka,Dakshina Kannada,,"Visvesvaraya Technological University, Belagavi",12.8067905,74.932661,photon,1,31.909,,,3,VERIFIED
+C-1329,Vivekananda College of Engg. & Tech,Karnataka,Dakshina Kannada,,"Visvesvaraya Technological University, Belagavi",12.7810465,75.1848841,photon,1,6.462,,,3,VERIFIED
+C-16818,Milagres College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8686751,74.8437702,photon,1,41.807,,,3,VERIFIED
+C-16830,Nehru Memorial College,Karnataka,Dakshina Kannada,574239,"Mangalore University, Mangalore",12.5539203,75.3824451,photon,1,34.337,,,3,VERIFIED
+C-16833,Besant Women's College,Karnataka,Dakshina Kannada,575003,"Mangalore University, Mangalore",12.8777304,74.8411132,photon,1,42.227,,,3,VERIFIED
+C-16836,Sri Ramakrishna College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8781807,74.8482808,photon,1,41.466,,,3,VERIFIED
+C-16861,Father Muller's College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8671768,74.8617045,photon,1,39.858,,,3,VERIFIED
+C-16934,Canara College,Karnataka,Dakshina Kannada,575003,"Mangalore University, Mangalore",12.8788605,74.8417948,photon,1,42.172,,,3,VERIFIED
+C-16995,Vijaya College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",13.0940063,74.7920757,photon,1,55.916,,,3,VERIFIED
+C-17021,Karavali College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.9083879,74.8966935,photon,1,37.002,,,3,VERIFIED
+C-40083,SCS College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8947518,74.8301327,photon,1,43.711,,,3,VERIFIED
+C-40222,Athena College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8691149,74.8506509,photon,1,41.073,,,3,VERIFIED
+C-40249,Mangalore College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9033928,74.8737542,photon,1,39.28,,,3,VERIFIED
+C-40274,City College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9033928,74.8737542,photon,1,39.28,,,3,VERIFIED
+C-40377,Karavali College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9083879,74.8966935,photon,1,37.002,,,3,VERIFIED
+C-47377,St. AGNES CENTRE FOR POST GRADUATE STUDIES AND RESEARCH,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.877829,74.8590304,photon,1,40.308,,,3,VERIFIED
+C-51520,THE YENEPOYA COLLEGE,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8517698,74.8650605,photon,1,39.32,,,3,VERIFIED
+C-54028,B.G.S. First Grade College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8613851,74.8340819,photon,1,42.761,,,3,VERIFIED
+C-1374,G M Institute of Technology,Karnataka,Davanagere,,"Visvesvaraya Technological University, Belagavi",14.4762566,75.8850836,photon,1,25.204,,,3,VERIFIED
+C-17667,Dr.C.V.Raman College,Karnataka,Davanagere,,"Davangere University, Davangere",14.4507177,75.9213337,photon,1,23.779,,,3,VERIFIED
+C-17674,Bapuji College of Education,Karnataka,Davanagere,,"Davangere University, Davangere",14.4628893,75.9183327,photon,1,24.893,,,3,VERIFIED
+C-40193,Bapuji Dental College & Hospital,Karnataka,Davanagere,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.4533723,75.9160726,photon,1,23.823,,,3,VERIFIED
+C-45310,JAIN INSTITUTE OF TECHNOLOGY,Karnataka,Davanagere,,"Visvesvaraya Technological University, Belagavi",14.4322296,75.9578548,photon,1,23.942,,,3,VERIFIED
+C-9845,R.L. Law College,Karnataka,Davanagere,,"Karnataka State Law University, Hubli",14.4631056,75.9184566,photon,1,24.92,,,3,VERIFIED
+C-1252,KLE Institute of Technology,Karnataka,Dharwad,,"Visvesvaraya Technological University, Belagavi",15.3509158,75.0822104,photon,1,5.903,,,3,VERIFIED
+C-1315,S D M College of Engg. & Technology,Karnataka,Dharwad,,"Visvesvaraya Technological University, Belagavi",15.4295402,75.0157626,photon,1,14.195,,,3,VERIFIED
+C-35573,K.L.E. Society's P.C.Jabin Science College,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3674734,75.122289,photon,1,1.233,,,3,VERIFIED
+C-35582,K.L.E. Society's Jagadguru Gangadhar College of Commerce,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3590734,75.1259123,photon,1,1.518,,,3,VERIFIED
+C-35605,Anjuman B.B.A College,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3295285,75.1214856,photon,1,4.753,,,3,VERIFIED
+C-40058,Ayurveda Mahavidyalaya,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3384762,75.1256856,photon,1,3.678,,,3,VERIFIED
+C-40101,Soniya Education Trust's College of Pharmacy,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3663145,75.1230553,photon,1,1.202,,,3,VERIFIED
+C-40444,Karnataka Institute of Medical Sciences,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3614982,75.1309406,photon,1,1.057,,,3,VERIFIED
+C-46628,KLE COMMERCE COLLEGE,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3702738,75.1195382,photon,1,1.475,,,3,VERIFIED
+C-62696,M M Joshi Eye Institute Hubli,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3531841,75.1306388,photon,1,1.972,,,3,VERIFIED
+C-69248,GLOBAL EDUCATION NETWORK SOCIETY GLOBAL BUSINESS SCHOOL,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3878265,75.1028505,photon,1,3.777,,,3,VERIFIED
+C-1361,Tontadarya College of Engineering,Karnataka,Gadag,,"Visvesvaraya Technological University, Belagavi",15.4126418,75.6360909,photon,1,4.897,,,3,VERIFIED
+C-1372,Rural Engineering College,Karnataka,Gadag,,"Visvesvaraya Technological University, Belagavi",15.4218099,75.5630237,photon,1,12.721,,,3,VERIFIED
+C-35597,Vijay College of Fine Arts,Karnataka,Gadag,,"Karnataka University, Dharwad",15.4281815,75.6549812,photon,1,3.124,,,3,VERIFIED
+C-35654,KLE SOCIETY'S JAGADGURU TONTADARYA COLLEGE,Karnataka,Gadag,,"Karnataka University, Dharwad",15.433885,75.6481354,photon,1,4.063,,,3,VERIFIED
+C-57443,Gadag Institute of Medical Sciences,Karnataka,Gadag,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3786121,75.6024471,photon,1,9.481,,,3,VERIFIED
+C-1250,Bahubali College of Engineering,Karnataka,Hassan,,"Visvesvaraya Technological University, Belagavi",12.8576138,76.4730063,photon,1,37.612,,,3,VERIFIED
+C-1300,Malnad College of Engineering,Karnataka,Hassan,,"Visvesvaraya Technological University, Belagavi",13.0238143,76.1037125,photon,1,7.701,,,3,VERIFIED
+C-1338,Rajeev Institute of Technology,Karnataka,Hassan,,"Visvesvaraya Technological University, Belagavi",12.9902344,76.1152288,photon,1,7.808,,,3,VERIFIED
+C-1385,Govt. Engineering College,Karnataka,Hassan,,"Visvesvaraya Technological University, Belagavi",13.010368,76.1208049,photon,1,6.22,,,3,VERIFIED
+C-17571,YDD Government First Grade College,Karnataka,Hassan,,Hassan University,13.1568436,75.8335781,photon,1,39.518,,,3,VERIFIED
+C-17599,St.Joseph College,Karnataka,Hassan,,Hassan University,13.0150824,76.0987033,photon,1,8.381,,,3,VERIFIED
+C-40164,Hassan Institute of Medical Sciences,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0047415,76.1023717,photon,1,8.31,,,3,VERIFIED
+C-40176,Sri Hasanamba Dental College,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0237428,76.1075033,photon,1,7.293,,,3,VERIFIED
+C-40224,Government College of Nursing,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0046393,76.1059391,photon,1,7.952,,,3,VERIFIED
+C-50972,Kuvempu First Grade College,Karnataka,Hassan,,Hassan University,13.0048013,76.1062143,photon,1,7.918,,,3,VERIFIED
+C-54927,SUJALA COLLEGE OF COMMERCE,Karnataka,Hassan,,Hassan University,13.0123213,76.100734,photon,1,8.234,,,3,VERIFIED
+C-57631,Central Commerce College,Karnataka,Hassan,,Hassan University,13.0130077,76.099741,photon,1,8.321,,,3,VERIFIED
+C-9807,Government Law College,Karnataka,Hassan,,"Karnataka State Law University, Hubli",13.0184655,76.1019087,photon,1,7.971,,,3,VERIFIED
+C-1301,P D A College of Engineering,Karnataka,Kalaburagi,,"Visvesvaraya Technological University, Belagavi",17.3151897,76.8325656,photon,1,10.618,,,3,VERIFIED
+C-40534,Shri Hingulambika Ayurvedic Medical College,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3221001,76.8689221,photon,1,13.872,,,3,VERIFIED
+C-8675,Global College of Education for women Gulbarga,Karnataka,Kalaburagi,,"Karnataka State Women University, Bijapur",17.3417931,76.8466949,photon,1,13.879,,,3,VERIFIED
+C-8678,Smt. Veeramma Gangasiri College for Women Gulbarga,Karnataka,Kalaburagi,,"Karnataka State Women University, Bijapur",17.3150629,76.8314861,photon,1,10.535,,,3,VERIFIED
+C-9781,Karnataka Law College,Karnataka,Kalaburagi,,"Karnataka State Law University, Hubli",17.3204493,76.8276338,photon,1,10.772,,,3,VERIFIED
+C-56696,Kodagu Institute of Medical Sciences,Karnataka,Kodagu,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.4419015,75.7403685,photon,1,10.58,,,3,VERIFIED
+C-20623,Government First Grade College,Karnataka,Kolar,,BENGALURU NORTH UNIVERSITY,13.135944,78.1352216,photon,1,15.097,,,3,VERIFIED
+C-57980,I.B.M DEGREE COLLEGE,Karnataka,Kolar,,BENGALURU NORTH UNIVERSITY,12.9911251,78.1759878,photon,1,23.248,,,3,VERIFIED
+C-51561,Koppal Institute of Medical Sciences Koppal,Karnataka,Koppal,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3519167,76.1832696,photon,1,28.359,,,3,VERIFIED
+C-75977,SHARADA COLLEGE OF PHARMACY,Karnataka,Koppal,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3540605,76.1548871,photon,1,29.758,,,3,VERIFIED
+C-1243,B G S Inst,Karnataka,Mandya,,"Visvesvaraya Technological University, Belagavi",12.9649389,76.727254,photon,1,36.477,,,3,VERIFIED
+C-1345,P E S College of Engineering,Karnataka,Mandya,,"Visvesvaraya Technological University, Belagavi",12.5171935,76.8799787,photon,1,21.233,,,3,VERIFIED
+C-17455,Government College for Women,Karnataka,Mandya,,MANDYA UNIVERSITY,12.5281422,76.9037202,photon,1,22.622,,,3,VERIFIED
+C-17472,Mandavya First Grade College,Karnataka,Mandya,,MANDYA UNIVERSITY,12.5438136,76.9242888,photon,1,23.727,,,3,VERIFIED
+C-40177,Mandya Institute of Medical Sciences,Karnataka,Mandya,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.5260394,76.9002131,photon,1,22.429,,,3,VERIFIED
+C-9818,P.E.S. Law College,Karnataka,Mandya,,"Karnataka State Law University, Hubli",12.5205696,76.8806438,photon,1,21.056,,,3,VERIFIED
+C-1244,ATME College of Engineering,Karnataka,Mysuru,,"Visvesvaraya Technological University, Belagavi",12.3038443,76.7114295,photon,1,6.093,,,3,VERIFIED
+C-1273,Vidya Vardhaka College of Engineering,Karnataka,Mysuru,,"Visvesvaraya Technological University, Belagavi",12.3355135,76.6188852,photon,1,5.203,,,3,VERIFIED
+C-1388,Govt. Tool Room & Training Center,Karnataka,Mysuru,,"Visvesvaraya Technological University, Belagavi",12.6120213,77.0665452,photon,1,56.19,,,3,VERIFIED
+C-17373,Government First Grade College,Karnataka,Mysuru,,"University of Mysore, Mysore",12.1110211,76.6717346,photon,1,21.663,,,3,VERIFIED
+C-17415,All India Institute of Speech and Hearing,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3092736,76.6167301,photon,1,4.221,,,3,VERIFIED
+C-17466,Sharada Vilas College,Karnataka,Mysuru,,"University of Mysore, Mysore",12.2914909,76.6435489,photon,1,1.991,,,3,VERIFIED
+C-17488,Regional Institute Of Education,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3091147,76.6142179,photon,1,4.491,,,3,VERIFIED
+C-17497,MIT first Grade College,Karnataka,Mysuru,570008,"University of Mysore, Mysore",12.2731135,76.6394612,photon,1,3.962,,,3,VERIFIED
+C-40390,Government Nature Cure and Yoga College,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.3420201,76.6314482,photon,1,4.85,,,3,VERIFIED
+C-53299,Wadiyar Centre For Architecture,Karnataka,Mysuru,,"Visvesvaraya Technological University, Belagavi",12.3016159,76.6386021,photon,1,1.863,,,3,VERIFIED
+C-57037,CHRIST COLLEGE,Karnataka,Mysuru,,"University of Mysore, Mysore",12.2542594,76.6195613,photon,1,6.87,,,3,VERIFIED
+C-9787,J.S.S. Law College,Karnataka,Mysuru,,"Karnataka State Law University, Hubli",12.2958913,76.6293294,photon,1,3.011,,,3,VERIFIED
+C-1242,Navodaya Institute of Technology,Karnataka,Raichur,,"Visvesvaraya Technological University, Belagavi",16.1903579,77.3759151,photon,1,52.991,,,3,VERIFIED
+C-1267,Govt. Engineering College,Karnataka,Raichur,,"Visvesvaraya Technological University, Belagavi",16.2500394,77.362265,photon,1,53.903,,,3,VERIFIED
+C-40162,Raichur Institute of Medical Sciences,Karnataka,Raichur,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.2300437,77.3590412,photon,1,52.728,,,3,VERIFIED
+C-40585,Navodaya Medical College,Karnataka,Raichur,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.1844511,77.3681386,photon,1,52.01,,,3,VERIFIED
+C-9057,Government First Grade College Raichur,Karnataka,Raichur,,"Gulbarga University, Gulbarga",16.2065647,77.3416836,photon,1,50.073,,,3,VERIFIED
+C-9246,BANKATLAL RAJARAM BOOB COLLEGE OF COMMERCE,Karnataka,Raichur,,"Gulbarga University, Gulbarga",16.1954728,77.3623963,photon,1,51.776,,,3,VERIFIED
+C-17772,Government First Grade College,Karnataka,Shivamogga,,"Kuvempu University, Shankaraghatta, Shimoga",12.9721,76.3207,photon,1,133.83,,,3,VERIFIED
+C-17844,Hoysala College of Management,Karnataka,Shivamogga,,"Kuvempu University, Shankaraghatta, Shimoga",13.938469,75.5823643,photon,1,1.03,,,3,VERIFIED
+C-17851,Tunga Mahavidyalaya,Karnataka,Shivamogga,,"Kuvempu University, Shankaraghatta, Shimoga",13.6979615,75.2543924,photon,1,43.348,,,3,VERIFIED
+C-40333,"Shimoga Institute of Medical Sciences,",Karnataka,Shivamogga,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.9324534,75.5675894,photon,1,0.798,,,3,VERIFIED
+C-47429,SUBBAIAH INSTITUTE OF MEDICAL SCIENCES,Karnataka,Shivamogga,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.9287621,75.5544379,photon,1,2.258,,,3,VERIFIED
+C-1297,Siddaganga Institute of Technology,Karnataka,Tumakuru,,"Visvesvaraya Technological University, Belagavi",13.3285139,77.1265622,photon,1,28.416,,,3,VERIFIED
+C-1312,Channabasaveshwara Institute of Technology,Karnataka,Tumakuru,,"Visvesvaraya Technological University, Belagavi",13.3150726,76.9136518,photon,1,12.111,,,3,VERIFIED
+C-1390,Kalpataru Institute of Technology,Karnataka,Tumakuru,,"Visvesvaraya Technological University, Belagavi",13.2631185,76.4550743,photon,1,49.245,,,3,VERIFIED
+C-47576,HEMADRI FIRST GRADE COLLEGE,Karnataka,Tumakuru,,"Tumkur University, Tumkur",13.3716477,77.1215169,photon,1,26.55,,,3,VERIFIED
+C-52337,Shridevi Institute of Medical Sciences And Research Institute,Karnataka,Tumakuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.3760587,77.0968258,photon,1,23.834,,,3,VERIFIED
+C-9828,Vidyodaya Law College,Karnataka,Tumakuru,,"Karnataka State Law University, Hubli",13.3383999,77.0974552,photon,1,25.082,,,3,VERIFIED
+C-1433,Shri Madhwa Vadiraja Institute of Technology & Management,Karnataka,Udupi,,"Visvesvaraya Technological University, Belagavi",13.2539988,74.7844414,photon,1,31.836,,,3,VERIFIED
+C-16860,Govt. First Grade College,Karnataka,Udupi,,"Mangalore University, Mangalore",13.5897999,74.7065374,photon,1,19.321,,,3,VERIFIED
+C-16987,Mahatma Gandhi Memorial College,Karnataka,Udupi,576102,"Mangalore University, Mangalore",13.347071,74.7660634,photon,1,23.117,,,3,VERIFIED
+C-35483,Government First Grade College,Karnataka,Uttara Kannada,,"Karnataka University, Dharwad",14.614937,74.8306669,photon,1,23.874,,,3,VERIFIED
+C-35568,Divekar College of Commerce,Karnataka,Uttara Kannada,,"Karnataka University, Dharwad",14.8280711,74.126128,photon,1,56.453,,,3,VERIFIED
+C-35636,"Govt., Arts & Science College",Karnataka,Uttara Kannada,,"Karnataka University, Dharwad",14.8150653,74.132907,photon,1,55.463,,,3,VERIFIED
+C-40270,B N M Ayurvedic Medical College,Karnataka,Vijayapura,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.8390988,75.7187524,photon,1,1.352,,,3,VERIFIED
+C-59941,SHARADA AYURVEDIC MEDICAL COLLEGE AND HOSPITAL MUNDARGA YADGIR,Karnataka,Yadgir,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.77482,77.167296,photon,1,34.063,,,3,VERIFIED
+C-53597,The Oxford Medical College Hospital Research Center,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.7872177,77.7569336,photon,0.958,28.525,,,3,VERIFIED
+C-55124,Sapthagiri College of Allied Health Sciences,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.956,15.059,,,3,VERIFIED
+C-21218,Shakuntala Devi International Institute of Management Science,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9165627,77.6425712,photon,0.95,10.519,,,3,VERIFIED
+C-40189,Bangalore Institute of Dental Sciences & Hospital,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0339529,77.5975115,photon,0.946,11.017,,,3,VERIFIED
+C-69815,KOLLUR MALLAPPA DEGREE COLLEGE YADGIRI,Karnataka,Yadgir,,RAICHUR UNIVERSITY,16.742522,77.1351244,photon,0.946,29.127,,,3,VERIFIED
+C-69011,SACRED HEART INSTITUTE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0473955,77.50291,photon,0.942,23.217,,,3,VERIFIED
+C-65857,SRI VINAYAKA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9729726,77.6463407,photon,0.942,10.817,,,3,VERIFIED
+C-21143,Al-Ameen College of Education,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9529428,77.5881431,photon,0.925,4.161,,,3,VERIFIED
+C-21149,Abbas Khan College for Women,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9661565,77.5857102,photon,0.925,4.427,,,3,VERIFIED
+C-55125,Sapthagiri College of Nursing (Bangalore),Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0740479,77.5000618,photon,0.925,15.23,,,3,VERIFIED
+C-46618,VEMAN VIDYAVARDHAK SANGHS KH PATIL COMMERCE COLLEGE,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3656706,75.1206159,photon,0.925,1.47,,,3,VERIFIED
+C-17441,Vidya Vikas College of Education,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3043428,76.7072055,photon,0.925,5.633,,,3,VERIFIED
+C-54691,SREE KRISHNA COLLEGE OF EDUCATION,Karnataka,Tumakuru,,"Tumkur University, Tumkur",13.3255507,77.1334208,photon,0.925,29.227,,,3,VERIFIED
+C-68012,NATIONAL DEGREE COLLEGE HOSAPETE,Karnataka,Vijayanagara,,"Vijayanagara Sri Krishnadevaraya University, Bellary",15.2758027,76.3885058,photon,0.925,52.269,,,3,VERIFIED
+C-21025,SRI BHAGAWAN MAHAVEER JAIN FIRST GRADE COLLEGE,Karnataka,Kolar,563122,BENGALURU NORTH UNIVERSITY,12.9576415,78.2723316,photon,0.921,24.788,,,3,VERIFIED
+C-52320,VAGDEVI VILAS COLLEGE,Karnataka,Bengaluru Rural,,"Bangalore University, Bangalore",12.9458729,77.7105072,photon,0.917,48.035,,,3,VERIFIED
+C-40204,Kamala College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9450536,77.5586486,photon,0.917,0.904,,,3,VERIFIED
+C-40262,Padmashree Institute of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.958321,77.5350434,photon,0.917,2.143,,,3,VERIFIED
+C-40320,Mallige College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0478654,77.5442244,photon,0.917,11.329,,,3,VERIFIED
+C-40415,Pragathi Institute of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.998769,77.5465317,photon,0.917,5.865,,,3,VERIFIED
+C-76366,ST XAVIER COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.992622,77.6112882,photon,0.917,8.381,,,3,VERIFIED
+C-16891,Moti Mahal College,Karnataka,Dakshina Kannada,575001,"Mangalore University, Mangalore",12.8672715,74.8458806,photon,0.917,41.562,,,3,VERIFIED
+C-16918,Shree Devi College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8817406,74.8399714,photon,0.917,42.416,,,3,VERIFIED
+C-17007,St. Agnes College,Karnataka,Dakshina Kannada,575002,"Mangalore University, Mangalore",12.877829,74.8590304,photon,0.917,40.308,,,3,VERIFIED
+C-17015,Sri Gokarnatheshwara College,Karnataka,Dakshina Kannada,576003,"Mangalore University, Mangalore",12.8756064,74.8317873,photon,0.917,43.195,,,3,VERIFIED
+C-51057,RAGHAVENDRA COLLEGE OF NURSING,Karnataka,Davanagere,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.4693589,75.9236007,photon,0.917,25.776,,,3,VERIFIED
+C-40087,Nisarga College of Nursing,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0133831,76.1021434,photon,0.917,8.058,,,3,VERIFIED
+C-40364,B G S Nursing College,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.2946435,76.6325232,photon,0.917,2.744,,,3,VERIFIED
+C-40278,Varadaraja College of Nursing,Karnataka,Tumakuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.3112962,77.1163868,photon,0.917,28.152,,,3,VERIFIED
+C-69849,BANGALORE INSTITUTE OF MANAGEMENT SCIENCE AND RESEARCH,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9834013,77.5098472,photon,0.906,6.037,,,3,VERIFIED
+C-21231,KLE Society's Degree College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9955829,77.5533759,photon,0.893,5.506,,,3,VERIFIED
+C-51963,SRI SAI RAM DEGREE COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9556101,77.7206011,photon,0.893,18.476,,,3,VERIFIED
+C-56840,Rani Sarala Devi Degree College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9366275,77.5851037,photon,0.893,3.909,,,3,VERIFIED
+C-58013,JAIN COLLEGE OF ENGINEERING AND TECHNOLOGY,Karnataka,Dharwad,,"Visvesvaraya Technological University, Belagavi",15.39412,75.1188929,photon,0.893,3.024,,,3,VERIFIED
+C-17451,Gnanadhare First Grade College,Karnataka,Hassan,,Hassan University,12.995733,76.1031446,photon,0.893,8.627,,,3,VERIFIED
+C-40515,Bellary Institute of Nursing,Karnataka,Ballari,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.1439938,76.9291596,photon,0.875,26.31,,,3,VERIFIED
+C-1248,APS College of Engineering,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.7858471,77.497763,nominatim,0.875,18.716,,,3,VERIFIED
+C-21123,Basaveshwara College of Education,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9943751,77.5527944,photon,0.875,5.368,,,3,VERIFIED
+C-51082,Goutham College of Education,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9959368,77.5476351,photon,0.875,5.543,,,3,VERIFIED
+C-56185,S.E.T. Degree Evening College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.875,8.094,,,3,VERIFIED
+C-59787,ARUNODAYA DEGREE COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9918353,77.4989425,photon,0.875,7.541,,,3,VERIFIED
+C-63686,INDIAN INSTITUTE OF FASHION TECHNOLOGY WOMENS COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Women University, Bijapur",12.9777914,77.6367793,photon,0.875,10.001,,,3,VERIFIED
+C-65400,VBR DEGREE COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.03269,77.6305228,photon,0.875,12.961,,,3,VERIFIED
+C-69904,GOODWILL DEGREE COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9950654,77.6098557,photon,0.875,8.432,,,3,VERIFIED
+C-16820,Karavali College of Education,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.9083879,74.8966935,photon,0.875,37.002,,,3,VERIFIED
+C-16900,Hira Women's College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8200286,74.8664233,photon,0.875,39.042,,,3,VERIFIED
+C-16968,Vivekananda College of Education,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.7810465,75.1848841,photon,0.875,6.462,,,3,VERIFIED
+C-35607,Kittel Arts College,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.4569972,75.0082544,photon,0.875,16.482,,,3,VERIFIED
+C-17477,Hasanamba College of Education,Karnataka,Hassan,,Hassan University,13.0237428,76.1075033,photon,0.875,7.293,,,3,VERIFIED
+C-17519,NDRK College for Education,Karnataka,Hassan,,Hassan University,12.9994136,76.1052214,photon,0.875,8.248,,,3,VERIFIED
+C-9088,Govt College of Education Gulbarga,Karnataka,Kalaburagi,,"Gulbarga University, Gulbarga",17.3318298,76.8460188,photon,0.875,12.955,,,3,VERIFIED
+C-76579,NAVACHETANA DEGREE COLLEGE,Karnataka,Koppal,,KOPPAL UNIVERSITY,15.3643808,76.1372608,photon,0.875,29.961,,,3,VERIFIED
+C-17605,Mandavya College of Education,Karnataka,Mandya,,MANDYA UNIVERSITY,12.5438136,76.9242888,photon,0.875,23.727,,,3,VERIFIED
+C-51271,CAUVERY INSTITUTE OF TECHNOLOGY,Karnataka,Mandya,,"Visvesvaraya Technological University, Belagavi",12.5099353,76.8348008,photon,0.875,18.297,,,3,VERIFIED
+C-68706,MIT DEGREE COLLEGE,Karnataka,Mysuru,,"University of Mysore, Mysore",12.2731135,76.6394612,photon,0.875,3.962,,,3,VERIFIED
+C-17831,National College of Education,Karnataka,Shivamogga,,"Kuvempu University, Shankaraghatta, Shimoga",13.9358016,75.576837,photon,0.875,0.408,,,3,VERIFIED
+C-72005,SRI SAI INSTITUTE OF MANAGEMENT SCIENCE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9814332,77.7292129,photon,0.864,19.771,,,3,VERIFIED
+C-58423,AL SHARAY WOMENS DEGREE COLLEGE,Karnataka,Kalaburagi,,"Karnataka State Women University, Bijapur",17.3465229,76.8445024,photon,0.864,14.176,,,3,VERIFIED
+C-67420,SHRI BASAVESHWARA AYURVEDIC MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3221001,76.8689221,photon,0.864,13.872,,,3,VERIFIED
+C-1353,VIDYA VIKAS INSTITUTE OF ENGINEERING & TECHNOLOGY,Karnataka,Mysuru,,"Visvesvaraya Technological University, Belagavi",12.3043428,76.7072055,photon,0.864,5.633,,,3,VERIFIED
+C-17560,Vidya Vikas First grade College,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3043428,76.7072055,photon,0.864,5.633,,,3,VERIFIED
+C-6920,Sacred Heart First Grade College,Karnataka,Tumakuru,,"Tumkur University, Tumkur",13.0473955,77.50291,photon,0.864,79.002,,,3,VERIFIED
+C-20839,BES College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9269467,77.5888748,nominatim,0.85,4.686,,,3,VERIFIED
+C-21130,City college,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9748338,77.5806537,photon,0.85,4.575,,,3,VERIFIED
+C-44834,Mobility India,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9836698,77.5977849,photon,0.85,6.617,,,3,VERIFIED
+C-50935,KAIRALEE NIKETHAN DEGREE COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9792701,77.6393682,photon,0.85,10.322,,,3,VERIFIED
+C-61834,NSB Academy,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.8213881,77.5116368,photon,0.85,14.495,,,3,VERIFIED
+C-61925,BENEDICTINE ACADEMY,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.8876965,77.4630322,photon,0.85,11.484,,,3,VERIFIED
+C-68996,NEW BALDWIN DEGREE COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9891921,77.478694,photon,0.85,9.124,,,3,VERIFIED
+C-69334,CHRIS CANADIAN DEGREE COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.0270156,77.6362265,photon,0.85,12.936,,,3,VERIFIED
+C-72413,SUVARNA COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9847707,77.5805739,photon,0.85,5.398,,,3,VERIFIED
+C-16889,Sri Sharada Women's College,Karnataka,Dakshina Kannada,574239,"Mangalore University, Mangalore",12.8696868,75.0445047,photon,0.85,20.412,,,3,VERIFIED
+C-16955,Carmel College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8570763,74.8359291,photon,0.85,42.517,,,3,VERIFIED
+C-10018,SECAB INST,Karnataka,Vijayapura,,"Rani Channamma University, Belagavi",16.8091423,75.719018,photon,0.85,1.991,,,3,VERIFIED
+C-9950,CHETANA EDU,Karnataka,Vijayapura,,"Rani Channamma University, Belagavi",16.8361195,75.7006288,photon,0.85,2.066,,,3,VERIFIED
+C-75125,GEVA INSTITUTE OF ALLIED HEALTH SCIENCES BANGALORE,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.833,15.059,,,3,VERIFIED
+C-9790,Bishop Cotton Women Christian Law College,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9626743,77.5871082,photon,0.833,4.383,,,3,VERIFIED
+C-40173,A. M Shaikh Homoeopathic Medical College,Karnataka,Belagavi,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.8797309,74.5179103,photon,0.824,50.345,,,3,VERIFIED
+C-57019,HARSHA INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,21.312,,,3,VERIFIED
+C-63472,JUPITER INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,21.312,,,3,VERIFIED
+C-72559,AKASH INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,21.312,,,3,VERIFIED
+C-40088,JES Mother Teresa College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9646222,77.6108665,photon,0.824,6.868,,,3,VERIFIED
+C-40431,Sri Kalabyreshwara Ayurvedic Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9650437,77.5435022,photon,0.824,2.229,,,3,VERIFIED
+C-63233,Christian Institute of Allied Health Sciences,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-64741,HILLSIDE INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-64772,MILESTONES INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-64779,SHANTIDHAMA INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-64802,KOSHYS INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-67001,DHANWANTARI INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-69912,GOUTHAM INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-70662,SHIFA INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-73604,SHEKAR INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-74798,RAJARAJESWARI INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-75806,V CARE INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-76107,BTL INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.824,15.059,,,3,VERIFIED
+C-76693,KLE S S NIJALINGAPPA EVENING COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9955829,77.5533759,photon,0.824,5.506,,,3,VERIFIED
+C-56701,Amrutha Ayurveda Medical College and Hospital,Karnataka,Chitradurga,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.2106993,76.4123234,photon,0.824,16.422,,,3,VERIFIED
+C-61849,SHARADA AYURVEDA MEDICAL COLLEGE AND HOSPITAL,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8948537,74.8299596,photon,0.824,43.731,,,3,VERIFIED
+C-76701,KANACHUR AYURVEDA MEDICAL COLLEGE AND HOSPITAL,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8948537,74.8299596,photon,0.824,43.731,,,3,VERIFIED
+C-17487,J.S.S Institute of Speech & Hearing Ooty Road,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3092736,76.6167301,photon,0.824,4.221,,,3,VERIFIED
+C-40077,Sanjay Gandhi Accidental Hospital & Research Center,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9357448,77.5938244,photon,0.821,4.848,,,3,VERIFIED
+C-40195,Dr. B R Ambedkar Medical College1,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0250774,77.6140174,photon,0.813,11.16,,,3,VERIFIED
+C-50950,Mysore Institute of Commerce and Arts,Karnataka,Mysuru,,"University of Mysore, Mysore",12.286528,76.6597892,photon,0.813,2.129,,,3,VERIFIED
+C-6961,Kalpataru First Grade Science College,Karnataka,Tumakuru,,"Tumkur University, Tumkur",13.2623968,76.4583275,photon,0.813,48.944,,,3,VERIFIED
+C-21156,"Al-Ameen Arts, science & Commerece College",Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9540983,77.5864987,photon,0.8,4.012,,,3,VERIFIED
+C-16904,Shri Kalavara Varadaraj M. Shetty Govt. First Grade College,Karnataka,Udupi,576222,"Mangalore University, Mangalore",13.5897999,74.7065374,photon,0.8,19.321,,,3,VERIFIED
+C-44819,M R Ambedkar Dental College & Hospital Institute,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0005781,77.6219309,photon,0.792,9.835,,,3,VERIFIED
+C-72557,HKBK COLLEGE OF ALLIED HEALTH SCIENCES BANGALORE,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.792,15.059,,,3,VERIFIED
+C-67428,SHIMOGA INSTITUTE OF MEDICAL SCIENCES NURSING COLLEGE,Karnataka,Shivamogga,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.9328138,75.6163968,photon,0.792,4.47,,,3,VERIFIED
+C-21241,Sri Devaraj Urs Institute of Management,Karnataka,Bengaluru Rural,,BENGALURU NORTH UNIVERSITY,12.9784621,77.5867476,photon,0.786,35.101,,,3,VERIFIED
+C-68906,ST MARYS NURSING COLLEGE BANGALORE,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9646222,77.6108665,photon,0.786,38.093,,,3,VERIFIED
+C-9182,B305 Manjeera College of Education Bidar,Karnataka,Bidar,,Bidar University,17.902103,77.5386,photon,0.786,33.379,,,3,VERIFIED
+C-17690,B.S. Channabasappa First Grade college,Karnataka,Davanagere,,"Davangere University, Davangere",14.4611829,75.9182266,photon,0.786,24.713,,,3,VERIFIED
+C-35560,BMHECs CSI College of Commerce. Dharwad,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.4567415,75.008934,photon,0.786,16.406,,,3,VERIFIED
+C-49693,GNYAN SAI EDUCATION TRUST SHARADA ARTS DEGREE COLLEGE,Karnataka,Kalaburagi,,"Gulbarga University, Gulbarga",16.77482,77.167296,photon,0.786,66.879,,,3,VERIFIED
+C-17822,Acharya Tulsi National College of Commerce,Karnataka,Shivamogga,,"Kuvempu University, Shankaraghatta, Shimoga",13.9358016,75.576837,photon,0.786,0.408,,,3,VERIFIED
+C-62166,MVM College of Allied Health Sciences,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9780276,77.6342811,photon,0.779,9.758,,,3,VERIFIED
+C-62181,Prudence college of ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9780276,77.6342811,photon,0.779,9.758,,,3,VERIFIED
+C-67246,SB COLLEGE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9780276,77.6342811,photon,0.779,9.758,,,3,VERIFIED
+C-69012,SOFIA COLLEGE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9780276,77.6342811,photon,0.779,9.758,,,3,VERIFIED
+C-70112,LAKESIDE COLLEGE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9780276,77.6342811,photon,0.779,9.758,,,3,VERIFIED
+C-72902,VYMAK COLLEGE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9780276,77.6342811,photon,0.779,9.758,,,3,VERIFIED
+C-40383,NK Jabshetty Ayurvedic Medical College,Karnataka,Bidar,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.8854679,77.5152312,photon,0.779,31.953,,,3,VERIFIED
+C-40237,S V M V V Ayurvedic Medical College,Karnataka,Bagalkote,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.9140286,75.677313,photon,0.769,42.837,,,3,VERIFIED
+C-40587,Vijayanagar Institute of Medical Sciences,Karnataka,Ballari,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.1549247,76.8955441,photon,0.769,23.575,,,3,VERIFIED
+C-40129,Sri Nirvanaswamy College of Nursing,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,16.193,,,3,VERIFIED
+C-40214,KTG College of Nursing Sciences,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9864911,77.5092518,photon,0.769,28.52,,,3,VERIFIED
+C-40553,Sri Krishna College of Nursing,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,16.193,,,3,VERIFIED
+C-62386,RR INSTITUTE OF MEDICAL SCIENCES,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9564316,77.5741194,photon,0.769,35.75,,,3,VERIFIED
+C-63684,Vogue Institute of Art and Design,Karnataka,Bengaluru Rural,,BENGALURU NORTH UNIVERSITY,13.1254802,77.5912713,photon,0.769,27.985,,,3,VERIFIED
+C-72586,SRI RAMA NURSING COLLEGE,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,16.193,,,3,VERIFIED
+C-72667,VAARI VENKATESHWARA COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,16.193,,,3,VERIFIED
+C-74456,ST CLARET COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9646222,77.6108665,photon,0.769,38.093,,,3,VERIFIED
+C-40114,St. John’s College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9292434,77.6201463,photon,0.769,7.791,,,3,VERIFIED
+C-40121,St. John’s College of Pharmacy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9296784,77.6183585,photon,0.769,7.591,,,3,VERIFIED
+C-40215,Ramakrishna Ayurvedic Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9650437,77.5435022,photon,0.769,2.229,,,3,VERIFIED
+C-40247,Swamy Vivekananda College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0788097,77.7348013,photon,0.769,24.835,,,3,VERIFIED
+C-40252,Sri Ramakrishna College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-40268,Hosmat Institute of Medical Sciences,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9814332,77.7292129,photon,0.769,19.771,,,3,VERIFIED
+C-40298,Al-Ameen College of Pharmacy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9540983,77.5864987,photon,0.769,4.012,,,3,VERIFIED
+C-40337,Sri Raghavendra College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-40422,Rajiv Gandhi College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0339529,77.5975115,photon,0.769,11.017,,,3,VERIFIED
+C-40461,Sri Vishnu College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-40485,St. John's College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9296784,77.6183585,photon,0.769,7.591,,,3,VERIFIED
+C-40565,Sri Sharada College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-40571,Sri Shanthini College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-44853,Florence College of Physiotherapy Hennur,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.769,12.698,,,3,VERIFIED
+C-54333,AIMS IBS BUSINESS SCHOOL,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.8976841,77.4644655,photon,0.769,10.759,,,3,VERIFIED
+C-58543,St. Josephs College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.769,6.318,,,3,VERIFIED
+C-63074,Sri Shankara College Of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-63274,MES COLLEGE OF NURSING SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9864911,77.5092518,photon,0.769,6.323,,,3,VERIFIED
+C-64501,SRI GANGOTHRI COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-65848,FAITH COLLEGE OF NURSING SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9864911,77.5092518,photon,0.769,6.323,,,3,VERIFIED
+C-68016,SRI SAI EVENING COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9973953,77.5546151,photon,0.769,5.716,,,3,VERIFIED
+C-72167,RVS COLLEGE OF NURSING SCEINCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9864911,77.5092518,photon,0.769,6.323,,,3,VERIFIED
+C-73395,MOUNT SHEPHERD COLLEGE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",13.0491279,77.5082522,photon,0.769,12.326,,,3,VERIFIED
+C-75807,V CARE INSTITUTE OF NURSING AND RESEARCH,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0299055,77.5671803,photon,0.769,9.489,,,3,VERIFIED
+C-75854,SRI JNANODAYA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0726932,77.4376407,photon,0.769,18.633,,,3,VERIFIED
+C-9786,Al-Ameen College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9540983,77.5864987,photon,0.769,4.012,,,3,VERIFIED
+C-17003,St. Aloysius Evening College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.873889,74.8447079,photon,0.769,41.781,,,3,VERIFIED
+C-40136,Laxmi Memorial College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8776919,74.8407707,photon,0.769,42.263,,,3,VERIFIED
+C-40245,Alvas Ayurvedic Medical College,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0264951,74.9663579,photon,0.769,36.176,,,3,VERIFIED
+C-40246,A J Institute of Medical Sciences,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8996698,74.8490127,photon,0.769,41.809,,,3,VERIFIED
+C-40303,Laxmi Memorial College of Physiotherapy,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8776919,74.8407707,photon,0.769,42.263,,,3,VERIFIED
+C-40473,M V Shetty Inst. MLT,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8609376,74.8395612,photon,0.769,42.165,,,3,VERIFIED
+C-40486,Srinivasa Institute of Nursing Sciences,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0214712,74.7923255,photon,0.769,51.991,,,3,VERIFIED
+C-40543,New Mangalore College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9083879,74.8966935,photon,0.769,37.002,,,3,VERIFIED
+C-56455,Kanachur College of Nursing Sciences,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8947518,74.8301327,photon,0.769,43.711,,,3,VERIFIED
+C-63688,AJ INSTITUTE OF SPEECH AND HEARING,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8609376,74.8395612,photon,0.769,42.165,,,3,VERIFIED
+C-73602,PRAGATHI COLLEGE OF NURSING SCIENCES,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8947518,74.8301327,photon,0.769,43.711,,,3,VERIFIED
+C-35649,Sakhaphiya millat Edn. Societies Abdul Kalam BCA College,Karnataka,Gadag,,"Karnataka University, Dharwad",15.436994,75.669762,photon,0.769,2.589,,,3,VERIFIED
+C-64759,GURAMMA COLLEGE OF NURSING GADAG,Karnataka,Gadag,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.433021,75.646429,photon,0.769,4.183,,,3,VERIFIED
+C-40085,HKE’s Nijalingappa Institute of Dental,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3244239,76.8546473,photon,0.769,12.943,,,3,VERIFIED
+C-56937,ESIC MEDICAL COLLEGE AND HOSPITAL,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3221001,76.8689221,photon,0.769,13.872,,,3,VERIFIED
+C-64767,AYESHA COLLEGE OF PHARMACY KALABURAGI,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3257349,76.8323667,photon,0.769,11.541,,,3,VERIFIED
+C-68731,SAMATA AYURVEDIC MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE ALAND,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3221001,76.8689221,photon,0.769,13.872,,,3,VERIFIED
+C-9152,Deccan M.Ed College Gulbarga,Karnataka,Kalaburagi,,"Gulbarga University, Gulbarga",17.3390448,76.8451847,photon,0.769,13.537,,,3,VERIFIED
+C-64737,KOPPAL INSTITUTE OF NURSING SCIENCES KOPPAL,Karnataka,Koppal,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3519167,76.1832696,photon,0.769,28.359,,,3,VERIFIED
+C-17513,Sharada Vilas Teachers College,Karnataka,Mysuru,,"University of Mysore, Mysore",12.2914909,76.6435489,photon,0.769,1.991,,,3,VERIFIED
+C-40307,Holdsworth Memorial College Of Nursing,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.3038151,76.6477396,photon,0.769,0.842,,,3,VERIFIED
+C-40452,Vidya Vikas College of Nursing,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.3043428,76.7072055,photon,0.769,5.633,,,3,VERIFIED
+C-65865,HERITAGE CITY COLLEGE OF PHYSIOTHERAPY,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.2956844,76.6311476,photon,0.769,2.835,,,3,VERIFIED
+C-70077,POORNIMA AYURVEDIC MEDICAL COLLEGE HOSPITAL AND RESEARCH CENTRE RAICHUR,Karnataka,Raichur,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.185582,77.3673736,photon,0.769,51.966,,,3,VERIFIED
+C-40357,Shridevi Institute of paramedical sciences,Karnataka,Tumakuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.3760587,77.0968258,photon,0.769,23.834,,,3,VERIFIED
+C-55787,KARWAR INSTITUTE OF MEDICAL SCIENCES KARWAR,Karnataka,Uttara Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.6322453,74.8485365,photon,0.769,24.673,,,3,VERIFIED
+C-1264,Atria Institute of Technology,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0329678,77.5916885,photon,0.75,10.64,,,3,VERIFIED
+C-60909,VEDANTHA DEGREE COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.8944254,77.5553826,photon,0.75,5.778,,,3,VERIFIED
+C-71961,"RAMAIAH INSTITUTE OF BUSINESS STUDIES, BANGALORE UNIVERSITY",Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.034755,77.6092368,photon,0.75,11.735,,,3,VERIFIED
+C-64760,GOVERNMENT ENGINEERING COLLEGE CHALLAKERE,Karnataka,Chitradurga,,"Visvesvaraya Technological University, Belagavi",14.3164057,76.6504137,photon,0.75,13.072,,,3,VERIFIED
+C-47323,SRINIVAS INSTITUTE OF MEDICAL SCIENCE AND RESEARCH CENTRE,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0214712,74.7923255,photon,0.75,51.991,,,3,VERIFIED
+C-56781,MISBAH WOMENS COLLEGE,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8677866,74.8469247,photon,0.75,41.456,,,3,VERIFIED
+C-51027,VIDYA BHARATI FOUNDATIONS INSTITUTE OF BUSINESS MANAGEMENT AND RESEARCH,Karnataka,Dharwad,,"Karnataka University, Dharwad",18.6039344,73.7548505,photon,0.75,388.243,,,3,VERIFIED
+C-61762,GOVT FIRST GRADE COLLEGE FOR WOMEN GANDHADAKOTI HASSAN,Karnataka,Hassan,,Hassan University,13.0088068,76.1044874,photon,0.75,7.948,,,3,VERIFIED
+C-69336,RURAL DEGREE COLLEGE,Karnataka,Kolar,,BENGALURU NORTH UNIVERSITY,12.9911251,78.1759878,photon,0.75,23.248,,,3,VERIFIED
+C-17501,NIE First Grade College VIshweshwaranagar Mysuru,Karnataka,Mysuru,,"University of Mysore, Mysore",12.2763802,76.6412312,photon,0.75,3.552,,,3,VERIFIED
+C-40280,Indian Institute Ayurvedic Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9650437,77.5435022,photon,0.732,2.229,,,3,VERIFIED
+C-64983,EAST WEST SCHOOL OF BUSINESS MANAGEMENT,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.97713,77.4824667,photon,0.732,8.126,,,3,VERIFIED
+C-47538,B312 V K INTERNATIONAL ARTS COLLEGE,Karnataka,Bidar,,Bidar University,17.9058163,77.5149855,photon,0.732,30.927,,,3,VERIFIED
+C-72742,R K INTERNATIONAL DEGREE COLLEGE BIDAR,Karnataka,Bidar,,Bidar University,17.9058163,77.5149855,photon,0.732,30.927,,,3,VERIFIED
+C-62791,SHRI VEER PULIKESHI RURAL AYURVEDIC MEDICAL COLLEGE BADAMI,Karnataka,Bagalkote,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.9140286,75.677313,photon,0.727,42.837,,,3,VERIFIED
+C-21161,"RBANMS, First Grade College. #12",Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9820192,77.615387,photon,0.727,8.094,,,3,VERIFIED
+C-60447,ST.PHILOMENAS FIRST GRADE COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.988312,77.5906058,photon,0.727,6.401,,,3,VERIFIED
+C-62795,Acharya Institute of Allied Health Sciences Soladevanahalli Bengaluru,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.727,15.059,,,3,VERIFIED
+C-66033,ST JEROME FIRST GRADE COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.988312,77.5906058,photon,0.727,6.401,,,3,VERIFIED
+C-16916,"Laxmi memorial College of Hotel Management, near Besant college",Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8776919,74.8407707,photon,0.727,42.263,,,3,VERIFIED
+C-56446,A J Institute of Engineering and Technology Mangaluru,Karnataka,Dakshina Kannada,,"Visvesvaraya Technological University, Belagavi",13.0510297,74.9648434,photon,0.727,38.066,,,3,VERIFIED
+C-62514,vikas First Grade College Mangaluru,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8613851,74.8340819,photon,0.727,42.761,,,3,VERIFIED
+C-47700,ST JOSEPH FIRST GRADE COLLEGE,Karnataka,Mysuru,,"University of Mysore, Mysore",12.311778,76.2890977,photon,0.727,39.797,,,3,VERIFIED
+C-50967,Sri K Puttaswamy First Grade College,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3357941,76.6203309,photon,0.727,5.106,,,3,VERIFIED
+C-72077,MIT FIRST GRADE COLLEGE THANDAVAPURA,Karnataka,Mysuru,,"University of Mysore, Mysore",12.2731135,76.6394612,photon,0.727,3.962,,,3,VERIFIED
+C-53635,Basaveshwara First Grade College Shimoga,Karnataka,Shivamogga,,"Kuvempu University, Shankaraghatta, Shimoga",13.9345195,75.5811598,photon,0.727,0.7,,,3,VERIFIED
+C-73830,AKASH GLOBAL INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.714,15.059,,,3,VERIFIED
+C-75300,SRI VINAYAKA INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.714,15.059,,,3,VERIFIED
+C-76600,JUBILEE MISSION INSTITUTE OF ALLIED HEALTH SCIENCES,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.072655,77.5007589,photon,0.714,15.059,,,3,VERIFIED
+C-40174,Father Muller Homoeopathic Medical College & Hospital,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8671768,74.8617045,photon,0.714,39.858,,,3,VERIFIED
+C-57623,Dharwad Institute of Mental Health and Neurosciences (DIMHANS),Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.4656498,74.9979858,photon,0.714,17.937,,,3,VERIFIED
+C-67974,SSM TRUST SHETTY HOMOEOPATHIC MEDICAL COLLEGE AND HOSPITAL KALABURAGI,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3221001,76.8689221,photon,0.714,13.872,,,3,VERIFIED
+C-40484,Rani Chennamma College of Pharmacy,Karnataka,Belagavi,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.8567995,74.5080313,photon,0.712,52.767,,,3,VERIFIED
+C-40138,Indira Gandhi College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9371781,77.59199,photon,0.712,4.618,,,3,VERIFIED
+C-52319,INFANT JESUS EVENING COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9535975,77.6187875,photon,0.712,7.459,,,3,VERIFIED
+C-62052,NEW PRAGATHI COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.998769,77.5465317,photon,0.712,5.865,,,3,VERIFIED
+C-65039,KENGAL HANUMANTHAIAH INSTITUTE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9549893,77.5915906,photon,0.712,4.572,,,3,VERIFIED
+C-66997,ST JUDE COLLEGE OF NURSINBG,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0264454,77.5915888,photon,0.712,9.982,,,3,VERIFIED
+C-74308,BGS ART AND DESIGN ACADEMY,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.1254802,77.5912713,photon,0.712,20.426,,,3,VERIFIED
+C-75087,VISHWADEEP ARTS COMMERCE AND SCIENCE DEGREE COLLEGE BIDAR,Karnataka,Bidar,,Bidar University,17.9085356,77.5259017,photon,0.712,31.862,,,3,VERIFIED
+C-44939,Shree Devi College of Physiotherapy,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8817406,74.8399714,photon,0.712,42.416,,,3,VERIFIED
+C-63846,INDIAN DESIGN SCHOOL MANGALORE,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8618296,74.8352985,photon,0.712,42.635,,,3,VERIFIED
+C-17692,Bapuji Academy of Managment & Research,Karnataka,Davanagere,,"Davangere University, Davangere",14.4319969,75.941585,photon,0.712,22.959,,,3,VERIFIED
+C-66044,SRI CHANNEGOWDA COLLEGE OF PHYSIOTHERAPY,Karnataka,Kolar,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.113887,78.137883,photon,0.712,15.816,,,3,VERIFIED
+C-75800,AGASTYA NURSING COLLEGE KOPPAL,Karnataka,Koppal,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3538351,76.1547831,photon,0.712,29.785,,,3,VERIFIED
+C-62807,Sri Basaweshwara College Tumkur,Karnataka,Tumakuru,,"Tumkur University, Tumkur",13.6582826,77.2154009,photon,0.712,44.87,,,3,VERIFIED
+C-40097,Shri Dhanvantri Ayurvedic Medical College,Karnataka,Uttara Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.6168949,74.8420765,photon,0.712,24.828,,,3,VERIFIED
+C-64664,SHRI SHARANBASAVESHWAR NURSING COLLEGE VIJAYAPURA,Karnataka,Vijayapura,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.827675,75.709714,photon,0.712,0.836,,,3,VERIFIED
+C-10092,BVVS's BASAVESHWAR ARTS COLLEGE,Karnataka,Bagalkote,,BAGALKOT UNIVERSITY,16.1858995,75.7059144,photon,0.7,16.85,,,3,VERIFIED
+C-10075,GOKAK EDUCATION SOCIETYS COLLEGE OF EDUCATION,Karnataka,Belagavi,,"Rani Channamma University, Belagavi",15.8791447,74.5214268,photon,0.7,50.09,,,3,VERIFIED
+C-10124,KLS GOGTE COLLEGE OF COMMERCE,Karnataka,Belagavi,,"Rani Channamma University, Belagavi",15.8334277,74.5091635,photon,0.7,54.37,,,3,VERIFIED
+C-56703,GLOBAL COLLEGE OF MANAGEMENT STUDIES,Karnataka,Bengaluru Rural,,BENGALURU NORTH UNIVERSITY,13.0279929,77.633825,photon,0.7,36.21,,,3,VERIFIED
+C-73924,J V LAW COLLEGE BANGALORE,Karnataka,Bengaluru Rural,,"Karnataka State Law University, Hubli",12.9817991,77.5759113,photon,0.7,33.969,,,3,VERIFIED
+C-21088,R.V (Rashtreeya Vidyalaya) Teachers College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9431162,77.5807836,photon,0.7,3.312,,,3,VERIFIED
+C-21136,SJES College of Management Studies,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,13.0279929,77.633825,photon,0.7,12.828,,,3,VERIFIED
+C-21174,SJB College of Management Studies,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0279929,77.633825,photon,0.7,12.828,,,3,VERIFIED
+C-21226,Dr. Ambedkar Institute of Management Studies,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9895933,77.554684,photon,0.7,4.852,,,3,VERIFIED
+C-40227,Bangalore City College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.7,3.243,,,3,VERIFIED
+C-40471,The Bangalore Social Social College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.7,9.637,,,3,VERIFIED
+C-44852,DR. B. R.Ambedkar Institute of Nursing Bangalore,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0299055,77.5671803,photon,0.7,9.489,,,3,VERIFIED
+C-55875,SESHADRIPURAM INSTITUTE OF MANAGEMENT STUDIES,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9895933,77.554684,photon,0.7,4.852,,,3,VERIFIED
+C-56644,ASC Degree Evening College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9761551,77.5305492,photon,0.7,3.968,,,3,VERIFIED
+C-56705,Bangalore Baptist College Of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.7,3.243,,,3,VERIFIED
+C-60331,APOORVA INSTITUTE OF MANAGEMENT STUDIES,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9895933,77.554684,photon,0.7,4.852,,,3,VERIFIED
+C-60827,CES INSTITUTE OF FASHION TECHNOLOGY,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9777914,77.6367793,photon,0.7,10.001,,,3,VERIFIED
+C-61182,IMPACT Institute of Management Studies,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9895933,77.554684,photon,0.7,4.852,,,3,VERIFIED
+C-61837,SHRINIDHI COLLEGE OF NURSING BANGALORE,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.7,3.243,,,3,VERIFIED
+C-62792,HCG BANGALORE INSTITUTE OF ONCOLOGY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9643654,77.5897381,photon,0.7,4.721,,,3,VERIFIED
+C-65688,ST XAVIERS DEGREE COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9738168,77.62579,photon,0.7,8.731,,,3,VERIFIED
+C-69749,BGS INSTITUTE OF HOTEL MANAGEMENT,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9784621,77.5867476,photon,0.7,5.332,,,3,VERIFIED
+C-9832,Bangalore Institute of Legal Studies,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",13.034755,77.6092368,photon,0.7,11.735,,,3,VERIFIED
+C-1261,Bhemanna Khandre Institute of Technology,Karnataka,Bidar,,"Visvesvaraya Technological University, Belagavi",18.0341661,77.2122437,photon,0.7,4.136,,,3,VERIFIED
+C-9072,RRKS SCIENCE COLLEGE BIDAR,Karnataka,Bidar,,Bidar University,17.9085356,77.5259017,photon,0.7,31.862,,,3,VERIFIED
+C-1277,ST JOSEPH ENGINEERING COLLEGE,Karnataka,Dakshina Kannada,,"Visvesvaraya Technological University, Belagavi",12.9111862,74.8992977,photon,0.7,36.811,,,3,VERIFIED
+C-9035,C312 S.B College of Science Gulbarga,Karnataka,Kalaburagi,,"Gulbarga University, Gulbarga",17.3384515,76.8549485,photon,0.7,14.125,,,3,VERIFIED
+C-66057,ALPHA DEGREE COLLEGE BANGARPET,Karnataka,Kolar,,BENGALURU NORTH UNIVERSITY,12.9911251,78.1759878,photon,0.7,23.248,,,3,VERIFIED
+C-66647,SMART DEGREE COLLEGE KOLAR,Karnataka,Kolar,,BENGALURU NORTH UNIVERSITY,12.9911251,78.1759878,photon,0.7,23.248,,,3,VERIFIED
+C-73474,SRI YADATORE COLLEGE OF EDUCATION,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3336716,76.6634162,photon,0.7,3.286,,,3,VERIFIED
+C-61183,Sri Basaveshwara Institute of Technology,Karnataka,Tumakuru,,"Visvesvaraya Technological University, Belagavi",13.2653233,76.4302703,photon,0.7,51.683,,,3,VERIFIED
+C-9302,C498 Nivedita Degree College,Karnataka,Yadgir,,RAICHUR UNIVERSITY,16.7480689,77.1351537,photon,0.7,29.528,,,3,VERIFIED
+C-9156,SIDDHARTH ARTS AND COMMERCE DEGREE COLLEGE BIDAR,Karnataka,Bidar,,Bidar University,17.9085356,77.5259017,photon,0.688,31.862,,,3,VERIFIED
+C-17444,JSS Arts Scie& Commerce College Rashtrapathi Road,Karnataka,Mysuru,,"University of Mysore, Mysore",12.286528,76.6597892,photon,0.684,2.129,,,3,VERIFIED
+C-17835,Sri Jagadguru Chandrashekhara Bharathi Memorial College,Karnataka,Chikkamagaluru,,"Kuvempu University, Shankaraghatta, Shimoga",13.4161609,75.2521767,photon,0.679,41.829,,,3,VERIFIED
+C-9811,S.C. Nandimath Law College,Karnataka,Bagalkote,,"Karnataka State Law University, Hubli",16.1827911,75.7047903,photon,0.667,17.005,,,3,VERIFIED
+C-9937,SVM V V SANGHA'S INSTITUTE OF MANGEMENT STUDIES,Karnataka,Bagalkote,,BAGALKOT UNIVERSITY,16.1756049,75.6586295,photon,0.667,14.631,,,3,VERIFIED
+C-8577,Sri. Guruthipperudra College,Karnataka,Ballari,,"Vijayanagara Sri Krishnadevaraya University, Bellary",15.1465174,76.933114,photon,0.667,26.286,,,3,VERIFIED
+C-10046,JAIN COLLEGE OF BBA,Karnataka,Belagavi,,"Rani Channamma University, Belagavi",15.8334187,74.5111858,photon,0.667,54.209,,,3,VERIFIED
+C-10167,SKES'S RPD COLLEGE,Karnataka,Belagavi,,"Rani Channamma University, Belagavi",15.8336838,74.5064455,photon,0.667,54.568,,,3,VERIFIED
+C-20945,Sri Kongadiayappa College,Karnataka,Bengaluru Rural,561203,BENGALURU NORTH UNIVERSITY,13.2887728,77.530918,photon,0.667,23.839,,,3,VERIFIED
+C-40132,Diana College of Nursing,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-40137,Bharathi College of Nursing,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-40188,Harsha College of Nursing,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-40220,Dhanvantari Nursing College,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-44836,Ambika College of Nursing,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-59662,ACHARYA SCHOOL OF LAW,Karnataka,Bengaluru Rural,,"Karnataka State Law University, Hubli",13.0840667,77.4820909,photon,0.667,18.929,,,3,VERIFIED
+C-62157,lakeside college of nursing,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-62160,KKECS COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-62175,Jupiter Institute of Physiotherapy,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9998457,77.5663653,photon,0.667,31.881,,,3,VERIFIED
+C-63589,CAMBRIDGE COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-64610,ATHENA INSTITUTE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9916626,77.6024335,photon,0.667,35.517,,,3,VERIFIED
+C-65837,VAASUDHARA COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-66461,VOGUE BUSINESS SCHOOL,Karnataka,Bengaluru Rural,,BENGALURU NORTH UNIVERSITY,12.897675,77.464436,photon,0.667,34.451,,,3,VERIFIED
+C-66650,HITA COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-67653,SUNFLOWER COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-69007,MARUTHI COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-69008,N R COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,35.385,,,3,VERIFIED
+C-69601,MATHRUSHREE INSTITUTE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9916626,77.6024335,photon,0.667,35.517,,,3,VERIFIED
+C-70607,BLISS COLLEGE OF NURSING,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9708879,77.6356211,photon,0.667,39.781,,,3,VERIFIED
+C-70922,RR INSTITUTE OF PHYSIOTHERAPY,Karnataka,Bengaluru Rural,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0710077,77.5107201,photon,0.667,22.306,,,3,VERIFIED
+C-73389,ANJANI LAW COLLEGE,Karnataka,Bengaluru Rural,,"Karnataka State Law University, Hubli",12.9747615,77.5816294,photon,0.667,34.951,,,3,VERIFIED
+C-1348,Govt. S K S J Technological Institute,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9769516,77.5875106,nominatim,0.667,5.283,,,3,VERIFIED
+C-40065,Sharadadevi College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40066,Rajarajeshwari College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8866478,77.4496797,photon,0.667,12.764,,,3,VERIFIED
+C-40082,Spurthy College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40096,K R College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40102,Hosmat College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-40104,SJB College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40105,Vishwasai College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40107,Gautham College of Pharmacy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.001119,77.5411129,photon,0.667,6.194,,,3,VERIFIED
+C-40124,Aditya College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40125,Oriental College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40149,A J College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40153,Presidency College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0506278,77.5980086,photon,0.667,12.711,,,3,VERIFIED
+C-40155,Kempegowda Institute of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9564316,77.5741194,photon,0.667,2.814,,,3,VERIFIED
+C-40183,Bhuvan College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40190,Sea College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40200,Vijayanagar College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40210,Chinai College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40211,Sneha College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40212,Roohi College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40213,Government Homoeopathic Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9795051,77.5734767,photon,0.667,4.474,,,3,VERIFIED
+C-40234,Abhaya College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40244,Navaneetham College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40258,Kiran College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40265,Manjunatha College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0473955,77.50291,photon,0.667,12.377,,,3,VERIFIED
+C-40297,Royal College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40316,R V College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-40317,Government Unani Medical College,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9795051,77.5734767,photon,0.667,4.474,,,3,VERIFIED
+C-40318,Indian Institute of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0222347,77.5671832,photon,0.667,8.653,,,3,VERIFIED
+C-40329,R V College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9864911,77.5092518,photon,0.667,6.323,,,3,VERIFIED
+C-40351,Gayathri College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40369,Acharya Institute of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0857201,77.4818554,photon,0.667,17.203,,,3,VERIFIED
+C-40404,Vagdevi College Of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40406,P R College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40414,Chinmaya Institute of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0299055,77.5671803,photon,0.667,9.489,,,3,VERIFIED
+C-40418,Sarojini College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40426,Shekar College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40434,Goutham College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9959368,77.5476351,photon,0.667,5.543,,,3,VERIFIED
+C-40447,Ocean College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40450,Hina College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40455,Nightingale College Of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40457,Florence College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-40460,Prajwal College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40462,R R College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40464,Miranda College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40472,KTG College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-40475,Josco College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40482,K N N College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40495,Hosmat College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40496,Bhagath College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.97713,77.4824667,photon,0.667,8.126,,,3,VERIFIED
+C-40505,Gangothri College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40509,Matru College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40522,Sofia College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40537,T. John College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0491279,77.5082522,photon,0.667,12.326,,,3,VERIFIED
+C-40542,Kempegowda College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40558,Manjushree College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40559,Noor College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40566,Adarsha College Of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40567,Global College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40569,Faran College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40572,Jupiter College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40575,Smt. Nagarathanamma College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40580,Brite College Of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40582,Surya College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40584,Sarvodaya College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40590,Heardtland College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40591,Koshys College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40598,M V J College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-40602,Christian College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-44826,Gouthami College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-44830,Shushrutha College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-44832,Goutham College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-44839,Federal College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-44841,Krupanidhi College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-44896,Indoglobe College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-44903,Shri maruthi College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-44908,Shushruti College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-47262,CNK COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9770253,77.6362533,photon,0.667,9.918,,,3,VERIFIED
+C-47378,G R R COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-50031,IMPACT SCHOOL OF ARCHITECTURE,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0840667,77.4820909,photon,0.667,17.027,,,3,VERIFIED
+C-51026,COLUMBIA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-52093,IFIM Law College,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-53294,Acharya School of Design,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,13.0840667,77.4820909,photon,0.667,17.027,,,3,VERIFIED
+C-54658,National College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-55126,Sapthagiri Institute of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0700759,77.5024775,photon,0.667,14.724,,,3,VERIFIED
+C-55938,SURANA EVENING COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-56442,PATEL LAW COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-56453,K S SCHOOL OF ARCHITECTURE,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0840667,77.4820909,photon,0.667,17.027,,,3,VERIFIED
+C-56736,CENTURY COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-56780,BHUVAN LAW COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-57774,PRAYUKTHI INTERNATIONAL COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9394935,77.5654169,photon,0.667,1.79,,,3,VERIFIED
+C-59387,Rajarajeswari College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-59395,ISBR LAW COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.8434069,77.6638135,photon,0.667,16.784,,,3,VERIFIED
+C-59702,C.V. Gurukula Evening College,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-59754,BRV B.Ed COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0718641,77.5114674,photon,0.667,14.6,,,3,VERIFIED
+C-60299,ST PAULS COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",13.0343922,77.5051712,photon,0.667,10.966,,,3,VERIFIED
+C-60444,CHRISTIAN COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-60541,ABBS SCHOOL OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9529035,77.5158003,photon,0.667,3.822,,,3,VERIFIED
+C-60620,HILLSIDE COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-60741,Spurthy College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-60832,IDeA Worldwide College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9874213,77.5948654,photon,0.667,6.655,,,3,VERIFIED
+C-61179,Sophia Evening College,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-61486,SMH COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-61711,VYDEHI INSTITUTE OF PHARMACY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9756295,77.7293135,photon,0.667,19.664,,,3,VERIFIED
+C-61757,Nargund college of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-61758,S V COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-61759,BLOSSOM COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-61829,GOUTHAM COLLEGE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9959368,77.5476351,photon,0.667,5.543,,,3,VERIFIED
+C-61841,ADWIKA INSTITUTE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0299055,77.5671803,photon,0.667,9.489,,,3,VERIFIED
+C-61933,VANSHIKA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-62054,Manjunatha College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-62056,S B COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-62168,MVM College of Physiotherapy,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-62174,SUPRAJA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-62180,Prudence college of PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-62187,PADMA LAW COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-62188,Soundarya College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-62189,karanadu college of law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-62390,SMT G ANURADHA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-62541,Brite Law college,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-62722,Florida college of nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0269256,77.6329391,photon,0.667,12.676,,,3,VERIFIED
+C-62798,RNS SCHOOL OF ARCHITECURE,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",12.9619713,77.5327333,photon,0.667,2.598,,,3,VERIFIED
+C-62808,VIDYODAYA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-62816,SOUTHERN COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-62916,PMS College of Nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-63082,AVISHKAR COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-63228,prestige college of nursing,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-63229,PRESTIGE COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-63259,ADITYA COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-63260,grace international college,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9394935,77.5654169,photon,0.667,1.79,,,3,VERIFIED
+C-63272,AVK EVENING COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-63588,COLUMBIA COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-65045,ISBR EVENING COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-65048,HKBK COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-65052,VYDEHI INSTITUTE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9756295,77.7293135,photon,0.667,19.664,,,3,VERIFIED
+C-65135,BGS EVENING COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-65686,BUNTS SANGHA RNS EVENING COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-65798,KTG COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-66043,M S COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-66474,THE OXFORD SCHOOL OF ARCHITECTURE,Karnataka,Bengaluru Urban,,"Visvesvaraya Technological University, Belagavi",13.0840667,77.4820909,photon,0.667,17.027,,,3,VERIFIED
+C-67354,GLOBAL SCHOOL OF COUNSELLING,Karnataka,Bengaluru Urban,,BENGALURU NORTH UNIVERSITY,12.9755804,77.6052934,photon,0.667,6.79,,,3,VERIFIED
+C-67398,GOVERNMENT R C EVENING COLLEGE,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-67407,SPATIKA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-67427,MGP COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-67699,HOPKINS COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-67973,UNIVERSAL SCHOOL OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9529035,77.5158003,photon,0.667,3.822,,,3,VERIFIED
+C-68721,H K COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-68729,PRINCE COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-72385,RNS EVENING COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-72544,JYOTHY EVENING COLLEGE,Karnataka,Bengaluru Urban,,"Bangalore University, Bangalore",12.9820192,77.615387,photon,0.667,8.094,,,3,VERIFIED
+C-72597,ASTER COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-72724,SPARSH COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-72913,VYMAK COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-72916,ANANYA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-73396,STANFORD SCHOOL OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9529035,77.5158003,photon,0.667,3.822,,,3,VERIFIED
+C-73520,ADITYA COLLEGE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-73543,VYDEHI INSTITUTE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9756295,77.7293135,photon,0.667,19.664,,,3,VERIFIED
+C-73625,D P N COLLEGE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-74102,CURA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-74129,KANAKA SCHOOL OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9529035,77.5158003,photon,0.667,3.822,,,3,VERIFIED
+C-74343,ASTER COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-74585,MOOGAMBIGAI COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-74821,S R S COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9864911,77.5092518,photon,0.667,6.323,,,3,VERIFIED
+C-74932,PARAMANANDA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-75221,BIMS COLLEGE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-75302,BETHEL COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-75344,VSH NURSING COLLEGE,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-75345,BTL COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-75375,DIYA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-75825,VIBRANT LAW COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-76023,VIDYABHARATH COLLEGE OF LAW,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-76507,VIMALALAYA COLLEGE OF NURSING,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,0.667,3.243,,,3,VERIFIED
+C-76583,DHANWANTARI COLLEGE OF PHYSIOTHERAPY,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0271338,77.6330115,photon,0.667,12.698,,,3,VERIFIED
+C-76669,MVM LAW COLLEGE,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-9785,M.S. Ramaiah College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",13.0282769,77.5676949,photon,0.667,9.322,,,3,VERIFIED
+C-9788,Sarvodaya Law College,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-9803,Teachers Law College,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.95096,77.5141937,photon,0.667,3.958,,,3,VERIFIED
+C-9806,Visveswarapura College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-9840,Havanur College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-9842,Panchami College of Law,Karnataka,Bengaluru Urban,,"Karnataka State Law University, Hubli",12.9702427,77.6031866,photon,0.667,6.318,,,3,VERIFIED
+C-40120,Basaveshwara College of Pharmacy,Karnataka,Bidar,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.2607741,76.8104643,photon,0.667,96.423,,,3,VERIFIED
+C-74855,VASANTHA COLLEGE OF PHARMACY,Karnataka,Bidar,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.2607741,76.8104643,photon,0.667,96.423,,,3,VERIFIED
+C-40420,S J M College of Pharmacy,Karnataka,Chitradurga,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.2242365,76.4011678,photon,0.667,16.5,,,3,VERIFIED
+C-70945,BASAVESHWARA COLLEGE OF PHYSIOTHERAPY,Karnataka,Chitradurga,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.2231458,76.414488,photon,0.667,15.386,,,3,VERIFIED
+C-9867,Sarswati Law College,Karnataka,Chitradurga,,"Karnataka State Law University, Hubli",14.2241891,76.4088617,photon,0.667,15.813,,,3,VERIFIED
+C-16824,Sri Narayanguru College,Karnataka,Dakshina Kannada,575003,"Mangalore University, Mangalore",12.8781807,74.8482808,photon,0.667,41.466,,,3,VERIFIED
+C-16828,St. Raymonds College,Karnataka,Dakshina Kannada,575028,"Mangalore University, Mangalore",12.8746179,74.8456628,photon,0.667,41.69,,,3,VERIFIED
+C-16883,Besant Evening College,Karnataka,Dakshina Kannada,575003,"Mangalore University, Mangalore",12.8777304,74.8411132,photon,0.667,42.227,,,3,VERIFIED
+C-40061,Dr. M.V. Shetty College of Physiotherapy,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-40152,Indira College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-40199,Masood College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-40240,Unity College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-40250,Alva's College of MLT,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0215344,74.9686577,photon,0.667,35.637,,,3,VERIFIED
+C-40281,Sahyadri College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-40310,Udupi College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-40361,Alva’s College of Physiotherapy,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0215344,74.9686577,photon,0.667,35.637,,,3,VERIFIED
+C-40423,Zulekha Nursing College,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-40433,City College of MLT,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9033928,74.8737542,photon,0.667,39.28,,,3,VERIFIED
+C-40451,Karavali College of Pharmacy,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9083879,74.8966935,photon,0.667,37.002,,,3,VERIFIED
+C-40454,Alva's College of Nursing,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0215344,74.9686577,photon,0.667,35.637,,,3,VERIFIED
+C-40568,Alva's College of MHA,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0215344,74.9686577,photon,0.667,35.637,,,3,VERIFIED
+C-51371,CANARA EVENING COLLEGE,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",12.8791744,74.8423724,photon,0.667,42.115,,,3,VERIFIED
+C-54029,Alvas Evening College,Karnataka,Dakshina Kannada,,"Mangalore University, Mangalore",13.0264951,74.9663579,photon,0.667,36.176,,,3,VERIFIED
+C-56935,KARAVALI COLLEGE OF PHYSIOTHERAPHY,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9083879,74.8966935,photon,0.667,37.002,,,3,VERIFIED
+C-61932,AALIYAH COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-68736,INDIANA COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-69072,CHRIST COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-70288,MANGALORE COLLEGE OF PHYSIOTHERAPY,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8472563,74.8386771,photon,0.667,42.136,,,3,VERIFIED
+C-73591,Alva's Law college,Karnataka,Dakshina Kannada,,"Karnataka State Law University, Hubli",13.0215344,74.9686577,photon,0.667,35.637,,,3,VERIFIED
+C-73620,MANASWINI COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9033928,74.8737542,photon,0.667,39.28,,,3,VERIFIED
+C-73622,MILAGRES COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8686751,74.8437702,photon,0.667,41.807,,,3,VERIFIED
+C-74038,N E T COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-74510,STG COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-76479,ADYAR LAW COLLEGE,Karnataka,Dakshina Kannada,,"Karnataka State Law University, Hubli",12.8796529,74.8412558,photon,0.667,42.243,,,3,VERIFIED
+C-76688,HIGHLAND COLLEGE OF NURSING,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9246094,74.8449878,photon,0.667,42.882,,,3,VERIFIED
+C-9820,Vivekananda Law College,Karnataka,Dakshina Kannada,,"Karnataka State Law University, Hubli",12.7567459,75.2007,photon,0.667,7.844,,,3,VERIFIED
+C-40328,Bapuji College of Pharmacy,Karnataka,Davanagere,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.4533723,75.9160726,photon,0.667,23.823,,,3,VERIFIED
+C-40474,J J M Medical College,Karnataka,Davanagere,,"Rajiv Gandhi University of Health Sciences, Bangalore",14.4548872,75.9156566,photon,0.667,23.961,,,3,VERIFIED
+C-35457,Sidu Vidya Sansthe Nalanda B.C.A College Vidyaranya,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3602336,75.1082468,photon,0.667,2.927,,,3,VERIFIED
+C-35516,Shri Channabasaveshwar Education Societies Shri. Sai B.Ed College,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3714767,75.1205655,photon,0.667,1.366,,,3,VERIFIED
+C-35530,KSSs B.S.W. College Hubli.,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3714767,75.1205655,photon,0.667,1.366,,,3,VERIFIED
+C-35557,KLESs B.B.A. College Hubli.,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3714767,75.1205655,photon,0.667,1.366,,,3,VERIFIED
+C-40330,Sharabeshwara College of Nursing,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3511361,75.1030239,photon,0.667,3.908,,,3,VERIFIED
+C-40394,Shreeya College of Nursing,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3511361,75.1030239,photon,0.667,3.908,,,3,VERIFIED
+C-62725,Mahaganapati College of Nursing,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3511361,75.1030239,photon,0.667,3.908,,,3,VERIFIED
+C-68733,A G M COLLEGE OF NURSING,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3511361,75.1030239,photon,0.667,3.908,,,3,VERIFIED
+C-69913,KUSHMA COLLEGE OF NURSING,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3511361,75.1030239,photon,0.667,3.908,,,3,VERIFIED
+C-73578,BRIGHT BUSINESS SCHOOL,Karnataka,Dharwad,,"Karnataka University, Dharwad",15.3878265,75.1028505,photon,0.667,3.777,,,3,VERIFIED
+C-74587,V CARE COLLEGE OF NURSING,Karnataka,Dharwad,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3511361,75.1030239,photon,0.667,3.908,,,3,VERIFIED
+C-53328,Shri Sahasrarjun B.Ed. College,Karnataka,Gadag,,"Karnataka University, Dharwad",15.4327075,75.6506547,photon,0.667,3.763,,,3,VERIFIED
+C-57836,VETERINARY COLLEGE GADAG,Karnataka,Gadag,,"Karnataka Vetrinary, Animal & Fisheries Science University, Nandinagar",15.436994,75.669762,photon,0.667,2.589,,,3,VERIFIED
+C-40163,Mangala College of Nursing,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0046393,76.1059391,photon,0.667,7.952,,,3,VERIFIED
+C-40322,Rajeev College of Nursing,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0046393,76.1059391,photon,0.667,7.952,,,3,VERIFIED
+C-40480,Rathna College of Nursing,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0046393,76.1059391,photon,0.667,7.952,,,3,VERIFIED
+C-59503,P G COLLEGE OF NURSING,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0046393,76.1059391,photon,0.667,7.952,,,3,VERIFIED
+C-64503,NAGESH COLLEGE OF NURSING,Karnataka,Hassan,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0046393,76.1059391,photon,0.667,7.952,,,3,VERIFIED
+C-9836,M. Krishana Law College,Karnataka,Hassan,,"Karnataka State Law University, Hubli",13.0210875,76.1024919,photon,0.667,7.866,,,3,VERIFIED
+C-40424,Luqman College of Pharmacy,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3313267,76.8434815,photon,0.667,12.744,,,3,VERIFIED
+C-40448,M R Medical College,Karnataka,Kalaburagi,,"Rajiv Gandhi University of Health Sciences, Bangalore",17.3221001,76.8689221,photon,0.667,13.872,,,3,VERIFIED
+C-9839,Sidhartha Law College,Karnataka,Kalaburagi,,"Karnataka State Law University, Hubli",17.3204493,76.8276338,photon,0.667,10.772,,,3,VERIFIED
+C-67679,SPOORTHI COLLEGE OF NURSING,Karnataka,Koppal,,"Rajiv Gandhi University of Health Sciences, Bangalore",15.3540605,76.1548871,photon,0.667,29.758,,,3,VERIFIED
+C-17559,Basudeva Somani College,Karnataka,Mysuru,,"University of Mysore, Mysore",12.2931898,76.6258432,photon,0.667,3.473,,,3,VERIFIED
+C-17578,D.Banumaiah's Evening College,Karnataka,Mysuru,,"University of Mysore, Mysore",12.304532,76.65184,photon,0.667,0.389,,,3,VERIFIED
+C-17595,Sri Chayadevi College of Education Rajendra Nagar,Karnataka,Mysuru,,"University of Mysore, Mysore",12.3336716,76.6634162,photon,0.667,3.286,,,3,VERIFIED
+C-40119,Farooquia Dental College,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.3428089,76.6523125,photon,0.667,4.197,,,3,VERIFIED
+C-40523,J S S College of Nursing,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.286528,76.6597892,photon,0.667,2.129,,,3,VERIFIED
+C-40579,JSS College of Physiotherapy,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.286528,76.6597892,photon,0.667,2.129,,,3,VERIFIED
+C-72058,PARIVARTHANA BUSINESS SCHOOL,Karnataka,Mysuru,,"University of Mysore, Mysore",12.8976841,77.4644655,photon,0.667,109.77,,,3,VERIFIED
+C-72524,CAUVERY AYURVEDIC MEDICAL COLLEGE AND HOSPITAL MYSORE,Karnataka,Mysuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.8938634,77.4636197,photon,0.667,109.443,,,3,VERIFIED
+C-9808,Vidyavardhaka Law College,Karnataka,Mysuru,,"Karnataka State Law University, Hubli",12.2888413,76.6278864,photon,0.667,3.495,,,3,VERIFIED
+C-9815,S.B.R.R. Mahajan Law College,Karnataka,Mysuru,,"Karnataka State Law University, Hubli",12.2958913,76.6293294,photon,0.667,3.011,,,3,VERIFIED
+C-40388,Navodaya College of Physiotherapy,Karnataka,Raichur,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.1844511,77.3681386,photon,0.667,52.01,,,3,VERIFIED
+C-40528,Navodaya College of Nursing,Karnataka,Raichur,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.1844511,77.3681386,photon,0.667,52.01,,,3,VERIFIED
+C-40551,Navodaya dental College,Karnataka,Raichur,,"Rajiv Gandhi University of Health Sciences, Bangalore",16.1844511,77.3681386,photon,0.667,52.01,,,3,VERIFIED
+C-44872,D492 Rural and Urban Development Society's MSW College Raichur,Karnataka,Raichur,,RAICHUR UNIVERSITY,16.1950276,77.3406368,photon,0.667,49.55,,,3,VERIFIED
+C-9080,D507 Sgreevaari education Trust BBM College Raichur,Karnataka,Raichur,,RAICHUR UNIVERSITY,16.1950276,77.3406368,photon,0.667,49.55,,,3,VERIFIED
+C-40360,National College of Pharmacy,Karnataka,Shivamogga,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.9358016,75.576837,photon,0.667,0.408,,,3,VERIFIED
+C-62519,ACHARYA TULSI NATIONAL EVENING COLLEGE OF COMMERCE,Karnataka,Shivamogga,,"Kuvempu University, Shankaraghatta, Shimoga",13.9358016,75.576837,photon,0.667,0.408,,,3,VERIFIED
+C-40071,Anirudh College of Nursing,Karnataka,Tumakuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0473955,77.50291,photon,0.667,79.002,,,3,VERIFIED
+C-40089,Akshaya College of Nursing,Karnataka,Tumakuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0473955,77.50291,photon,0.667,79.002,,,3,VERIFIED
+C-40269,Shridevi College of Nursing,Karnataka,Tumakuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0473955,77.50291,photon,0.667,79.002,,,3,VERIFIED
+C-51576,Sufiya Law College,Karnataka,Tumakuru,,"Karnataka State Law University, Hubli",13.3383999,77.0974552,photon,0.667,25.082,,,3,VERIFIED
+C-58415,Seshadripuram College Tumakuru,Karnataka,Tumakuru,,"Tumkur University, Tumkur",13.3255507,77.1334208,photon,0.667,29.227,,,3,VERIFIED
+C-65487,MUDRA COLLEGE OF NURSING,Karnataka,Tumakuru,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0473955,77.50291,photon,0.667,79.002,,,3,VERIFIED
+C-76024,AYUSHMAAN LAW COLLEGE,Karnataka,Tumakuru,,"Karnataka State Law University, Hubli",13.3383999,77.0974552,photon,0.667,25.082,,,3,VERIFIED
+C-72866,SECAB LAW COLLEGE,Karnataka,Vijayapura,,"Karnataka State Law University, Hubli",16.8081828,75.7182196,photon,0.667,2.093,,,3,VERIFIED
+C-9822,Anjuman Law College,Karnataka,Vijayapura,,"Karnataka State Law University, Hubli",16.817864,75.723114,photon,0.667,1.176,,,3,VERIFIED
+C-9994,BANJARA B.ED COLLEGE,Karnataka,Vijayapura,,"Rani Channamma University, Belagavi",15.7393671,76.1949612,photon,0.667,131.235,,,3,VERIFIED
+C-54008,SRI SATYAM COLLEGE OF EDUCATION BALLARI,Karnataka,Ballari,,"Vijayanagara Sri Krishnadevaraya University, Bellary",15.1465174,76.933114,photon,0.659,26.286,,,3,VERIFIED
+C-51674,ST. TERESA DEGREE COLLEGE FOR WOMEN,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.988312,77.5906058,photon,0.659,6.401,,,3,VERIFIED
+C-62526,Bengaluru School of Visual Arts Evening,Karnataka,Bengaluru Urban,,BENGALURU CITY UNIVERSITY,12.9500682,77.5058155,photon,0.659,4.849,,,3,VERIFIED
+C-62034,ASILA WOMENS DEGREE COLLEGE KALABURAGI,Karnataka,Kalaburagi,,"Karnataka State Women University, Bijapur",17.3313267,76.8434815,photon,0.659,12.744,,,3,VERIFIED
+C-62531,MATOSHREE WOMENS DEGREE COLLEGE KALABURAGI,Karnataka,Kalaburagi,,"Karnataka State Women University, Bijapur",17.3313267,76.8434815,photon,0.659,12.744,,,3,VERIFIED

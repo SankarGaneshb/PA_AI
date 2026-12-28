@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pragya Amudham AI (PA AI) — Higher Education Atlas</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <style>
+    :root {
+      --bg: #0f172a; --panel: #1e293b; --subpanel: #162032; --border: #334155; --text: #f1f5f9;
+      --muted: #94a3b8; --accent: #38bdf8; --ok: #10b981; --warn: #f59e0b; --err: #ef4444;
+      --legend-bg: rgba(15, 23, 42, 0.92);
+    }
+    body.light-theme {
+      --bg: #f8fafc; --panel: #ffffff; --subpanel: #f1f5f9; --border: #cbd5e1; --text: #0f172a;
+      --muted: #475569; --accent: #0284c7; --ok: #059669; --warn: #d97706; --err: #dc2626;
+      --legend-bg: rgba(255, 255, 255, 0.94);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: var(--panel); border-bottom: 1px solid var(--border); }
+    header h1 { margin: 0; font-size: 18px; font-weight: 600; }
+    .stats-bar { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12px; }
+    .pill { background: var(--bg); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; }
+    .pill b { color: var(--accent); }
+    .theme-btn { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 12px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 20px; background: var(--subpanel); border-bottom: 1px solid var(--border); align-items: center; }
+    select, input, button { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; font-size: 13px; }
+    button { cursor: pointer; background: #0284c7; border-color: #0284c7; font-weight: 500; }
+    button.secondary { background: var(--panel); border-color: var(--border); }
+    button.danger { background: #b91c1c; border-color: #b91c1c; }
+    button.ok { background: #059669; border-color: #059669; }
+    .tabs { display: flex; gap: 4px; margin-left: auto; }
+    .tab-btn { background: var(--panel); border: 1px solid var(--border); }
+    .tab-btn.active { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 600; }
+    #map { height: calc(100vh - 115px); width: 100%; background: #0f172a; }
+    #map.dark-tiles .leaflet-tile-pane {
+      filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(85%);
+    }
+    .map-wrap { position: relative; }
+    .map-legend {
+      position: absolute; bottom: 24px; left: 16px; z-index: 1000;
+      background: var(--legend-bg); backdrop-filter: blur(6px);
+      border: 1px solid var(--border); border-radius: 10px;
+      padding: 10px 14px; font-size: 12px; color: var(--text);
+      min-width: 210px; max-width: 290px; max-height: 260px; overflow-y: auto;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    }
+    .map-legend h4 { margin: 0 0 8px 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); display: flex; justify-content: space-between; align-items: center; }
+    .legend-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; padding: 3px 6px; border-radius: 6px; cursor: pointer; transition: background 0.15s; }
+    .legend-item:hover { background: rgba(56, 189, 248, 0.12); }
+    .legend-item.active { background: rgba(56, 189, 248, 0.22); outline: 1px solid var(--accent); }
+    .legend-item.dimmed { opacity: 0.45; }
+    .legend-clear { font-size: 10px; padding: 2px 6px; border-radius: 4px; text-transform: none; letter-spacing: 0; }
+    .legend-left { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .legend-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #ffffff; flex-shrink: 0; }
+    .legend-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .legend-count { color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 600; }
+    .custom-cluster {
+      background: rgba(15, 23, 42, 0.92);
+      border: 2.5px solid #38bdf8;
+      color: #f8fafc;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 13px;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
+    }
+    .custom-cluster.med { border-color: #f59e0b; box-shadow: 0 0 12px rgba(245, 158, 11, 0.45); }
+    .custom-cluster.lg { border-color: #f43f5e; box-shadow: 0 0 14px rgba(244, 63, 94, 0.5); }
+    .panel-view { display: none; padding: 16px 20px; max-height: calc(100vh - 115px); overflow-y: auto; }
+    .panel-view.active { display: block; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--panel); position: sticky; top: 0; }
+    .badge { padding: 2px 7px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+    .badge.geocoded, .badge.approved { background: rgba(16,185,129,0.2); color: #34d399; }
+    .badge.needs_review { background: rgba(245,158,11,0.2); color: #fbbf24; }
+    .badge.not_found { background: rgba(239,68,68,0.2); color: #f87171; }
+    .edit-inline { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .edit-inline input { width: 110px; padding: 4px 6px; font-size: 12px; }
+    #toast { position: fixed; bottom: 18px; right: 18px; background: var(--panel); border: 1px solid var(--accent); padding: 10px 14px; border-radius: 8px; display: none; z-index: 9999; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pragya Amudham AI (PA AI) — Higher Education Atlas (49,230 AISHE)</h1>
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+      <div class="stats-bar" id="statsBar">Loading stats...</div>
+      <button id="themeBtn" class="theme-btn" onclick="toggleTheme()">🌙 Dark Theme</button>
+    </div>
+  </header>
+
+  <div class="controls">
+    <select id="stateSelect"><option value="">All States (select to filter)</option></select>
+    <select id="districtSelect"><option value="">All Districts</option></select>
+    <select id="statusSelect">
+      <option value="">All Mapped Statuses</option>
+      <option value="geocoded">Geocoded</option>
+      <option value="approved">HIL Approved</option>
+      <option value="needs_review">Needs Review</option>
+    </select>
+    <select id="colorBySelect" onchange="onColorByChange()">
+      <option value="naac" selected>Color by: NAAC Grade</option>
+      <option value="nirf">Color by: NIRF Rank Band</option>
+      <option value="nirf_cat">Color by: NIRF Category</option>
+      <option value="status">Color by: Status</option>
+      <option value="university">Color by: University</option>
+      <option value="management">Color by: Management</option>
+    </select>
+    <label style="display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);cursor:pointer;">
+      <input id="clusterToggle" type="checkbox" checked onchange="loadMapData()" /> Cluster
+    </label>
+    <input id="searchInput" type="text" placeholder="Search name, AISHE, university..." />
+    <button onclick="loadMapData()">Apply</button>
+    <button class="ok" onclick="exportStateMyMaps()">Export My Maps CSV/KML</button>
+    <button class="secondary" onclick="document.getElementById('naacFileInput').click()">Import NAAC CSV/XLSX</button>
+    <button class="secondary" onclick="syncLiveNirf()">Sync Live NIRF</button>
+    <button class="secondary" onclick="runLiveGeocode()">Live Geocode (25)</button>
+    <input id="naacFileInput" type="file" accept=".csv,.xlsx,.xls" style="display:none" onchange="uploadNaacFile(this)" />
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('map', this)">Map</button>
+      <button class="tab-btn" onclick="switchTab('review', this)">HIL Review Queue</button>
+      <button class="tab-btn" onclick="switchTab('duplicates', this)">Duplicates</button>
+    </div>
+  </div>
+
+  <div id="mapWrap" class="map-wrap">
+    <div id="map"></div>
+    <div id="mapLegend" class="map-legend"><h4>Legend</h4><div style="color:var(--muted)">Loading...</div></div>
+  </div>
+  <div id="reviewView" class="panel-view"></div>
+  <div id="duplicatesView" class="panel-view"></div>
+  <div id="toast"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script>
+    const map = L.map('map').setView([20.5937, 78.9629], 5);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+    function applyTheme(theme) {
+      const isLight = theme === 'light';
+      document.body.classList.toggle('light-theme', isLight);
+      document.getElementById('map').classList.toggle('dark-tiles', !isLight);
+      document.getElementById('themeBtn').textContent = isLight ? '🌙 Switch to Dark' : '☀️ Switch to Light';
+      localStorage.setItem('atlas_theme', theme);
+    }
+
+    function toggleTheme() {
+      const next = document.body.classList.contains('light-theme') ? 'dark' : 'light';
+      applyTheme(next);
+    }
+
+    applyTheme(localStorage.getItem('atlas_theme') || 'dark');
+
+    let clusterGroup = L.markerClusterGroup({
+      maxClusterRadius: 35,
+      iconCreateFunction: (cluster) => {
+        const count = cluster.getChildCount();
+        const size = count >= 100 ? 42 : count >= 10 ? 36 : 30;
+        const cls = count >= 100 ? 'lg' : count >= 10 ? 'med' : '';
+        return L.divIcon({
+          html: `<div class="custom-cluster ${cls}" style="width:${size}px;height:${size}px">${count}</div>`,
+          className: '',
+          iconSize: L.point(size, size)
+        });
+      }
+    });
+    clusterGroup.on('clustermouseover', (a) => {
+      const children = a.layer.getAllChildMarkers();
+      const distCounts = {};
+      for (const m of children) {
+        const d = m.options.collegeDistrict || 'Unknown';
+        distCounts[d] = (distCounts[d] || 0) + 1;
+      }
+      const summary = Object.entries(distCounts)
+        .sort((x, y) => y[1] - x[1])
+        .slice(0, 4)
+        .map(([d, c]) => `${d}: <b>${c}</b>`)
+        .join('<br/>');
+      a.layer.bindTooltip(`<div><b>${children.length} colleges</b><br/>${summary}</div>`, { sticky: true, direction: 'top' }).openTooltip();
+    });
+    let plainLayer = L.layerGroup();
+    map.addLayer(clusterGroup);
+
+    const PALETTE = ['#fb7185', '#38bdf8', '#34d399', '#fbbf24', '#c084fc', '#22d3ee', '#f472b6', '#a3e635', '#fb923c', '#818cf8'];
+
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.style.display = 'block';
+      setTimeout(() => { el.style.display = 'none'; }, 3500);
+    }
+
+    function switchTab(tab, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('mapWrap').style.display = tab === 'map' ? 'block' : 'none';
+      document.getElementById('reviewView').classList.toggle('active', tab === 'review');
+      document.getElementById('duplicatesView').classList.toggle('active', tab === 'duplicates');
+      if (tab === 'map') setTimeout(() => map.invalidateSize(), 100);
+      if (tab === 'review') loadReviewQueue('review');
+      if (tab === 'duplicates') loadReviewQueue('duplicates');
+    }
+
+    async function loadStatsAndFilters() {
+      const [statsRes, filtersRes] = await Promise.all([
+        fetch('/api/stats').then(r => r.json()),
+        fetch('/api/filters').then(r => r.json())
+      ]);
+      const s = statsRes.summary;
+      document.getElementById('statsBar').innerHTML = `
+        <span class="pill">Total: <b>${s.total}</b></span>
+        <span class="pill">Mapped: <b>${(s.geocoded || 0) + (s.approved || 0)}</b></span>
+        <span class="pill">Needs Review: <b>${s.needs_review || 0}</b></span>
+        <span class="pill">Pending: <b>${s.pending || 0}</b></span>
+        <span class="pill">Duplicates: <b>${s.duplicates || 0}</b></span>
+        <span class="pill" id="quotaPill">Quota: <b>...</b></span>
+      `;
+      loadQuota();
+
+      const stateSel = document.getElementById('stateSelect');
+      filtersRes.states.forEach(st => {
+        const opt = document.createElement('option');
+        opt.value = st;
+        opt.textContent = st;
+        stateSel.appendChild(opt);
+      });
+      stateSel.addEventListener('change', async () => {
+        const distSel = document.getElementById('districtSelect');
+        distSel.innerHTML = '<option value="">All Districts</option>';
+        if (stateSel.value) {
+          const dRes = await fetch('/api/filters?state=' + encodeURIComponent(stateSel.value)).then(r => r.json());
+          dRes.districts.forEach(d => {
+            const opt = document.createElement('option');
+            opt.value = d; opt.textContent = d;
+            distSel.appendChild(opt);
+          });
+        }
+      });
+    }
+
+    const NIRF_CAT_COLORS = {
+      'Multi-Category (2+)': '#f43f5e',
+      Colleges: '#10b981',
+      Engineering: '#38bdf8',
+      Management: '#fbbf24',
+      Pharmacy: '#c084fc',
+      Medical: '#22d3ee',
+      Law: '#fb923c',
+      Architecture: '#a3e635',
+      Overall: '#818cf8'
+    };
+
+    function getCategoryAndColor(r, colorBy, dynamicMap) {
+      const entries = r.nirf_entries || (r.nirf_rank ? [{ category: r.nirf_category, rank: r.nirf_rank, score: r.nirf_score, pdf_url: r.nirf_pdf_url }] : []);
+      const bestEntry = entries[0];
+
+      if (colorBy === 'status') {
+        if (r.status === 'approved') return { label: 'HIL Approved', color: '#0284c7' };
+        if (r.status === 'geocoded') return { label: 'Verified / Geocoded', color: '#059669' };
+        if (r.geocode_source === 'district_centroid') return { label: 'District Centroid (Needs Review)', color: '#9333ea' };
+        return { label: 'Low Confidence (Needs Review)', color: '#d97706' };
+      }
+      if (colorBy === 'naac') {
+        const g = (r.naac_grade || '').toUpperCase().trim();
+        if (g === 'A++') return { label: 'NAAC A++', color: '#10b981' };
+        if (g === 'A+') return { label: 'NAAC A+', color: '#22d3ee' };
+        if (g === 'A') return { label: 'NAAC A', color: '#38bdf8' };
+        if (g === 'B++') return { label: 'NAAC B++', color: '#fbbf24' };
+        if (g === 'B+') return { label: 'NAAC B+', color: '#fb923c' };
+        if (g) return { label: `NAAC ${g}`, color: '#f43f5e' };
+        return { label: 'NAAC Not Listed', color: '#64748b' };
+      }
+      if (colorBy === 'nirf') {
+        const rank = bestEntry?.rank;
+        if (rank && rank <= 50) return { label: 'NIRF Top 50', color: '#10b981' };
+        if (rank && rank <= 100) return { label: 'NIRF 51–100', color: '#38bdf8' };
+        if (rank) return { label: 'NIRF Ranked (101+)', color: '#c084fc' };
+        return { label: 'Not NIRF Ranked', color: '#64748b' };
+      }
+      if (colorBy === 'nirf_cat') {
+        if (!entries.length) return { label: 'Not NIRF Ranked', color: '#64748b' };
+        if (entries.length > 1) return { label: 'Multi-Category (2+)', color: NIRF_CAT_COLORS['Multi-Category (2+)'] };
+        const cat = entries[0].category || 'Overall';
+        return { label: cat, color: NIRF_CAT_COLORS[cat] || '#38bdf8' };
+      }
+      const key = (colorBy === 'university' ? r.university_name : r.management) || 'Other / Unknown';
+      if (!dynamicMap.has(key)) {
+        const idx = dynamicMap.size;
+        const color = idx < PALETTE.length ? PALETTE[idx] : '#64748b';
+        dynamicMap.set(key, color);
+      }
+      return { label: key, color: dynamicMap.get(key) };
+    }
+
+    const NAAC_ORDER = ['NAAC A++', 'NAAC A+', 'NAAC A', 'NAAC B++', 'NAAC B+', 'NAAC B', 'NAAC C', 'NAAC Not Listed'];
+    const NIRF_ORDER = ['NIRF Top 50', 'NIRF 51–100', 'NIRF Ranked (101+)', 'Not NIRF Ranked'];
+
+    let lastLoadedRows = [];
+    let activeLegendFilter = 'NAAC A++';
+
+    function renderLegend(countsMap, colorBy) {
+      const titleMap = {
+        status: 'Legend — Verification Status',
+        university: 'Legend — University',
+        management: 'Legend — Management',
+        naac: 'Legend — NAAC Grade',
+        nirf: 'Legend — NIRF Rank Band',
+        nirf_cat: 'Legend — NIRF Category'
+      };
+      const entries = [...countsMap.entries()].sort((a, b) => {
+        if (colorBy === 'naac') {
+          const ia = NAAC_ORDER.indexOf(a[0]);
+          const ib = NAAC_ORDER.indexOf(b[0]);
+          return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        }
+        if (colorBy === 'nirf') {
+          const ia = NIRF_ORDER.indexOf(a[0]);
+          const ib = NIRF_ORDER.indexOf(b[0]);
+          return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+        }
+        return b[1].count - a[1].count;
+      });
+      const clearBtn = activeLegendFilter
+        ? `<button class="secondary legend-clear" onclick="toggleLegendFilter(null)">Clear</button>`
+        : '';
+      const html = entries.length
+        ? entries.map(([label, info]) => {
+            const cls = activeLegendFilter
+              ? (activeLegendFilter === label ? 'active' : 'dimmed')
+              : '';
+            const safeLabel = label.replace(/'/g, "\\'");
+            return `
+            <div class="legend-item ${cls}" title="Click to filter: ${label}" onclick="toggleLegendFilter('${safeLabel}')">
+              <div class="legend-left">
+                <span class="legend-dot" style="background:${info.color}"></span>
+                <span class="legend-label">${label}</span>
+              </div>
+              <span class="legend-count">${info.count}</span>
+            </div>`;
+          }).join('')
+        : '<div style="color:var(--muted)">No mapped colleges in view</div>';
+      document.getElementById('mapLegend').innerHTML = `<h4><span>${titleMap[colorBy] || 'Legend'}</span>${clearBtn}</h4>${html}`;
+    }
+
+    function toggleLegendFilter(label) {
+      activeLegendFilter = (label === null || activeLegendFilter === label) ? null : label;
+      renderMapMarkers(false);
+    }
+
+    function renderMapMarkers(fit = true) {
+      const colorBy = document.getElementById('colorBySelect').value;
+      const useCluster = document.getElementById('clusterToggle').checked;
+
+      clusterGroup.clearLayers();
+      plainLayer.clearLayers();
+      map.removeLayer(clusterGroup);
+      map.removeLayer(plainLayer);
+      const targetLayer = useCluster ? clusterGroup : plainLayer;
+      map.addLayer(targetLayer);
+
+      const dynamicMap = new Map();
+      const legendCounts = new Map();
+      const bounds = [];
+
+      for (const r of lastLoadedRows) {
+        const { label, color } = getCategoryAndColor(r, colorBy, dynamicMap);
+        if (label === 'Not NIRF Ranked' || label === 'NAAC Not Listed') continue;
+        if (!legendCounts.has(label)) legendCounts.set(label, { color, count: 0 });
+        legendCounts.get(label).count++;
+
+        if (activeLegendFilter && label !== activeLegendFilter) continue;
+
+        const marker = L.circleMarker([r.lat, r.lng], {
+          radius: 8, fillColor: color, color: '#ffffff', weight: 2, fillOpacity: 0.95,
+          collegeDistrict: r.district
+        });
+        const byCat = {};
+        for (const e of (r.nirf_entries || [])) {
+          if (!byCat[e.category]) byCat[e.category] = [];
+          byCat[e.category].push(e);
+        }
+        let nirfHtml = ' Not listed';
+        if (r.nirf_entries && r.nirf_entries.length) {
+          nirfHtml = Object.entries(byCat).map(([cat, list]) => {
+            const sorted = [...list].sort((a, b) => a.year - b.year);
+            if (sorted.length > 1) {
+              const w = 240, h = 92, padX = 24, padY = 18;
+              const ranks = sorted.map(d => d.rank || 100);
+              const scores = sorted.map(d => d.score || 0);
+              const minR = Math.min(...ranks), maxR = Math.max(...ranks);
+              const minS = Math.min(...scores), maxS = Math.max(...scores);
+              const xAt = i => padX + (i * (w - 2 * padX)) / (sorted.length - 1);
+              // Invert Y for Rank (lower rank number = higher on chart)
+              const yRank = v => padY + ((v - minR) / (maxR - minR || 1)) * (h - 2 * padY);
+              const yScore = v => (h - padY) - ((v - minS) / (maxS - minS || 1)) * (h - 2 * padY);
+              const rankPts = sorted.map((d, i) => `${xAt(i)},${yRank(d.rank)}`).join(' ');
+              const scorePts = sorted.map((d, i) => `${xAt(i)},${yScore(d.score || 0)}`).join(' ');
+              const pdfLinks = sorted.map(d => d.pdf_url ? `<a href="${d.pdf_url}" target="_blank">${d.year} PDF↗</a>` : d.year).join(' · ');
+              return `
+                <div style="margin:4px 0 6px 0;padding:5px 6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px">
+                  <div style="font-size:11px;font-weight:600;color:#0f172a;display:flex;justify-content:space-between">
+                    <span>${cat} Trend</span>
+                    <span><span style="color:#0284c7">● Rank</span> &nbsp;<span style="color:#059669">● Score</span></span>
+                  </div>
+                  <svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block;margin-top:2px">
+                    <polyline fill="none" stroke="#0284c7" stroke-width="2" points="${rankPts}" />
+                    <polyline fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="3,2" points="${scorePts}" />
+                    ${sorted.map((d, i) => `
+                      <circle cx="${xAt(i)}" cy="${yRank(d.rank)}" r="3" fill="#0284c7" />
+                      <text x="${xAt(i)}" y="${yRank(d.rank) - 5}" font-size="9" text-anchor="middle" fill="#0284c7" font-weight="700">#${d.rank}</text>
+                      <circle cx="${xAt(i)}" cy="${yScore(d.score || 0)}" r="3" fill="#059669" />
+                      <text x="${xAt(i)}" y="${yScore(d.score || 0) + 11}" font-size="9" text-anchor="middle" fill="#059669">${d.score ?? ''}</text>
+                      <text x="${xAt(i)}" y="${h - 2}" font-size="9" text-anchor="middle" fill="#475569">${d.year}</text>
+                    `).join('')}
+                  </svg>
+                  <div style="font-size:10px;color:#475569">${pdfLinks}</div>
+                </div>`;
+            }
+            return sorted.map(e =>
+              `<br/>&nbsp;&nbsp;• <b>${e.year || 2025} ${e.category}:</b> Rank #${e.rank}${e.score != null ? ' · Score ' + e.score : ''}${e.pdf_url ? ` · <a href="${e.pdf_url}" target="_blank">PDF ↗</a>` : ''}`
+            ).join('');
+          }).join('');
+        }
+        marker.bindPopup(`
+          <div style="min-width:220px;color:#0f172a">
+            <b>${r.clean_name}</b><br/>
+            <small>AISHE: ${r.aishe_code} | ${r.status} (${r.geocode_source}, ${r.confidence})</small><br/>
+            <hr style="margin:6px 0"/>
+            <b>University:</b> ${r.university_name || 'N/A'}<br/>
+            <b>District:</b> ${r.district}, ${r.state}<br/>
+            <b>Management:</b> ${r.management || 'N/A'}<br/>
+            <b>NIRF:</b> ${nirfHtml}<br/>
+            <b>NAAC:</b> ${r.naac_grade ? `Grade ${r.naac_grade}${r.naac_cgpa ? ' (CGPA ' + r.naac_cgpa + ')' : ''}${r.naac_cycle ? ' · Cycle ' + r.naac_cycle : ''}${r.naac_declared ? ' · ' + r.naac_declared : ''}` : 'Not imported'} · <a href="https://assessmentonline.naac.gov.in/public/index.php/hei_dashboard" target="_blank">NAAC HEI Dashboard ↗</a><br/>
+            <b>Address:</b> ${r.formatted_address || 'N/A'}<br/>
+            ${r.website ? `<a href="${r.website.startsWith('http') ? r.website : 'https://' + r.website}" target="_blank">Website</a> | ` : ''}
+            <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.clean_name + ' ' + r.district + ' ' + r.state)}" target="_blank">Google Maps</a> |
+            <a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${r.lat},${r.lng}" target="_blank">3D Street View ↗</a>
+            <div style="margin-top:6px">
+              <button style="padding:3px 8px;font-size:11px" onclick="loadAiInsight('${r.aishe_code}')">✨ AI Review Summary</button>
+              <div id="insight_${r.aishe_code}" style="margin-top:5px;font-size:11px;color:#334155;white-space:pre-wrap"></div>
+            </div>
+          </div>
+        `);
+        targetLayer.addLayer(marker);
+        bounds.push([r.lat, r.lng]);
+      }
+      renderLegend(legendCounts, colorBy);
+      if (fit && bounds.length > 0) map.fitBounds(bounds, { padding: [30, 30] });
+    }
+
+    function onColorByChange() {
+      const colorBy = document.getElementById('colorBySelect').value;
+      if (colorBy === 'naac') activeLegendFilter = 'NAAC A++';
+      else if (colorBy === 'nirf') activeLegendFilter = 'NIRF Top 50';
+      else activeLegendFilter = null;
+      loadMapData();
+    }
+
+    async function loadMapData() {
+      const params = new URLSearchParams({
+        state: document.getElementById('stateSelect').value,
+        district: document.getElementById('districtSelect').value,
+        status: document.getElementById('statusSelect').value,
+        q: document.getElementById('searchInput').value,
+        limit: '10000'
+      });
+      const data = await fetch('/api/colleges?' + params.toString()).then(r => r.json());
+      lastLoadedRows = data.rows || [];
+      const colorBy = document.getElementById('colorBySelect').value;
+      if (colorBy === 'naac' && activeLegendFilter === 'NAAC A++' && !lastLoadedRows.some(r => (r.naac_grade || '').toUpperCase().trim() === 'A++')) {
+        activeLegendFilter = null;
+      }
+      if (colorBy === 'nirf' && activeLegendFilter === 'NIRF Top 50' && !lastLoadedRows.some(r => r.nirf_rank && r.nirf_rank <= 50)) {
+        activeLegendFilter = null;
+      }
+      renderMapMarkers(true);
+      toast(`Loaded ${data.count} mapped colleges`);
+    }
+
+    async function loadReviewQueue(mode) {
+      const state = document.getElementById('stateSelect').value;
+      const data = await fetch(`/api/review-queue?mode=${mode}&state=${encodeURIComponent(state)}&limit=100`).then(r => r.json());
+      const target = document.getElementById(mode === 'review' ? 'reviewView' : 'duplicatesView');
+
+      if (!data.rows.length) {
+        target.innerHTML = `<p style="color:var(--muted)">No items in ${mode} queue for the current filter.</p>`;
+        return;
+      }
+
+      if (mode === 'duplicates') {
+        const auditRes = await fetch(`/api/duplicates/audit?state=${encodeURIComponent(state)}&limit=200`).then(r => r.json());
+        const flaggedHtml = data.rows.length ? `
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+            <h3>Flagged Duplicates (${data.rows.length})</h3>
+            <button class="danger" onclick="purgeDuplicates()">Purge All Flagged Duplicates</button>
+          </div>
+          <table>
+            <thead><tr><th>AISHE</th><th>College Name</th><th>District / State</th><th>Duplicate Of</th><th>Actions</th></tr></thead>
+            <tbody>
+              ${data.rows.map(r => `
+                <tr>
+                  <td>${r.aishe_code}</td>
+                  <td>${r.raw_name}</td>
+                  <td>${r.district}, ${r.state}</td>
+                  <td><b>${r.canonical_code || ''}</b>: ${r.canonical_name || ''}</td>
+                  <td>
+                    <button class="secondary" onclick="unflagDup('${r.aishe_code}')">Keep (Not Dup)</button>
+                    <button class="danger" onclick="deleteCollege('${r.aishe_code}')">Delete</button>
+                  </td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>` : `<p style="color:var(--muted)">No active flagged duplicates for the current filter.</p>`;
+
+        const auditRows = auditRes.rows || [];
+        const auditHtml = `
+          <div style="margin-top:24px;border-top:1px solid var(--border);padding-top:16px">
+            <h3>Removed Duplicates Audit Log (${auditRows.length})</h3>
+            ${auditRows.length ? `
+              <table>
+                <thead><tr><th>AISHE</th><th>Removed College Name</th><th>District / State</th><th>Duplicate Of</th><th>Reason & Removed At</th><th>Action</th></tr></thead>
+                <tbody>
+                  ${auditRows.map(a => `
+                    <tr>
+                      <td>${a.aishe_code}</td>
+                      <td>${a.raw_name}</td>
+                      <td>${a.district}, ${a.state}</td>
+                      <td><b>${a.duplicate_of || ''}</b>: ${a.canonical_name || ''}</td>
+                      <td><small>${a.duplicate_reason || a.removed_action}<br/>${a.removed_at}</small></td>
+                      <td><button class="ok" onclick="restoreDup('${a.aishe_code}')">Restore</button></td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            ` : `<p style="color:var(--muted)">No removed duplicates recorded in the audit log yet.</p>`}
+          </div>`;
+
+        target.innerHTML = flaggedHtml + auditHtml;
+      } else {
+        target.innerHTML = `
+          <h3>Human-in-the-Loop (HIL) Review Queue (${data.rows.length})</h3>
+          <table>
+            <thead><tr><th>AISHE & Source</th><th>Excel Raw & Parsed Provenance</th><th>University & District</th><th>Geocoder Match</th><th>Coordinates & Approve</th></tr></thead>
+            <tbody>
+              ${data.rows.map(r => {
+                const site = r.website && r.website !== '-' && r.website.length > 3 ? r.website : '';
+                const siteUrl = site ? (site.startsWith('http') ? site : 'https://' + site) : '';
+                const searchName = r.campus_name || r.clean_name;
+                return `
+                <tr>
+                  <td><b>${r.aishe_code}</b><br/><span class="badge ${r.status}">${r.status}</span><br/><small>${r.geocode_source || 'none'} (${r.confidence})</small></td>
+                  <td>
+                    <b>${searchName}</b><br/>
+                    ${r.trust_name ? `<small style="color:var(--accent)"><b>Trust/Society:</b> ${r.trust_name}</small><br/>` : ''}
+                    <small style="color:var(--muted)"><b>Excel Raw:</b> ${r.raw_name}</small><br/>
+                    ${r.extracted_address ? `<small style="color:var(--muted)"><b>Parsed Addr:</b> ${r.extracted_address}${r.pincode ? ' (' + r.pincode + ')' : ''}</small><br/>` : ''}
+                    ${siteUrl ? `<a style="color:var(--accent);font-size:12px" href="${siteUrl}" target="_blank">Website ↗</a> · ` : ''}
+                    <a style="color:var(--accent);font-size:12px" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(searchName + ' ' + r.district + ' ' + r.state)}" target="_blank">Google Maps ↗</a>
+                  </td>
+                  <td><small>${r.university_name || 'N/A'}</small><br/><b>${r.district}</b>, ${r.state}</td>
+                  <td><small style="color:var(--muted)">${r.formatted_address || 'No match yet'}</small></td>
+                  <td>
+                    <div class="edit-inline">
+                      <input id="lat_${r.aishe_code}" value="${r.lat ?? ''}" placeholder="Lat" />
+                      <input id="lng_${r.aishe_code}" value="${r.lng ?? ''}" placeholder="Lng" />
+                      <input id="note_${r.aishe_code}" value="" placeholder="Notes (optional)" style="width:130px" />
+                      <button class="ok" onclick="approveRow('${r.aishe_code}')">Approve</button>
+                    </div>
+                    <div class="edit-inline" style="margin-top:6px">
+                      <select id="naac_grade_${r.aishe_code}" style="padding:4px 6px;font-size:12px">
+                        <option value="">NAAC Grade...</option>
+                        ${['A++','A+','A','B++','B+','B','C'].map(g => `<option value="${g}" ${r.naac_grade === g ? 'selected' : ''}>${g}</option>`).join('')}
+                      </select>
+                      <input id="naac_cgpa_${r.aishe_code}" value="${r.naac_cgpa ?? ''}" placeholder="CGPA" style="width:65px" />
+                      <button class="secondary" onclick="saveNaacRow('${r.aishe_code}')">Save NAAC</button>
+                    </div>
+                  </td>
+                </tr>`;
+              }).join('')}
+            </tbody>
+          </table>`;
+      }
+    }
+
+    async function approveRow(aishe) {
+      const lat = document.getElementById('lat_' + aishe).value;
+      const lng = document.getElementById('lng_' + aishe).value;
+      const notesEl = document.getElementById('note_' + aishe);
+      const review_notes = notesEl ? notesEl.value : '';
+      const res = await fetch(`/api/colleges/${encodeURIComponent(aishe)}/approve`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ lat, lng, review_notes })
+      }).then(r => r.json());
+      if (res.ok) {
+        toast(`Approved ${aishe}`);
+        loadReviewQueue('review');
+        loadStatsAndFilters();
+      } else {
+        toast(res.error || 'Failed');
+      }
+    }
+
+    async function unflagDup(aishe) {
+      await fetch(`/api/colleges/${encodeURIComponent(aishe)}/unflag-duplicate`, { method: 'POST' });
+      toast(`Kept ${aishe}`);
+      loadReviewQueue('duplicates');
+      loadStatsAndFilters();
+    }
+
+    async function deleteCollege(aishe) {
+      await fetch(`/api/colleges/${encodeURIComponent(aishe)}`, { method: 'DELETE' });
+      toast(`Moved ${aishe} to duplicate audit log`);
+      loadReviewQueue('duplicates');
+      loadStatsAndFilters();
+    }
+
+    async function restoreDup(aishe) {
+      const res = await fetch(`/api/duplicates/restore/${encodeURIComponent(aishe)}`, { method: 'POST' }).then(r => r.json());
+      if (res.ok) {
+        toast(`Restored ${aishe}`);
+        loadReviewQueue('duplicates');
+        loadStatsAndFilters();
+      } else {
+        toast(res.error || 'Restore failed');
+      }
+    }
+
+    async function purgeDuplicates() {
+      const state = document.getElementById('stateSelect').value;
+      const res = await fetch('/api/duplicates/purge', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ state })
+      }).then(r => r.json());
+      toast(`Purged ${res.purged} duplicate rows`);
+      loadReviewQueue('duplicates');
+      loadStatsAndFilters();
+    }
+
+    async function exportStateMyMaps() {
+      const state = document.getElementById('stateSelect').value;
+      const res = await fetch('/api/export', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ state })
+      }).then(r => r.json());
+      toast(`Exported ${res.files.length} My Maps CSV/KML file(s) to exports/`);
+    }
+
+    async function saveNaacRow(aishe) {
+      const grade = document.getElementById('naac_grade_' + aishe).value;
+      const cgpa = document.getElementById('naac_cgpa_' + aishe).value;
+      if (!grade) { toast('Select a NAAC grade first'); return; }
+      const res = await fetch('/api/naac/update', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ aishe_code: aishe, grade, cgpa })
+      }).then(r => r.json());
+      if (res.ok) {
+        toast(`Saved NAAC ${grade} for ${aishe}`);
+      } else {
+        toast(res.error || 'Failed to save NAAC');
+      }
+    }
+
+    function uploadNaacFile(input) {
+      const file = input.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = async () => {
+        const base64 = reader.result.split(',')[1];
+        toast('Importing NAAC file...');
+        const res = await fetch('/api/naac/upload', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ base64 })
+        }).then(r => r.json());
+        if (res.ok) {
+          toast(`NAAC imported: ${res.imported} rows (${res.matched} matched)`);
+          loadMapData();
+        } else {
+          toast(res.error || 'NAAC upload failed');
+        }
+        input.value = '';
+      };
+      reader.readAsDataURL(file);
+    }
+
+    async function syncLiveNirf() {
+      const state = document.getElementById('stateSelect').value;
+      toast(`Syncing live NIRF 2025 (${state || 'All India'})...`);
+      const res = await fetch('/api/sync/nirf', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ year: 2025, state })
+      }).then(r => r.json());
+      if (res.ok) {
+        toast(`NIRF synced: ${res.totalFetched} stored, ${res.totalMatched} matched`);
+        loadMapData();
+      } else {
+        toast(res.error || 'NIRF sync failed');
+      }
+    }
+
+    async function runLiveGeocode() {
+      const state = document.getElementById('stateSelect').value;
+      toast(`Running live geocode batch (${state || 'All India'}, limit 25)...`);
+      const res = await fetch('/api/geocode/run', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ state, limit: 25 })
+      }).then(r => r.json());
+      if (res.ok) {
+        const s = res.stats;
+        toast(`Geocode done: geocoded=${s.geocoded}, needs_review=${s.needs_review}`);
+        loadStatsAndFilters();
+        loadMapData();
+      } else {
+        toast(res.error || 'Geocode failed');
+      }
+    }
+
+    async function loadQuota() {
+      try {
+        const q = await fetch('/api/quota').then(r => r.json());
+        const el = document.getElementById('quotaPill');
+        if (el) {
+          el.innerHTML = `Free Quota: <b>G ${q.google_places.calls_used}/${q.google_places.max_calls} · AI ${q.gemini_maps.calls_used}/${q.gemini_maps.max_calls}</b>`;
+        }
+      } catch (_) {}
+    }
+
+    async function loadAiInsight(aishe) {
+      const box = document.getElementById('insight_' + aishe);
+      if (box) box.textContent = 'Fetching grounded review summary...';
+      const res = await fetch('/api/insights/fetch', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ aishe_code: aishe })
+      }).then(r => r.json());
+      if (res.ok && res.insight) {
+        const links = (res.insight.maps_links || []).map(l => `<a href="${l.uri}" target="_blank">${l.title} ↗</a>`).join(' · ');
+        box.innerHTML = `${res.insight.summary_text}${links ? '<br/>' + links : ''}`;
+        loadQuota();
+      } else {
+        box.textContent = res.error || 'Failed to fetch AI summary';
+      }
+    }
+
+    loadStatsAndFilters().then(loadMapData);
+  </script>
+</body>
+</html>

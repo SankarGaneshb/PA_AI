@@ -1,0 +1,23 @@
+{
+  "name": "pragya-amudham-ai",
+  "version": "1.0.0",
+  "main": "src/server/server.js",
+  "scripts": {
+    "ingest": "node src/pipeline/ingest.js",
+    "geocode": "node src/pipeline/geocode.js",
+    "recheck": "node src/pipeline/recheck_review.js",
+    "sync-nirf": "node src/pipeline/sync_nirf.js",
+    "import-naac": "node src/pipeline/import_naac.js",
+    "triage": "node src/pipeline/triage.js",
+    "export": "node src/pipeline/export_mymaps.js",
+    "serve": "node src/server/server.js",
+    "test": "node --test tests/parser.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Pragya Amudham AI (PA AI) — Higher Education Atlas, Geocoder, HIL Review & Accreditation Pipeline",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

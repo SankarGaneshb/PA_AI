@@ -1,0 +1,6 @@
+aishe_code,clean_name,state,district,pincode,university_name,lat,lng,geocode_source,confidence,dist_from_centroid_km,nirf_rank,naac_grade,hil_priority,triage_bucket
+C-69910,BANGALORE NURSING COLLEGE,Karnataka,Bengaluru Urban,,"Rajiv Gandhi University of Health Sciences, Bangalore",12.9623123,77.5753012,photon,1,3.243,,,3,DUPLICATE_CANDIDATE
+C-40086,A J Inst. of Medical Sciences,Karnataka,Dakshina Kannada,,"Rajiv Gandhi University of Health Sciences, Bangalore",13.0700759,77.5024775,photon,0.45,248.172,,,3,DUPLICATE_CANDIDATE
+C-9778,K.N. Nagegowda College of Law,Karnataka,Mandya,,"Karnataka State Law University, Hubli",13.1057334,77.5676821,photon,0.417,104.937,,,3,DUPLICATE_CANDIDATE
+C-8708,Nagambika Educational & Charitable trust's college of Education for women Gulbarga,Karnataka,Kalaburagi,,"Karnataka State Women University, Bijapur",17.2408957,76.7697439,district_centroid,0.35,0,,,3,DUPLICATE_CANDIDATE
+C-9893,CHAUSON COLLEGE OF EDUCATION,Karnataka,Belagavi,,"Rani Channamma University, Belagavi",17.902103,77.5386,photon,0.15,341.954,,,3,DUPLICATE_CANDIDATE
