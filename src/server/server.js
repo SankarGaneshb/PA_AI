@@ -197,6 +197,7 @@ function startServer(port = PORT) {
                  (SELECT a.valid_upto FROM naac_accreditations a WHERE a.matched_aishe_code = c.aishe_code ORDER BY a.id DESC LIMIT 1) AS naac_declared
           FROM colleges c
           WHERE ${clauses.map(cl => cl.replace(/^(is_duplicate|lat|lng|state|district|management|status|clean_name|aishe_code|university_name)/g, 'c.$1')).join(' AND ').replace(/\((c\.)?/g, '(').replace(/OR (clean_name|aishe_code|university_name)/g, 'OR c.$1')}
+          ORDER BY (nirf_rank IS NOT NULL) DESC, (naac_grade IS NOT NULL) DESC, c.aishe_code ASC
           LIMIT ?
         `).all(...params, limit);
 
@@ -215,7 +216,7 @@ function startServer(port = PORT) {
         }
 
         const nirfRows = db.prepare(`
-          SELECT matched_aishe_code, category, rank, score, year, pdf_url
+          SELECT matched_aishe_code, category, rank, rank_band, score, year, pdf_url
           FROM nirf_rankings
           WHERE matched_aishe_code IS NOT NULL
           ORDER BY year DESC, rank ASC
@@ -226,6 +227,7 @@ function startServer(port = PORT) {
           nirfByAishe.get(nr.matched_aishe_code).push({
             category: nr.category,
             rank: nr.rank,
+            rank_band: nr.rank_band || null,
             score: nr.score,
             year: nr.year,
             pdf_url: nr.pdf_url,

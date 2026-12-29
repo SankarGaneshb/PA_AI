@@ -52,8 +52,44 @@ function parseNirfTable(html, year, category) {
     const rank = parseInt(stripTags(tds[tds.length - 1] || ''), 10) || null;
 
     if (nirfId && name) {
-      rows.push({ nirf_id: nirfId, year, category, rank, score, name, city, state, pdf_url });
+      rows.push({ nirf_id: nirfId, year, category, rank, rank_band: null, score, name, city, state, pdf_url });
     }
+  }
+  return rows;
+}
+
+function discoverBandLinks(html) {
+  const seen = new Set();
+  const bands = [];
+  const re = /<a[^>]*href="([^"]+)"[^>]*>[^<]*Rank-band:\s*(\d+)\s*-\s*(\d+)[^<]*<\/a>/gi;
+  let m;
+  while ((m = re.exec(String(html || ''))) !== null) {
+    const href = m[1].trim();
+    const startRank = Number(m[2]);
+    const endRank = Number(m[3]);
+    if (!href || seen.has(href)) continue;
+    seen.add(href);
+    bands.push({ href, startRank, endRank, band: `${startRank}-${endRank}` });
+  }
+  return bands;
+}
+
+function parseNirfBandTable(html, year, category, startRank, endRank) {
+  const rows = [];
+  const tbody = String(html || '').match(/<tbody[\s\S]*?<\/tbody>/i)?.[0] || String(html || '');
+  const trs = tbody.match(/<tr[^>]*>[\s\S]*?<\/tr>/gi) || [];
+  const catSlug = String(category || '').slice(0, 3).toUpperCase();
+  const band = `${startRank}-${endRank}`;
+  for (const tr of trs) {
+    const tds = tr.match(/<td[^>]*>[\s\S]*?<\/td>/gi) || [];
+    if (tds.length < 3) continue;
+    const name = stripTags(tds[0]);
+    const city = stripTags(tds[1]);
+    const state = stripTags(tds[2]);
+    if (!name || !state) continue;
+    const slug = `${name}|${state}`.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 64);
+    const nirf_id = `BAND-${catSlug}-${band}-${slug}`;
+    rows.push({ nirf_id, year, category, rank: startRank, rank_band: band, score: null, name, city, state, pdf_url: null });
   }
   return rows;
 }
@@ -136,10 +172,10 @@ async function syncNirf({ year = 2025, stateFilter = null } = {}) {
   }
 
   const upsert = db.prepare(`
-    INSERT INTO nirf_rankings (nirf_id, year, category, rank, score, name, city, state, matched_aishe_code, match_confidence, pdf_url, updated_at)
-    VALUES (@nirf_id, @year, @category, @rank, @score, @name, @city, @state, @matched_aishe_code, @match_confidence, @pdf_url, datetime('now'))
+    INSERT INTO nirf_rankings (nirf_id, year, category, rank, rank_band, score, name, city, state, matched_aishe_code, match_confidence, pdf_url, updated_at)
+    VALUES (@nirf_id, @year, @category, @rank, @rank_band, @score, @name, @city, @state, @matched_aishe_code, @match_confidence, @pdf_url, datetime('now'))
     ON CONFLICT(nirf_id, year, category) DO UPDATE SET
-      rank = excluded.rank, score = excluded.score, name = excluded.name,
+      rank = excluded.rank, rank_band = excluded.rank_band, score = excluded.score, name = excluded.name,
       city = excluded.city, state = excluded.state,
       matched_aishe_code = excluded.matched_aishe_code,
       match_confidence = excluded.match_confidence,
@@ -164,6 +200,25 @@ async function syncNirf({ year = 2025, stateFilter = null } = {}) {
       }
       const html = await res.text();
       const parsed = parseNirfTable(html, year, cat.key);
+      const bandLinks = discoverBandLinks(html);
+      for (const b of bandLinks) {
+        await sleep(800);
+        try {
+          const bUrl = new URL(b.href, url).toString();
+          const bRes = await fetch(bUrl, {
+            headers: { 'User-Agent': BROWSER_UA, Accept: 'text/html' },
+            signal: AbortSignal.timeout(15000),
+          });
+          if (bRes.ok) {
+            const bHtml = await bRes.text();
+            const bRows = parseNirfBandTable(bHtml, year, cat.key, b.startRank, b.endRank);
+            parsed.push(...bRows);
+            console.log(`  NIRF ${year} ${cat.key} [${b.band}]: parsed=${bRows.length}`);
+          }
+        } catch (bErr) {
+          console.warn(`  NIRF ${year} ${cat.key} [${b.band}] failed: ${bErr.message}`);
+        }
+      }
       const filtered = stateFilter
         ? parsed.filter((r) => r.state.toLowerCase() === stateFilter.toLowerCase())
         : parsed;

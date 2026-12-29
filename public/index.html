@@ -333,8 +333,9 @@
       Overall: '#818cf8'
     };
 
-    function getCategoryAndColor(r, colorBy, dynamicMap) {
-      const entries = r.nirf_entries || (r.nirf_rank ? [{ category: r.nirf_category, rank: r.nirf_rank, score: r.nirf_score, pdf_url: r.nirf_pdf_url }] : []);
+    function getCategoryAndColor(r, colorBy, dynamicMap, latestNirfYear = 2025) {
+      const allEntries = r.nirf_entries || (r.nirf_rank ? [{ category: r.nirf_category, rank: r.nirf_rank, score: r.nirf_score, year: r.nirf_year || 2025, pdf_url: r.nirf_pdf_url }] : []);
+      const entries = allEntries.filter(e => Number(e.year || 2025) === latestNirfYear);
       const bestEntry = entries[0];
 
       if (colorBy === 'status') {
@@ -464,7 +465,7 @@
                   <polyline fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="3,2" points="${scorePts}" />
                   ${sorted.map((d, i) => `
                     <circle cx="${xAt(i)}" cy="${yRank(d.rank)}" r="3" fill="#0284c7" />
-                    <text x="${xAt(i)}" y="${yRank(d.rank) - 5}" font-size="9" text-anchor="middle" fill="#0284c7" font-weight="700">#${d.rank}</text>
+                    <text x="${xAt(i)}" y="${yRank(d.rank) - 5}" font-size="9" text-anchor="middle" fill="#0284c7" font-weight="700">${d.rank_band || '#' + d.rank}</text>
                     <circle cx="${xAt(i)}" cy="${yScore(d.score || 0)}" r="3" fill="#059669" />
                     <text x="${xAt(i)}" y="${yScore(d.score || 0) + 11}" font-size="9" text-anchor="middle" fill="#059669">${d.score ?? ''}</text>
                     <text x="${xAt(i)}" y="${h - 2}" font-size="9" text-anchor="middle" fill="#475569">${d.year}</text>
@@ -473,8 +474,14 @@
                 <div style="font-size:10px;color:#475569">${pdfLinks}</div>
               </div>`;
           }
-          return sorted.map(e =>
-            `<br/>&nbsp;&nbsp;• <b>${e.year || 2025} ${e.category}:</b> Rank #${e.rank}${e.score != null ? ' · Score ' + e.score : ''}${e.pdf_url ? ` · <a href="${e.pdf_url}" target="_blank">PDF ↗</a>` : ''}`
+          return sorted.map(e => `
+            <div style="margin:4px 0 6px 0;padding:5px 6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px">
+              <div style="font-size:11px;font-weight:600;color:#0f172a;display:flex;justify-content:space-between;gap:8px">
+                <span>${cat} (${e.year || 2025})</span>
+                <span><span style="color:#0284c7">${e.rank_band ? 'Band ' + e.rank_band : '#' + e.rank}</span>${e.score != null ? ` · <span style="color:#059669">${e.score}</span>` : ''}</span>
+              </div>
+              ${e.pdf_url ? `<div style="font-size:10px;color:#475569;margin-top:2px"><a href="${e.pdf_url}" target="_blank">${e.year || 2025} PDF↗</a></div>` : ''}
+            </div>`
           ).join('');
         }).join('');
       }
@@ -506,6 +513,12 @@
 
       const dynamicMap = new Map();
       const legendCounts = new Map();
+      let latestNirfYear = 2025;
+      for (const r of lastLoadedRows) {
+        for (const e of (r.nirf_entries || [])) {
+          if (e.year && Number(e.year) > latestNirfYear) latestNirfYear = Number(e.year);
+        }
+      }
 
       if (useGoogleMaps && gMap) {
         if (gClusterer) { gClusterer.clearMarkers(); gClusterer = null; }
@@ -514,7 +527,7 @@
         const gBounds = new google.maps.LatLngBounds();
 
         for (const r of lastLoadedRows) {
-          const { label, color } = getCategoryAndColor(r, colorBy, dynamicMap);
+          const { label, color } = getCategoryAndColor(r, colorBy, dynamicMap, latestNirfYear);
           if (label === 'Not NIRF Ranked' || label === 'NAAC Not Listed') continue;
           if (!legendCounts.has(label)) legendCounts.set(label, { color, count: 0 });
           legendCounts.get(label).count++;
@@ -533,6 +546,7 @@
               strokeWeight: 1.8
             }
           });
+          marker._catColor = color;
           marker.addListener('click', () => {
             gInfoWindow.setContent(buildPopupHtml(r));
             gInfoWindow.open(gMap, marker);
@@ -543,7 +557,40 @@
         }
 
         if (useCluster && gMarkers.length && window.markerClusterer) {
-          gClusterer = new markerClusterer.MarkerClusterer({ map: gMap, markers: gMarkers });
+          const renderer = {
+            render: ({ count, position, markers }) => {
+              const colorCounts = new Map();
+              for (const m of (markers || [])) {
+                const c = m._catColor || '#38bdf8';
+                colorCounts.set(c, (colorCounts.get(c) || 0) + 1);
+              }
+              let dominantColor = '#38bdf8';
+              let maxCnt = -1;
+              for (const [c, cnt] of colorCounts.entries()) {
+                if (cnt > maxCnt) { maxCnt = cnt; dominantColor = c; }
+              }
+              const size = count >= 500 ? 44 : count >= 100 ? 38 : count >= 20 ? 32 : 28;
+              const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+                <circle cx="${size/2}" cy="${size/2}" r="${size/2 - 2}" fill="${dominantColor}" fill-opacity="0.9" stroke="#ffffff" stroke-width="2.5"/>
+              </svg>`;
+              return new google.maps.Marker({
+                position,
+                icon: {
+                  url: 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg),
+                  scaledSize: new google.maps.Size(size, size),
+                  anchor: new google.maps.Point(size / 2, size / 2),
+                },
+                label: {
+                  text: String(count),
+                  color: '#ffffff',
+                  fontSize: '12px',
+                  fontWeight: '700',
+                },
+                zIndex: Number(google.maps.Marker.MAX_ZINDEX) + count,
+              });
+            }
+          };
+          gClusterer = new markerClusterer.MarkerClusterer({ map: gMap, markers: gMarkers, renderer });
         }
         renderLegend(legendCounts, colorBy);
         if (fit && gMarkers.length > 0) gMap.fitBounds(gBounds);
@@ -559,7 +606,7 @@
       const bounds = [];
 
       for (const r of lastLoadedRows) {
-        const { label, color } = getCategoryAndColor(r, colorBy, dynamicMap);
+        const { label, color } = getCategoryAndColor(r, colorBy, dynamicMap, latestNirfYear);
         if (label === 'Not NIRF Ranked' || label === 'NAAC Not Listed') continue;
         if (!legendCounts.has(label)) legendCounts.set(label, { color, count: 0 });
         legendCounts.get(label).count++;
@@ -620,7 +667,7 @@
         state: stateVal,
         district: districtVal,
         q: document.getElementById('searchInput').value,
-        limit: '10000'
+        limit: '50000'
       });
       if (userLocation && radiusKm > 0) {
         params.set('lat', String(userLocation.lat));
@@ -700,7 +747,7 @@
       if (colorBy === 'naac' && activeLegendFilter === 'NAAC A++' && !lastLoadedRows.some(r => (r.naac_grade || '').toUpperCase().trim() === 'A++')) {
         activeLegendFilter = null;
       }
-      if (colorBy === 'nirf' && activeLegendFilter === 'NIRF Top 50' && !lastLoadedRows.some(r => r.nirf_rank && r.nirf_rank <= 50)) {
+      if (colorBy === 'nirf' && activeLegendFilter === 'NIRF Top 50' && !lastLoadedRows.some(r => (r.nirf_entries || []).some(e => Number(e.year || 2025) >= 2025 && e.rank && e.rank <= 50))) {
         activeLegendFilter = null;
       }
       renderMapMarkers(true);
