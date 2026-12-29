@@ -16,8 +16,9 @@ if (fs.existsSync(ENV_PATH)) {
 const DB_PATH = path.join(__dirname, '..', '..', 'data', 'colleges.db');
 
 function getDb() {
-  fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
-  const db = new DatabaseSync(DB_PATH);
+  const dbPath = process.env.PA_AI_DB_PATH || DB_PATH;
+  fs.mkdirSync(path.dirname(dbPath), { recursive: true });
+  const db = new DatabaseSync(dbPath);
   db.exec('PRAGMA journal_mode = WAL;');
   db.exec('PRAGMA synchronous = NORMAL;');
 
@@ -103,6 +104,7 @@ function getDb() {
       year INTEGER NOT NULL,
       category TEXT NOT NULL,
       rank INTEGER,
+      rank_band TEXT,
       score REAL,
       name TEXT NOT NULL,
       city TEXT,
@@ -134,10 +136,13 @@ function getDb() {
     CREATE INDEX IF NOT EXISTS idx_naac_state ON naac_accreditations(state);
   `);
 
-  // Safe migration for existing nirf_rankings tables without pdf_url
+  // Safe migration for existing nirf_rankings tables without pdf_url / rank_band
   const nirfCols = db.prepare(`PRAGMA table_info(nirf_rankings)`).all().map((c) => c.name);
   if (!nirfCols.includes('pdf_url')) {
     db.exec(`ALTER TABLE nirf_rankings ADD COLUMN pdf_url TEXT;`);
+  }
+  if (!nirfCols.includes('rank_band')) {
+    db.exec(`ALTER TABLE nirf_rankings ADD COLUMN rank_band TEXT;`);
   }
 
   db.exec(`

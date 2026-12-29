@@ -1,6 +1,8 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const {
+  parseCollegeName,
+  normalizeForDedup,
   expandCollegeName,
   tokenSimilarity,
   extractTrustPrefix,
@@ -60,4 +62,30 @@ test('isTier1OrCapital identifies state capitals, metros, and Tier-1 cities', ()
   assert.equal(isTier1OrCapital('North Goa', ''), true);
   assert.equal(isTier1OrCapital('Pune', ''), true);
   assert.equal(isTier1OrCapital('Bagalkote', ''), false);
+  assert.equal(isTier1OrCapital('', 'MG Road, Mumbai'), true);
+});
+
+test('parseCollegeName strips leading codes, extracts PIN, and splits trailing address', () => {
+  const p1 = parseCollegeName('100001 - St. Xavier College, Mapusa, North Goa, PIN 403507', 'North Goa', 'Goa');
+  assert.equal(p1.cleanName, 'St. Xavier College');
+  assert.equal(p1.extractedAddress, 'Mapusa, North Goa, PIN 403507');
+  assert.equal(p1.pincode, '403507');
+  assert.ok(p1.normalizedKey.includes('xavier'));
+
+  const p2 = parseCollegeName('061: Gogte Institute of Technology, Belagavi', 'Belagavi', 'Karnataka');
+  assert.equal(p2.cleanName, 'Gogte Institute of Technology');
+  assert.equal(p2.extractedAddress, 'Belagavi');
+  assert.equal(p2.pincode, null);
+
+  const p3 = parseCollegeName('KLE Society, Institute of Dental Sciences, Belagavi', 'Belagavi', 'Karnataka');
+  assert.equal(p3.cleanName, 'KLE Society, Institute of Dental Sciences');
+  assert.equal(p3.extractedAddress, 'Belagavi');
+
+  const p4 = parseCollegeName('Single Name College');
+  assert.equal(p4.cleanName, 'Single Name College');
+  assert.equal(p4.extractedAddress, '');
+
+  assert.equal(tokenSimilarity('', 'ABC'), 0);
+  assert.equal(matchesDistrictOrCity('', 'Goa', ''), false);
+  assert.equal(normalizeForDedup('Dr. S. R. Govt. College'), 'sr college');
 });
