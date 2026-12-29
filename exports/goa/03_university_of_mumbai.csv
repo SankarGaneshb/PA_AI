@@ -1,2 +1,2 @@
-Name,Latitude,Longitude,AISHE Code,District,State,University,Management,College Type,Location,Established,Website,NIRF Rank,NIRF Category,NAAC Grade,NAAC CGPA,Address,Geocode Source,Confidence,Status
-NAVAL WAR COLLEGE,15.4637689,73.8583781,C-75374,North Goa,Goa,University of Mumbai,Central Government,Affiliated College,Rural,2004,https://indiannavy.gov.in/content/naval-war-college,,,,,"Goa Medical College Hospital, Palem, Goa",photon,0.15,needs_review
+Name,Latitude,Longitude,AISHE Code,District,State,University,Management,College Type,Location,Established,Website,NIRF Rank,NIRF Category,NIRF All Categories,NAAC Grade,NAAC CGPA,Address,Geocode Source,Confidence,Status
+NAVAL WAR COLLEGE,15.4637689,73.8583781,C-75374,North Goa,Goa,University of Mumbai,Central Government,Affiliated College,Rural,2004,https://indiannavy.gov.in/content/naval-war-college,,,,,,"Goa Medical College Hospital, Palem, Goa",photon,0.15,needs_review

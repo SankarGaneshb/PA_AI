@@ -1,0 +1,4620 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Andhra Pradesh - Affiliated Colleges</name>
+    <Folder>
+      <name>Jawaharlal Nehru Technological University, Kakinada</name>
+      <Placemark>
+        <name>A B R College of Engineering and Technology</name>
+        <description>AISHE: C-18137
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.abrcet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5467673,15.3886475,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>A.M. Reddy Memorial College of Engineering and Technology</name>
+        <description>AISHE: C-18114
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://www.amreddyengineering.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0061158,16.1780199,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>ADITYA COLLEGE OF ENGINEERING &amp; TECHNOLOGY</name>
+        <description>AISHE: C-18060
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.acet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.0670772,17.0893372,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya College of Pharmacy</name>
+        <description>AISHE: C-24339
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.acop.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.071766,17.0892045,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya Pharmacy College</name>
+        <description>AISHE: C-48652
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.adityapharmacy.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.071766,17.0892045,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Amrita Sai Institute of Science &amp; Technology</name>
+        <description>AISHE: C-17907
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.amritasai.org.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.1303192,16.1810758,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Andhra Loyola Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-17899
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.aliet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6585918,16.5085945,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>BAPATLA COLLEGE OF PHARMACY</name>
+        <description>AISHE: C-18167
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.bcopbapatla.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.46976810000001,15.9043104,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>BVC College of Engineering</name>
+        <description>AISHE: C-18063
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.bvcr.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.8418789,17.0601386,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhimavaram Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-17944
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.bietbvrm.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5740727,16.5364037,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bonam Venkata Chalamayya Institute of Technology and Science</name>
+        <description>AISHE: C-18148
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.bvcits.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.9801313,16.5560987,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chirala Engineering College</name>
+        <description>AISHE: C-17968
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.cecc.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.35869,15.8166616,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D.N.R. College of Engineering &amp; Technology</name>
+        <description>AISHE: C-17920
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.dnrcet.org
+Source: google_places (0.786)</description>
+        <Point><coordinates>81.5201429,16.5342436,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>DVR &amp; Dr. HS MIC College of Technology</name>
+        <description>AISHE: C-18086
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.mictech.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.1303192,16.1810758,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dhanekula Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-17937
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.diet.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>80.7389002,16.468578,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. Samuel George Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-18080
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.drsgiet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.2686164,15.7705036,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Eswar College of Engineering</name>
+        <description>AISHE: C-18149
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.eswarcollegeofengg.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0862617,16.1987627,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>G V R &amp; S College of Engineering &amp; Technology</name>
+        <description>AISHE: C-18059
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: gvrs.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.47871359999999,16.2706292,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GIET Engineering College</name>
+        <description>AISHE: C-17939
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.gietec.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.8770266,16.9980443,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Godavari Institute of Engineering &amp; Technology (GIET)</name>
+        <description>AISHE: C-18029
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.giet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.8683174,17.0599796,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ideal Institute of Technology</name>
+        <description>AISHE: C-18076
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Kakinada, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.idealtech.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.2268148,16.9867683,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Indira Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-18053
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.indiraenggcollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.2816936,15.7689466,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>International School of Technology and Sciences for Women</name>
+        <description>AISHE: C-18133
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.ists.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.91619050000001,17.0971416,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KITS AKSHAR INSTITUTE OF TECHNOLOGY</name>
+        <description>AISHE: C-18124
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gecg.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.31952079999999,16.2204739,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kakinada Institute of Technology &amp; Science</name>
+        <description>AISHE: C-18020
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.kitsdivili.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7797234,17.0095854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Krishna chaitanya Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-17979
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.kits-anna.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.2588645,15.7883988,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>LAKIREDDY BALI REDDY COLLEGE OF ENGINEERING</name>
+        <description>AISHE: C-17889
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.lbrce.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6347938,16.7490715,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Lenora College of Engineering</name>
+        <description>AISHE: C-18023
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.lce.ac.in
+Source: google_places (0.875)</description>
+        <Point><coordinates>81.7782814,17.4336111,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Lingayas Institute of Management &amp; Technology</name>
+        <description>AISHE: C-18078
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.lingayas.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.735993,16.6142892,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MALINENI LAAKSHMAIAH WOMEN'S ENGINEERING COLLEGE</name>
+        <description>AISHE: C-18039
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.mlewguntur.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.41029569999999,16.2463375,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mandava Institute of Engineering and Technology</name>
+        <description>AISHE: C-18117
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.mandava.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.11116539999999,16.8856893,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NRI College of Pharmacy</name>
+        <description>AISHE: C-18121
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.nricp.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.7376537,16.663818,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NRI Institute of Technology</name>
+        <description>AISHE: C-17942
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.nriit.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.75367179999999,16.6632951,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NRI Institute of Technology</name>
+        <description>AISHE: C-17990
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.nriit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.32234799999999,16.3416969,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Narasaraopeta Engineering College</name>
+        <description>AISHE: C-17953
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Palnadu, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.nrtec.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.05555749999999,16.1996507,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Narasaraopeta Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-17912
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.nips.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0529272,16.221671,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Newton's Institute of Engineering</name>
+        <description>AISHE: C-17905
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Palnadu, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.newtonsnie.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.3677552,16.4826118,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nimra College of Engineering &amp; Technology</name>
+        <description>AISHE: C-17933
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.nimra.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.1303192,16.1810758,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nimra College of Pharmacy</name>
+        <description>AISHE: C-17927
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.nimracp.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.1303192,16.1810758,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PACE Institution of Technology &amp; Sciences</name>
+        <description>AISHE: C-17916
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.pace.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.04326400000001,15.430368,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>POTTI SRIRAMULU CHALAVADI MALLIKARJUNA RAO COLLEGE OF ENGINEERING AND TECHNOLOGY</name>
+        <description>AISHE: C-17932
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.pscmr.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.1303192,16.1810758,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PRASAD V POTLURI SIDDHARTHA INSTITUTE OF TECHNOLOGY</name>
+        <description>AISHE: C-18075
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.pvpsiddhartha.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>80.69388219999999,16.4877318,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PRIYADARSHINI INSTITUTE OF TECHNOLOGY &amp; SCIENCES CHINTALAPUDI</name>
+        <description>AISHE: C-18035
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.pitt.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.63784059999999,16.3077131,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PRIYADARSHNI INSTITUTE OF TECHNOLOGY &amp; MANAGEMENT</name>
+        <description>AISHE: C-18014
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.ptmgnt.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.3966046,16.2365454,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pragati Engineering College</name>
+        <description>AISHE: C-17941
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Kakinada, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.pragati.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.0540443,17.0832376,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Prakasam Engineering College</name>
+        <description>AISHE: C-17981
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.prakasamec.com
+Source: google_places (1)</description>
+        <Point><coordinates>79.8745624,15.2275578,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pydah College of Engineering</name>
+        <description>AISHE: C-18055
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: pydah.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7797234,17.0095854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>QIS College of Engineering &amp; Technology</name>
+        <description>AISHE: C-17997
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.qiscet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0195938,15.4795946,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>RISE Krishna Sai Gandhi Group of Institutions</name>
+        <description>AISHE: C-18128
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.risekrishnasaigandhi.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.04552799999999,15.4341566,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>RISE Krishna Sai Prakasam Group of Institutions (Integrated Campus)</name>
+        <description>AISHE: C-18142
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.risekrishnasaiprakasam.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.04546789999999,15.4327261,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>RK College of Engineering</name>
+        <description>AISHE: C-17900
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.rkce.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4638007,16.6237112,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>RV INSTITUTE OF TECHNOLOGY</name>
+        <description>AISHE: C-18030
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.rvit.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.52037229999999,16.202684,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rajamahendri Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-18113
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.rietrjy.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.8464242,17.0028575,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ramachandra College of Engineering</name>
+        <description>AISHE: C-18065
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.rcee.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>81.02574670000001,16.6865165,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SESHADRI RAO GUDLAVALLERU ENGINEERING COLLEGE</name>
+        <description>AISHE: C-18104
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: gecgudlavalleru.ac.in
+Source: google_places (0.786)</description>
+        <Point><coordinates>81.042576,16.350975,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRK Institute of Technology</name>
+        <description>AISHE: C-18002
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.srkit.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.70033269999999,16.5178137,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRKR Engineering College</name>
+        <description>AISHE: C-24163
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: http://www.srkrec.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.4963218,16.5430801,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sasi Institute of Technology &amp; Engineering</name>
+        <description>AISHE: C-17929
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.sasi.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.51857299999999,16.8370943,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shri Vishnu Engineering College for Women</name>
+        <description>AISHE: C-17962
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.svecw.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5212111,16.5448886,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sir C.R.R. College Of Engineerng</name>
+        <description>AISHE: C-23901
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sircrrengg.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.05065909999999,16.6950061,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Vahini Institute of Science &amp; Technology</name>
+        <description>AISHE: C-17964
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sreevahini.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6203149,17.1000816,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Mittapalli College of Engineering</name>
+        <description>AISHE: C-17917
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.smce.ac.in
+Source: google_places (0.85)</description>
+        <Point><coordinates>80.27214579999999,16.1975118,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Vasavi Engineering College</name>
+        <description>AISHE: C-18129
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.srivasaviengg.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.49461699999999,16.8587914,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Vasavi Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-18025
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sviet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.1994251,16.2835036,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Swarnandhra College of Engineering &amp; Technology</name>
+        <description>AISHE: C-18045
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.swarnandhra.ac.in
+Source: google_places (0.893)</description>
+        <Point><coordinates>81.6579149,16.419385,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Tirumala Engineering College</name>
+        <description>AISHE: C-18162
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: tecnrt.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0971965,16.2455571,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Universal College of Engineering &amp; Technology</name>
+        <description>AISHE: C-18106
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.ucet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.3250126,16.3150178,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>V.S.M. College of Engineering</name>
+        <description>AISHE: C-24342
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.vsm.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.0190197,16.8409898,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VALLABHANENI VENKATADRI INSTITUTE OF PHARMACEUTICAL SCIENCES</name>
+        <description>AISHE: C-17946
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.vvipsgudlavalleru.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.0418828,16.3540109,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VKR, VNB &amp; AGK COLLEGE OF ENGINEERING</name>
+        <description>AISHE: C-18130
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.vkrvnbcoe.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.9835506,16.4529504,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vignan Pharmacy College</name>
+        <description>AISHE: C-17994
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.vignanpharmacycollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.55055349999999,16.2306427,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vignan's Lara Institute of Technology &amp; Science</name>
+        <description>AISHE: C-18001
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.vignanlara.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.5539482,16.2315635,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vijaya Institute of Pharmaceutical Sciences for Women</name>
+        <description>AISHE: C-18092
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.vipw.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.69549599999999,16.5132656,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vijaya Institute of Technology for Women</name>
+        <description>AISHE: C-18089
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.vitw.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.69549599999999,16.5132656,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vikas College of Engineering and Technology</name>
+        <description>AISHE: C-17911
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: vikasinstitutionsnunna.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6740155,16.6278288,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vikas Group of Institutions</name>
+        <description>AISHE: C-18079
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: https://vikasgroup.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.67597959999999,16.6288754,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>WEST GODAVARI INSTITUTE OF SCIENCE AND ENGINEERING</name>
+        <description>AISHE: C-17995
+University: Jawaharlal Nehru Technological University, Kakinada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.wise.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.4369731,16.9121485,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Jawaharlal Nehru Technological University, Anantapur</name>
+      <Placemark>
+        <name>Aditya College of Engineering</name>
+        <description>AISHE: C-26971
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.acem.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5497355,13.4967753,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Anantha Lakshmi Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-26940
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.alits.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.6573344,14.5974796,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Annamacharya College of Pharmacy</name>
+        <description>AISHE: C-26843
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.ancpap.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1374129,14.2268956,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Annamacharya Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-26924
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.aitsrajampet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.13836309999999,14.2261569,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Annamacharya Institute of Technology And Sciences</name>
+        <description>AISHE: C-26918
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.aitskadapa.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.7986945,14.4400038,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ashoka Women's Engineering College</name>
+        <description>AISHE: C-26890
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.ashokacollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.00938490000001,15.7400649,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Audisankara College of Engineering &amp; Technology</name>
+        <description>AISHE: C-26855
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.audisankara.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8601375,14.1668913,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Balaji College of Pharmacy</name>
+        <description>AISHE: C-26897
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Aided (Government Aided)
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.balajipharmacy.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.5678859,14.6587455,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chadalawada Ramanamma Engineering College</name>
+        <description>AISHE: C-26979
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Aided (Government Aided)
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.crectirupati.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.47718619999999,13.6311467,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chaitanya Bharathi Institute of Technology</name>
+        <description>AISHE: C-26867
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.cbit.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.6462279,14.7274603,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr.K.V.Subba Reddy Institute of Pharmacy</name>
+        <description>AISHE: C-26839
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.drkvsrip.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0071323,15.7410298,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr.K.V.Subba Reddy Institute of Technology</name>
+        <description>AISHE: C-26856
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.drkvsrit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0071323,15.7410298,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>G. Pulla Reddy Engineering College</name>
+        <description>AISHE: C-26905
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gprec.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0576444,15.7746571,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>G.Pullaiah College of Engineering &amp; Technology</name>
+        <description>AISHE: C-27009
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gpcet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0783632,15.7981395,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GATES Institute of Technology</name>
+        <description>AISHE: C-27016
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gatesit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.6303836,15.0744969,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Geethanjali Institute of Science and Technology</name>
+        <description>AISHE: C-26895
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gist.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9552124,14.4882639,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gokula Krishna College of Pharmacy</name>
+        <description>AISHE: C-26844
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gkcp.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9914308,13.7223954,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gokulakrishna College of Engineering</name>
+        <description>AISHE: C-26959
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: C
+Website: www.gkcesp.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9192702,14.2580848,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Goutami Institute of Technology &amp; Management for Women</name>
+        <description>AISHE: C-27006
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gitamw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5541053,14.752624,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.S.R.M. College of Engineering</name>
+        <description>AISHE: C-26868
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.ksrmce.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.765039,14.4769299,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuppam Engineering College. Chittoor</name>
+        <description>AISHE: C-26974
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: kec.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.36031109999999,12.721662,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MOTHER THERESA INSTITUTE OF PHARMACEUTICAL EDUCATION AND RESEARCH</name>
+        <description>AISHE: C-60177
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.miperknlapindia.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0450185,15.815301,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Madanapalle Institute of Technology &amp; Science</name>
+        <description>AISHE: C-26902
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.mits.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4785387,13.6296148,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mahati College of Pharmacy</name>
+        <description>AISHE: C-26964
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: mcpm.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1003289,13.217176,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mother Theresa Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-26938
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.mtieat.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.7265286,13.243504,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>N B K R INSTITUTE OF SCIENCE &amp; TECHNOLOGY</name>
+        <description>AISHE: C-48574
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.nbkrist.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0212502,14.02755,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Narayana Pharmacy College</name>
+        <description>AISHE: C-26937
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.narayanapharmacycollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0122694,14.4298584,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nirmala College of Pharmacy</name>
+        <description>AISHE: C-27007
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.nicpkdp.org
+Source: google_places (1)</description>
+        <Point><coordinates>78.8520218,14.4682077,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>P.Rami Reddy Memorial College of Pharmacy</name>
+        <description>AISHE: C-26981
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.prrmcp.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.8065896,14.4555395,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PVKK Institute of Technology</name>
+        <description>AISHE: C-26948
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.pvkkit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.5686518,14.6585533,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Parvatha Reddy Babul Reddy Visvodaya Institute of Technology &amp; Science</name>
+        <description>AISHE: C-26874
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: http://pbrvits.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9831845,14.9127855,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Raghavendra Institute of Pharmaceutical Education &amp; Research</name>
+        <description>AISHE: C-26907
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: Pharmacy #92
+NAAC: A
+Website: www.riper.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.66710909999999,14.5947525,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rajeev Gandhi Memorial College of Engineering &amp; Technology</name>
+        <description>AISHE: C-26849
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.rgmcet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3770983,15.5053594,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rami Reddy Subbarami Reddy Engineering College</name>
+        <description>AISHE: C-26852
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.rsrec.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9930626,14.9132854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ratnam Institute of Pharmacy</name>
+        <description>AISHE: C-26845
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.ratnampharma.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0734344,14.3521681,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ravindra College of Engineering for Women</name>
+        <description>AISHE: C-26901
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.recw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0770716,15.7951829,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SANSKRITHI SCHOOL OF ENGINEERING</name>
+        <description>AISHE: C-54957
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sseptp.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.77858309999999,14.1340595,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SREE VENKATESWARA COLLEGE OF ENGINEERING</name>
+        <description>AISHE: C-44972
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.svcn.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9886977,14.5639688,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SVR Engineering College</name>
+        <description>AISHE: C-26873
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Nandyal, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: http://www.svrec.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5146156,15.4429616,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sai Rajeswari Institute of Technology</name>
+        <description>AISHE: C-26919
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.srit.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.59783089999999,14.7321095,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sanskrithi School of Business</name>
+        <description>AISHE: C-26944
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sanskrithibschool.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.7786744,14.136951,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Santhiram College of Pharmacy</name>
+        <description>AISHE: C-26982
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Nandyal, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.srcpnandyal.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.37419729999999,15.5056567,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Santhiram Engineering College</name>
+        <description>AISHE: C-26952
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.srecnandyal.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.03654929999999,15.8309383,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Siddartha Educational Academy Group of Institutions (Integrated Campus) Tirupathi</name>
+        <description>AISHE: C-26993
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.siddarthaedu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.3758026,13.5804081,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Siddharth Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-26859
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.sietk.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5738137,13.4275297,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sir C.V. Raman Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-26920
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: https://cvrt.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.96749919999999,14.8970933,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Rama Engineering College</name>
+        <description>AISHE: C-26872
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sreerama.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4900578,13.6587591,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Vidyanikethan Engineering College</name>
+        <description>AISHE: C-26929
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.vidyanikethan.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.2902268,13.6216438,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Padmavathi School of Pharmacy</name>
+        <description>AISHE: C-26878
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.spsp.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.44711819999999,13.6030873,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Sai Inst. of Technology &amp; Science</name>
+        <description>AISHE: C-26987
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.ssits.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.7572558,14.0868378,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkatesa Perumal College of Engineering &amp; Technology</name>
+        <description>AISHE: C-26949
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.svpcet.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.50974149999999,13.4343943,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswar College of Engineering &amp;Technology</name>
+        <description>AISHE: C-26939
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.svcetedu.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.11424410000001,13.2173751,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara College of Pharmacy</name>
+        <description>AISHE: C-26904
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: Pharmacy #74 | Pharmacy #79 | Pharmacy #57
+NAAC: N/A
+Website: www.svcop.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1185778,13.2733534,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara Institute of Technology</name>
+        <description>AISHE: C-26972
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: WWW.SVITATP.AC.IN
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.3783789,14.8681699,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Srinivasa Institue of Technology &amp; Sciences</name>
+        <description>AISHE: C-26994
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Aided (Government Aided)
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: sitskadapa.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.84768199999999,14.4959928,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St.Johns College of Engineering &amp; Technology</name>
+        <description>AISHE: C-26860
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.sjcet.ac.in
+Source: google_places (0.85)</description>
+        <Point><coordinates>77.545197,15.74543,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St.Johns College of Pharmaceutical Sciences</name>
+        <description>AISHE: C-26977
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.sjcps.ac.in
+Source: google_places (0.85)</description>
+        <Point><coordinates>77.5460191,15.7452067,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Swathi College of Pharmacy</name>
+        <description>AISHE: C-26906
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://pharmacy.swathicolleges.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9141709,14.3114844,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Tadipatri Engineering College</name>
+        <description>AISHE: C-26884
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.tec.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.02492579999999,14.8943267,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaagdevi Institute of Technology &amp; Science</name>
+        <description>AISHE: C-26973
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.vitspdtr.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5141539,14.7633928,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vemu Institute of Technology</name>
+        <description>AISHE: C-26857
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.vemu.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.11590389999999,13.4174237,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Viswam Engineering College</name>
+        <description>AISHE: C-26858
+University: Jawaharlal Nehru Technological University, Anantapur
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.viswamengg.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4867439,13.6113293,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Adikavi Nannaya University, Rajahmundry, East Godawari</name>
+      <Placemark>
+        <name>A.S.D.Government Degree College for Women</name>
+        <description>AISHE: C-24046
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.asdgdcw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.6860641,17.1824401,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya Degree College</name>
+        <description>AISHE: C-54372
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.rajadegree.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7877067,17.0031041,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya Degree College</name>
+        <description>AISHE: C-26818
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.aditya.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7877067,17.0031041,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya Degree College Tuni</name>
+        <description>AISHE: C-27189
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: Kakinada, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.aditya.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7797234,17.0095854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya Degree and PG College for Women</name>
+        <description>AISHE: C-26823
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.aditya.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7797234,17.0095854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya Degree and PG College for Women</name>
+        <description>AISHE: C-26819
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: Kakinada, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://aditya.ac.in/awdckkd/
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.0716259,17.0900047,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>B.V. RAJU COLLEGE</name>
+        <description>AISHE: C-24227
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: https://bvricedegree.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.52072179999999,16.5447888,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>C.S.T.S. GOVT. KALASALA</name>
+        <description>AISHE: C-24166
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.cstsgk.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.2884258,17.132549,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>CH. S.D. ST. THERESA'S COLLEGE FOR WOMEN (A)</name>
+        <description>AISHE: C-23939
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Aided (Government Aided)
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.stcelr.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.08812789999999,16.7192994,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D.N.R. (A) COLLEGE</name>
+        <description>AISHE: C-23835
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Aided (Government Aided)
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.dnrcollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5207195,16.5447952,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D.N.R. GOVT. DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-24474
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.sridnrgdcw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5207195,16.5447952,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D.R.G.Govt.Degree College</name>
+        <description>AISHE: C-24138
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.drggdc.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5207195,16.5447952,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. C.S.N. DEGREE &amp; P.G. COLLEGE</name>
+        <description>AISHE: C-23946
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.drcsndegreeandpgcollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5470443,16.5529718,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE CHINTALAPUDI</name>
+        <description>AISHE: C-23970
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcctp.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.0945138,16.7106604,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-24207
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gdcrazole.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.84071759999999,16.478491,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-24009
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdcmandapeta.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.9534815,16.6614813,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-24089
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Alluri Sitharama Raju, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdcrampachodavaram.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7771574,17.439996,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-23829
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcrvpm.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.8423198,16.762483,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-23813
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gdcseethanagaram.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7797234,17.0095854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-24102
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Kakinada, Andhra Pradesh
+NIRF: N/A
+NAAC: C
+Website: www.gdctuni.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.23797119999999,16.9398563,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ideal College of Arts &amp; Sciences</name>
+        <description>AISHE: C-24145
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://idealcollege.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7797234,17.0095854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.G.R.L. COLLEGE</name>
+        <description>AISHE: C-24460
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Aided (Government Aided)
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.kgrlcollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5237662,16.5273409,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pithapur Rajah's Government College (Autonomous)</name>
+        <description>AISHE: C-24020
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Kakinada, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.prgc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.2902419,17.0206635,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>R.R.D.S. GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-24023
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.rrdsgdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.51103669999999,16.5414754,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rajiv Gandhi Degree College</name>
+        <description>AISHE: C-23906
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: rgc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7758905,17.0263252,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.A.S. GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-24456
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.sasgdcnrpm.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.40322890000002,16.8216869,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.K.S.D. MAHILA KALASALA UG AND PG (AUTONOMOUS)</name>
+        <description>AISHE: C-23857
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: https://sksdmahilakalasala.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.6977328,16.7517579,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.V.D. GOVT. DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-23976
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gdcwndd.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.6748868,16.9109377,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.V.R. Government Degree College</name>
+        <description>AISHE: C-24372
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.svrkgdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.6634478,16.8970864,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SKR Government Degree College (Women)</name>
+        <description>AISHE: C-24254
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.skrgdcwrjy.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.78683149999999,17.0101974,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SKVT Government Degree College</name>
+        <description>AISHE: C-24194
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.skvtgdcrjy.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.78292019999999,17.0105423,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRI CHINTALAPATI VARAPRASADA MURTHY RAJU GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-24068
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: https://gdcganapavaram.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.1039512,16.7057452,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRI Y.N. COLLEGE</name>
+        <description>AISHE: C-24135
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Aided (Government Aided)
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.sriyncollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.70267059999999,16.4336978,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sir C R Reddy College for Women</name>
+        <description>AISHE: C-24319
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: sircrrwomen.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.0563224,16.7006679,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri A. S. N. M. Government College</name>
+        <description>AISHE: C-24463
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.sriasnmgdcpalakol.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.7374907,16.5144723,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara Degree</name>
+        <description>AISHE: C-24305
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.svdegreecollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.05974189999999,16.7930254,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>V.K.V.Govt.Degree College</name>
+        <description>AISHE: C-24147
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: https://gdckothapeta.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.8940336,16.7129598,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>V.S.M.College</name>
+        <description>AISHE: C-24390
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.vsmcollege.org
+Source: google_places (1)</description>
+        <Point><coordinates>82.01866869999999,16.8434578,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>V.V. GIRI GOVT. KALASALA</name>
+        <description>AISHE: C-24336
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: State Government
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcdumpagadapa.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.35730029999999,16.5837807,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vignan Institute of Science &amp; Arts</name>
+        <description>AISHE: C-24173
+University: Adikavi Nannaya University, Rajahmundry, East Godawari
+Management: Private Un-Aided
+District: Dr. B.R. Ambedkar Konaseema, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: vignanmdp.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.924553,16.8578416,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Acharya Nagarjuna University, Guntur</name>
+      <Placemark>
+        <name>A.G.K.M.College</name>
+        <description>AISHE: C-32664
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: WWW.AGKM.COM
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4365402,16.3066525,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>AM Reddy Memorial College of Pharmacy</name>
+        <description>AISHE: C-39491
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.amreddypharmacy.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4365402,16.3066525,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Andhra Christian College</name>
+        <description>AISHE: C-32762
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.accollegeguntur.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4421984,16.296499,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bapatla Engineering College</name>
+        <description>AISHE: C-42660
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.becbapatla.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.442041,15.8902495,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bapatla Women's Engineering College</name>
+        <description>AISHE: C-39453
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.bwecbapatla.in
+Source: google_places (1)</description>
+        <Point><coordinates>80.48459419999999,15.9082805,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chalapathi Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-39486
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: Pharmacy #89
+NAAC: A+
+Website: www.chalapathipharmacy.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4360253,16.3696219,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chebrolu Hanumaiah Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-39452
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.chips.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.3247549,16.2526181,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D.S.Govt. Degree College for Women</name>
+        <description>AISHE: C-32817
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.dsgdcw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0398629,15.4883424,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government College for Women Autonomous</name>
+        <description>AISHE: C-32670
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gcwguntur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4440631,16.296057,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-32624
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcchebrole.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.5241295,16.2032175,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-32748
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Prakasam, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdcanigiri.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0311499,15.5065189,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hindu College</name>
+        <description>AISHE: C-32675
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.hcg.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.44397959999999,16.2922934,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hindu College of Pharmacy</name>
+        <description>AISHE: C-32798
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.hcopguntur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.43784169999999,16.3187436,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>J.M.J. College for Women</name>
+        <description>AISHE: C-32812
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.jmjcollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6178486,16.2406473,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Jagarlamudi Kuppuswamy Choudary College</name>
+        <description>AISHE: C-32701
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.jkcc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4161219,16.3227963,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KRK Govt. Degree College</name>
+        <description>AISHE: C-32818
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Bapatla, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.krkgdcaddanki.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9674892,15.8459293,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Krishnaveni Degree College</name>
+        <description>AISHE: C-32694
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.kvdcnrt.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.446223,16.2868473,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Matrusri Oriental College</name>
+        <description>AISHE: C-32821
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.mocjillelamudi.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4542001,15.9822567,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Medarametla Anjamma Mastanrao College of Pharmacy</name>
+        <description>AISHE: C-39470
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.mamcollegeofpharmacy.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0745683,16.2182362,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nirmala College of Pharmacy</name>
+        <description>AISHE: C-39481
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: Pharmacy #83
+NAAC: A
+Website: www.ncpacsag.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.5812467,16.4280176,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pedanandipadu College of Arts and Sciences</name>
+        <description>AISHE: C-32781
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.pascollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.3281903,16.0715064,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>R.V.R. &amp; J.C. College of Engineering</name>
+        <description>AISHE: C-32672
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.rvrjcce.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.32405399999999,16.2550851,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rayapati Venkata Ranga Rao College of Education</name>
+        <description>AISHE: C-32725
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.rvrrced.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.41669929999999,16.3216733,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.A.B.R. Govt. Degree College</name>
+        <description>AISHE: C-32765
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Bapatla, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: https://www.abrgdcrepalle.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.829409,16.0171436,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.K.B.R. Govt. College</name>
+        <description>AISHE: C-32691
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Palnadu, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.skbrgdcmcl.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.43944599999999,16.4759885,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.V.R.M. College</name>
+        <description>AISHE: C-32810
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.svrmc.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.7272742,16.0053783,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SGK Govt Degree College</name>
+        <description>AISHE: C-42245
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Palnadu, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.sgkgdcvinukonda.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7399375,16.0401875,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SIMS College of Pharmacy</name>
+        <description>AISHE: C-32788
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.simscollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.46341989999999,16.3095929,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Anns College for Women</name>
+        <description>AISHE: C-39493
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.stannscollegeforwomen.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.4374926,16.3468069,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Joseph's College of Education for Women</name>
+        <description>AISHE: C-32752
+University: Acharya Nagarjuna University, Guntur
+Management: Private Aided (Government Aided)
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.stjosephbedcollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.445105,16.2966646,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>T.J.P.S. College</name>
+        <description>AISHE: C-32708
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.tjpscollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.42274359999999,16.3053531,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>V.S.R. &amp; N.V.R. College</name>
+        <description>AISHE: C-32705
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.vsrnvr.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6429184,16.2501923,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vagdevi Degree College</name>
+        <description>AISHE: C-52108
+University: Acharya Nagarjuna University, Guntur
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://vagdevidegreecollege.com/
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.446223,16.2868473,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Y.A. Govt. College for Women</name>
+        <description>AISHE: C-32734
+University: Acharya Nagarjuna University, Guntur
+Management: State Government
+District: Bapatla, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.yagcwchirala.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.3510015,15.8285507,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Andhra University, Visakhapatnam</name>
+      <Placemark>
+        <name>A.M.A.L. Degree College</name>
+        <description>AISHE: C-24436
+University: Andhra University, Visakhapatnam
+Management: Private Aided (Government Aided)
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.amalcollege.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.2996745,17.713875,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aditya Degree and PG College</name>
+        <description>AISHE: C-26824
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.aditya.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3129841,17.7343219,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chaitanya Degree &amp; PG College for Women</name>
+        <description>AISHE: C-23923
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.chaitanyawomenscollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3129841,17.7343219,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. Lankapalli Bullayya College</name>
+        <description>AISHE: C-24266
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.lbc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.31394089999999,17.7316319,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. Lankapalli Bullayya College of Engineering</name>
+        <description>AISHE: C-23917
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: http://lbce.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3143637,17.7318403,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. V.S. Krishna Government Degree College</name>
+        <description>AISHE: C-23941
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.drvskrishnagdc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3212212,17.7405592,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GIET SCHOOL OF PHARMACY</name>
+        <description>AISHE: C-56829
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.gietpharmacy.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.86559439999999,17.0635798,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gayatri Vidya Parishad College of Engineering for Women</name>
+        <description>AISHE: C-17961
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gvpcew.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.34138159999999,17.8197862,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-23936
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Anakapalli, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: gdcc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.9296983,17.8295569,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-24160
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Anakapalli, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: gdcnarsipatnam.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.9296983,17.8295569,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-24087
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Alluri Sitharama Raju, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gdcpaderu..ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.0407137,17.6971337,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-24092
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Parvathipuram Manyam, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcsalur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.21191499999999,18.5101936,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-24031
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcskota.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.39555059999999,18.1066576,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>M .R.GOVERNMENT SANSKRIT COLLEGE</name>
+        <description>AISHE: C-63628
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: mrgsc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.41129769999999,18.1077244,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>M.V.R.Degree College</name>
+        <description>AISHE: C-23890
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.mvreducation.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.197301,17.6843006,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mrs. A.V.N. College</name>
+        <description>AISHE: C-24230
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.avncollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.301249,17.704047,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PYDAH COLLEGE OF PHARMACY</name>
+        <description>AISHE: C-61026
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Kakinada, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.pydahpharmacy.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.229131,16.839664,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.A.R. College Of Education</name>
+        <description>AISHE: C-24208
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.sarcollegeofeducation.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3358124,18.3716066,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.G.A. Government Degree College</name>
+        <description>AISHE: C-24440
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Anakapalli, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sgagdc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>82.8540775,17.5452844,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.V.L.N.S.Government Degree College</name>
+        <description>AISHE: C-23863
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.svlnsgdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.41951949999999,17.8961246,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SPACES Degree College</name>
+        <description>AISHE: C-24076
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.spacescollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.2996745,17.713875,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Samata Degree College.</name>
+        <description>AISHE: C-54885
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.samatacollege.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.312569,17.7284024,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sanketika Vidya Parishad Engineering College</name>
+        <description>AISHE: C-24283
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.svpec.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3467215,17.7987541,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sir C.R.Reddy. College Of Pharmaceutical Sciences</name>
+        <description>AISHE: C-23928
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sircrrcops.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.0769906,16.7039327,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Vasavi Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-24490
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.svips.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.4944122,16.8595938,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara College Of Pharmacy</name>
+        <description>AISHE: C-24333
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.svcpharmacy.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.8146051,18.2781632,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara Government Degree College</name>
+        <description>AISHE: C-35747
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Parvathipuram Manyam, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: svgdcppm.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.21191499999999,18.5101936,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Srinivasa Institute of Management Studies ( SIMS )</name>
+        <description>AISHE: C-23898
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.simsvizag.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3555574,17.7920531,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Srinivasa Rao College Of Pharmacy</name>
+        <description>AISHE: C-24161
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.srcp.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.34617100000001,17.7982977,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St.Ann's College for Women</name>
+        <description>AISHE: C-24018
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: http://stannscollegevizag.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.2396852,17.6842866,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VIKAS INSTITUTE OF PHARMACEUTICAL SCIENCES</name>
+        <description>AISHE: C-54054
+University: Andhra University, Visakhapatnam
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: vips.global
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.8307016,17.1042391,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Visakha Govt. Degree College for Women</name>
+        <description>AISHE: C-23903
+University: Andhra University, Visakhapatnam
+Management: State Government
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.womengovtcollegevisakha.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3042487,17.7204438,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Sri Venkateswara University, Tirupathy</name>
+      <Placemark>
+        <name>B.T. Government Degree College</name>
+        <description>AISHE: C-27806
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.btgdcmpl.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.50229089999999,13.5564604,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-27741
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gdcknagaram.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.0981108,13.1936812,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-27805
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gdcputur.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4203266,13.6211888,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College Autonomous</name>
+        <description>AISHE: C-27799
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.gdcnagari.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.45216529999999,13.4271369,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College for Women</name>
+        <description>AISHE: C-27824
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: http://gdcwmadanapalle.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5070465,13.5544373,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College for women Sri kalahasthi Urban</name>
+        <description>AISHE: C-27767
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcwsrikalahasti.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4191795,13.6287557,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kuppam Degree College</name>
+        <description>AISHE: C-27778
+University: Sri Venkateswara University, Tirupathy
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.kdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3595998,12.7233852,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NTR Govt. Degree College</name>
+        <description>AISHE: C-27709
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.ntrgdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.6320187,13.6400939,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PVKN Govt. College (A)</name>
+        <description>AISHE: C-27668
+University: Sri Venkateswara University, Tirupathy
+Management: University
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.pvkngcchittoor.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.0981108,13.1936812,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.G. Govt. Degree College</name>
+        <description>AISHE: C-27658
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.sggovtcollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.9222578,13.6624622,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.G.S. Arts College</name>
+        <description>AISHE: C-27738
+University: Sri Venkateswara University, Tirupathy
+Management: Private Aided (Government Aided)
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: sgsac.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.42787969999999,13.6197722,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.P.W. Degree &amp; PG College</name>
+        <description>AISHE: C-27791
+University: Sri Venkateswara University, Tirupathy
+Management: Private Aided (Government Aided)
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.spwdpgc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1003289,13.217176,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.R.Govt. Degree College</name>
+        <description>AISHE: C-27631
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.srgdcpunganur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1025499,13.2156194,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.V.A Govt. College</name>
+        <description>AISHE: C-27630
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.svagovtcm.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4191795,13.6287557,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.V.Arts College Tirupati Urban</name>
+        <description>AISHE: C-27784
+University: Sri Venkateswara University, Tirupathy
+Management: Private Aided (Government Aided)
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: svac.tirumala.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4058027,13.6317127,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SDHR Degree College</name>
+        <description>AISHE: C-27637
+University: Sri Venkateswara University, Tirupathy
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sdhrcollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4126306,13.6202689,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SEICOM Degree College</name>
+        <description>AISHE: C-27812
+University: Sri Venkateswara University, Tirupathy
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.seicomcollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.41321789999999,13.6238869,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SVCR Government Degree College</name>
+        <description>AISHE: C-27780
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://gdcplnr.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.74469189999999,13.1913209,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shri Gnanambica Degree College</name>
+        <description>AISHE: C-27674
+University: Sri Venkateswara University, Tirupathy
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: shrignanambicacollege.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.508798,13.5589145,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Smt. NPS. Govt Degree College for Women</name>
+        <description>AISHE: C-27724
+University: Sri Venkateswara University, Tirupathy
+Management: State Government
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.npsgcwctr.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.09274839999999,13.2110947,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Srinivasa Degree College</name>
+        <description>AISHE: C-27809
+University: Sri Venkateswara University, Tirupathy
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://www.srisrinivasadegreecollege.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5037782,13.5649096,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vijayam Science &amp; Arts Degree College</name>
+        <description>AISHE: C-27640
+University: Sri Venkateswara University, Tirupathy
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.vijayam.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.102807,13.216279,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Viswam Degree &amp; PG College</name>
+        <description>AISHE: C-27654
+University: Sri Venkateswara University, Tirupathy
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://viswamdegreeangallu.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4871773,13.6119054,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM</name>
+      <Placemark>
+        <name>Avanthi Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-18157
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.avanthienggcollege.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>82.7465174,17.622085,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Avanthi Institute of Engineering and Technology</name>
+        <description>AISHE: C-17993
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.aietta.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.4212601,17.9421959,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Avanthi Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-18016
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.avanthipharma.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.4323375,17.9725599,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>BABA Institute of Technology &amp; Science</name>
+        <description>AISHE: C-18006
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.bitsvizag.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3320324,17.8115914,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>DADI Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-17948
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.diet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.02557499999999,17.682758,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GMR Institute of Technology (GMRIT)</name>
+        <description>AISHE: C-17958
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gmrit.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.66077519999999,18.4664551,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gonna Institute of Information Technology &amp; Science</name>
+        <description>AISHE: C-17901
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.giits.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.1131932,17.702498,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Maharaj Vijayaram Gajapathi Raj College of Engineering</name>
+        <description>AISHE: C-18054
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.mvgrce.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.4055798,18.060178,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Miracle Educational Society Group of Institutions</name>
+        <description>AISHE: C-18036
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.miracle.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.39555059999999,18.1066576,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Raghu Engineering College</name>
+        <description>AISHE: C-17915
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.raghuenggcollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.415035,17.9935516,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SATYA INSTITUTE OF TECHNOLOGY AND MANAGEMENT</name>
+        <description>AISHE: C-51716
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Vizianagaram, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.sitam.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.39181549999999,18.1375405,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Sivani College of Engineering</name>
+        <description>AISHE: C-18111
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.srisivani.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.8078767,18.2705556,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Sivani College of Pharmacy</name>
+        <description>AISHE: C-18134
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://www.srisivanisscp.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.80928159999999,18.2687874,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara College of Engineering And Technology</name>
+        <description>AISHE: C-18138
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.svcet.net
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.814646,18.2781799,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VIGNAN INSTITUTE OF PHARMACEUTICAL TECHNOLOGY</name>
+        <description>AISHE: C-18033
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.vignanpharma.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.16417369999999,17.7119497,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vignan's Institute of Engineering for Women</name>
+        <description>AISHE: C-18044
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.view.edu.in
+Source: google_places (1)</description>
+        <Point><coordinates>83.17729349999999,17.7174233,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vignan's Institute of Information Technology</name>
+        <description>AISHE: C-17965
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.vignaniit.edu.in
+Source: google_places (1)</description>
+        <Point><coordinates>83.16385319999999,17.7108376,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Visakha Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-18064
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.viet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.1724448,17.7503119,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Viswanandha Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-17985
+University: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY GURAJADA VIZIANAGARAM
+Management: Private Un-Aided
+District: Visakhapatnam, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.vnips.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.3100991,17.8729625,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Yogi Vemana University, Kadapa</name>
+      <Placemark>
+        <name>CSSR &amp; SRRM Degree &amp; PG College</name>
+        <description>AISHE: C-30225
+University: Yogi Vemana University, Kadapa
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: cssrandsrrmdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.672882,14.5962232,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government College for Men</name>
+        <description>AISHE: C-30200
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gcmkadapa.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.8315398,14.4533826,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-30228
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdcjammalamadugu.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>78.3920122,14.8602051,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-30270
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcrayachoty.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.74924,14.053805,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-30251
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdcporumamilla.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.99686539999999,14.9791483,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-30250
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcrajampeta.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.15182240000001,14.1798359,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt.Degree College</name>
+        <description>AISHE: C-30239
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Annamayya, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://www.gdcrlykoduru.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.74762079999999,13.9309845,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Loyola Degree College</name>
+        <description>AISHE: C-30260
+University: Yogi Vemana University, Kadapa
+Management: Private Aided (Government Aided)
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: http://www.loyoladegreecollegeysrr.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.23301819999999,14.4169068,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nagarjuna Degree College for Women</name>
+        <description>AISHE: C-30261
+University: Yogi Vemana University, Kadapa
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.ndcwk.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.83148,14.463727,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SCNR Govt.Degree College</name>
+        <description>AISHE: C-30283
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.scnrgdcproddatur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5400872,14.7510064,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SKR &amp; SKR Govt.Degree College for Women</name>
+        <description>AISHE: C-30265
+University: Yogi Vemana University, Kadapa
+Management: State Government
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: http://www.skrgdcwakdp.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.8382644,14.5767233,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SKSC Degree College</name>
+        <description>AISHE: C-30280
+University: Yogi Vemana University, Kadapa
+Management: Private Aided (Government Aided)
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: skscdegreecollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.56351219999999,14.7630919,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRI RACHAPUDY NAGABHUSHANAM DEGREE &amp; PG COLLEGE</name>
+        <description>AISHE: C-30234
+University: Yogi Vemana University, Kadapa
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.srnbdc.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.0699564,14.7401058,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRINIVASA DEGREE COLLEGE</name>
+        <description>AISHE: C-51893
+University: Yogi Vemana University, Kadapa
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.srinivasaedu.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3812944,14.8423858,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sahitya Degree College</name>
+        <description>AISHE: C-54617
+University: Yogi Vemana University, Kadapa
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.sahithyadegreecollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.7647913,14.6564519,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri BVR Degree College</name>
+        <description>AISHE: C-30197
+University: Yogi Vemana University, Kadapa
+Management: Private Aided (Government Aided)
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.sbvrdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.8351674,14.482146,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Hari Degree College(047)</name>
+        <description>AISHE: C-56827
+University: Yogi Vemana University, Kadapa
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.sriharidegreecollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.82018599999999,14.4632432,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Vivekananda Degree College</name>
+        <description>AISHE: C-30237
+University: Yogi Vemana University, Kadapa
+Management: Private Un-Aided
+District: Y.S.R. Kadapa, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.svkdcw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.838129,14.4655109,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Sri Krishnadevaraya University, Anantapur</name>
+      <Placemark>
+        <name>Government College (A)</name>
+        <description>AISHE: C-30916
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gdcatp.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>77.59612609999999,14.6833056,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-30929
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gdcuravakonda.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.2495113,14.9342988,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.H. Government Degree College</name>
+        <description>AISHE: C-30963
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Sri Sathya Sai, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.khgdcdmm.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.7067333,14.4308939,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.S.N. Government Degree College for Women</name>
+        <description>AISHE: C-30938
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.ksngdcw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.6066665,14.6551009,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.T.S. Government Degree College</name>
+        <description>AISHE: C-30933
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcrayadurg.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>76.8750525,14.6855782,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>N.S.P.R. Government Degree College for Women</name>
+        <description>AISHE: C-30920
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Sri Sathya Sai, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.nsprgdcwhindupur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.5026501,13.8327884,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>P.S. Government Degree College</name>
+        <description>AISHE: C-30961
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Sri Sathya Sai, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://www.gdcpenukonda.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.5909296,14.0972808,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.D.G.S. Degree College (Aided)</name>
+        <description>AISHE: C-30996
+University: Sri Krishnadevaraya University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.sdgschdp.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.4956997,13.832965,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.K.P. Government Degree College</name>
+        <description>AISHE: C-30956
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://skpgcguntakal.ac.in/
+Source: google_places (1)</description>
+        <Point><coordinates>77.39290969999999,15.1551267,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.L.N. Degree College</name>
+        <description>AISHE: C-57276
+University: Sri Krishnadevaraya University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: https://slndcatp.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.55906,14.652799,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.S.G.S. Degree College (Aided)</name>
+        <description>AISHE: C-31017
+University: Sri Krishnadevaraya University, Anantapur
+Management: Private Aided (Government Aided)
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.ssgsdc.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.3852491,15.1783362,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.T.S.N. Government Degree College</name>
+        <description>AISHE: C-30989
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Sri Sathya Sai, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.stsngdckadiri.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.15377149999999,14.1166305,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.V.G.M. Government Degree College</name>
+        <description>AISHE: C-31005
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdckalyandurg.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.11476449999999,14.5574368,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.Y.T.R. Government Degree College</name>
+        <description>AISHE: C-30969
+University: Sri Krishnadevaraya University, Anantapur
+Management: State Government
+District: Sri Sathya Sai, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.sytrgdcmadakasira.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.2515051,13.9461409,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Vani Degree and PG College</name>
+        <description>AISHE: C-31014
+University: Sri Krishnadevaraya University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.srivanidegreeandpg.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.5789375,14.6531875,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara Degree College</name>
+        <description>AISHE: C-30966
+University: Sri Krishnadevaraya University, Anantapur
+Management: Private Aided (Government Aided)
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.svdegreecollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.59960079999999,14.6697569,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Vijayanagar College of Law</name>
+        <description>AISHE: C-30980
+University: Sri Krishnadevaraya University, Anantapur
+Management: Private Un-Aided
+District: Ananthapuramu, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.vijayanagarlaw.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.6044083,14.665696,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Other Universities</name>
+      <Placemark>
+        <name>ALLURI SITARAMA RAJU ACADEMY OF MEDICAL SCIENCES</name>
+        <description>AISHE: C-30584
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.asram.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5207195,16.5447952,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. Pinnemaneni Siddhartha Inst. of Medical Sciences &amp; Research Foundation</name>
+        <description>AISHE: C-30694
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: C
+Website: www.drpinnamanenisimsrf.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.8313142,16.5541095,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>G.Pulla Reddy Dental College &amp; Hospital</name>
+        <description>AISHE: C-30366
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: gprdch.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0559329,15.7764523,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GSL College of Nursing</name>
+        <description>AISHE: C-30576
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gslmc.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.88448509999999,17.0676252,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GSL Medical College</name>
+        <description>AISHE: C-30524
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gslmc.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.88424619999999,17.06773,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GSL dental college</name>
+        <description>AISHE: C-55560
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: East Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gsldc.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.88511609999999,17.0681985,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Narayana College of Nursing</name>
+        <description>AISHE: C-30535
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://www.narayananursingcollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0149366,14.4247295,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PES INSTITUTE OF MEDICAL SCIENCES AND RESEARCH</name>
+        <description>AISHE: C-30394
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Aided (Government Aided)
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.pesimsr.pes.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3657609,12.7907129,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Santhiram Medical College</name>
+        <description>AISHE: C-30560
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.santhirammedicalcollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4189913,15.4922086,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sibar Institute of Dental Sciences</name>
+        <description>AISHE: C-30374
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: Guntur, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.sids.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.49278439999999,16.3015974,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Narayana Nursing College</name>
+        <description>AISHE: C-30659
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://sreenarayananursingcollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.99270969999999,14.4559441,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara College of Nursing</name>
+        <description>AISHE: C-30561
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.svcon.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1206468,13.2715371,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateswara Medical College</name>
+        <description>AISHE: C-30408
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: State Government
+District: Chittoor, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.svmctpt.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4084153,13.6421028,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Joseph Dental College</name>
+        <description>AISHE: C-30617
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: https://stjosephdentaleluru.com/
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5207195,16.5447952,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vishnu Dental College</name>
+        <description>AISHE: C-30570
+University: Dr. N.T.R. University of Health Sciences, Vijaywada
+Management: Private Un-Aided
+District: West Godavari, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.vdc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.5221693,16.5679596,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>A.N.R. COLLEGE</name>
+        <description>AISHE: C-25362
+University: Krishna University, Machhlipattanam
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.anrcollege.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.9691155,16.4297427,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>ANDHRA LOYOLA COLLEGE</name>
+        <description>AISHE: C-25376
+University: Krishna University, Machhlipattanam
+Management: Private Aided (Government Aided)
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: andhraloyolacollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6626447,16.5102119,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Adusumilli Gopalakrishnaiah and sugarcane grower Siddhartha Degree College of Arts and Science</name>
+        <description>AISHE: C-25309
+University: Krishna University, Machhlipattanam
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.agsgsc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.8397669,16.3620953,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-25386
+University: Krishna University, Machhlipattanam
+Management: State Government
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gdcavanigadda.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>80.91455780000001,16.0290328,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-25363
+University: Krishna University, Machhlipattanam
+Management: University
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: http://gdctiruvuru.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6032639,17.1042736,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.B.N. COLLEGE</name>
+        <description>AISHE: C-27168
+University: Krishna University, Machhlipattanam
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.kbncollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.611797,16.5237112,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KVSR SIDDHARTHA COLLEGE OF PHARMACEUTICAL SCIENCES</name>
+        <description>AISHE: C-25345
+University: Krishna University, Machhlipattanam
+Management: Private Aided (Government Aided)
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.kvsrsiddharthapharma.edu.in
+Source: google_places (0.824)</description>
+        <Point><coordinates>80.6495384,16.5033168,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MARIS STELLA COLLEGE</name>
+        <description>AISHE: C-25318
+University: Krishna University, Machhlipattanam
+Management: Private Aided (Government Aided)
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.marisstella.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.65934399999999,16.5025264,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Parvathaneni Brahmayya Siddhartha College Of Arts &amp; Science</name>
+        <description>AISHE: C-25301
+University: Krishna University, Machhlipattanam
+Management: Private Un-Aided
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: pbsiddhartha.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.64837299999999,16.5050802,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.D.M.S.M KALASALA</name>
+        <description>AISHE: C-25288
+University: Krishna University, Machhlipattanam
+Management: Private Un-Aided
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: A++
+Website: www.siddharthamahila.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.64479159999999,16.4985849,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S.R.R. &amp; C.V.R. GOVT. DEGREE COLLEGE (AUTONOMOUS)</name>
+        <description>AISHE: C-25292
+University: Krishna University, Machhlipattanam
+Management: State Government
+District: NTR, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.srrcvr.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6489564,16.5198404,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>V.S.R. GOVT. DEGREE &amp; PG COLLEGE</name>
+        <description>AISHE: C-25322
+University: Krishna University, Machhlipattanam
+Management: State Government
+District: Krishna, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcmovva.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.9143057,16.2281035,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Y.V.N.R. GOVT.DEGREE COLLEGE</name>
+        <description>AISHE: C-25402
+University: Krishna University, Machhlipattanam
+Management: State Government
+District: Eluru, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.yvnrgdc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>81.2233086,16.5582614,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D.K. Govt. College for Women</name>
+        <description>AISHE: C-24762
+University: Vikram Simhapuri University, Nellore
+Management: State Government
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: dkwgdcnellore.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>79.9676133,14.4396272,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>D.R.W. College</name>
+        <description>AISHE: C-24758
+University: Vikram Simhapuri University, Nellore
+Management: Private Aided (Government Aided)
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.drwcollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8524432,14.1514468,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-24735
+University: Vikram Simhapuri University, Nellore
+Management: State Government
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gdcnaidupet.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4203266,13.6211888,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Krishna Chaitanya Degree College</name>
+        <description>AISHE: C-26456
+University: Vikram Simhapuri University, Nellore
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.kcdcnellore.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.97919929999999,14.4474149,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Krishna Chaitanya Institute of Science &amp; Technology</name>
+        <description>AISHE: C-26454
+University: Vikram Simhapuri University, Nellore
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: https://www.kistkakutur.com/
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7399875,15.9128998,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>N.B.K.R Science &amp; Arts College</name>
+        <description>AISHE: C-24772
+University: Vikram Simhapuri University, Nellore
+Management: Private Un-Aided
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.nbkrsac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9192702,14.2580848,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PRR &amp; VS Govt. College</name>
+        <description>AISHE: C-24716
+University: Vikram Simhapuri University, Nellore
+Management: State Government
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcvidavaluru.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.1316928,14.600741,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SKR Govt. Degree College</name>
+        <description>AISHE: C-24811
+University: Vikram Simhapuri University, Nellore
+Management: State Government
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.skrgdcgudur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4203266,13.6211888,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri VSSC Govt. Degree College</name>
+        <description>AISHE: C-39289
+University: Vikram Simhapuri University, Nellore
+Management: State Government
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: http://www.gdcsullurpet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4191795,13.6287557,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Visovadaya Govt. Degree College</name>
+        <description>AISHE: C-24782
+University: Vikram Simhapuri University, Nellore
+Management: State Government
+District: Tirupati, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gdcvenkatagiri.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.4191795,13.6287557,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GAYATRI COLLEGE OF SCIENCE &amp; MANAGEMENT</name>
+        <description>AISHE: C-24898
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: Private Un-Aided
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.guragadacollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.9503946,18.3333418,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-24924
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: State Government
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: C
+Website: www.gdcamadalavalasa.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.92746819999999,18.3159313,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-24892
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: State Government
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: C
+Website: www.gdcbaruva.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.92746819999999,18.3159313,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-24862
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: State Government
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: https://www.gdcichapuram.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>84.68460329999999,19.1119531,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-24932
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: State Government
+District: Parvathipuram Manyam, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcplkd.com
+Source: google_places (1)</description>
+        <Point><coordinates>83.7585777,18.6012643,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE FOR MEN</name>
+        <description>AISHE: C-24941
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: State Government
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.gcmsklm.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.890309,18.3093073,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE Narasanna Peta</name>
+        <description>AISHE: C-24889
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: State Government
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdcnarasannapeta.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.92746819999999,18.3159313,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE Tekkali</name>
+        <description>AISHE: C-24846
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: State Government
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdctekkali.ac.in
+Source: google_places (0.85)</description>
+        <Point><coordinates>84.2263612,18.5971811,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRI. GCSR. DEGREE COLLEGE</name>
+        <description>AISHE: C-24922
+University: Dr.B.R.Ambedkar University, Etcherla
+Management: Private Un-Aided
+District: Srikakulam, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.srigcsrcollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>83.6578157,18.4621795,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-26308
+University: Rayalaseema, University Kurnool
+Management: State Government
+District: Nandyal, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: https://www.gdcdhone.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.46239779999999,15.47508,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-26362
+University: Rayalaseema, University Kurnool
+Management: State Government
+District: Nandyal, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gdcndk.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.46239779999999,15.47508,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-26248
+University: Rayalaseema, University Kurnool
+Management: State Government
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: http://gdcpattikonda.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0342951,15.8311208,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-26296
+University: Rayalaseema, University Kurnool
+Management: State Government
+District: Nandyal, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: gdcsrisailam.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.46239779999999,15.47508,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PSC &amp; KVSC Govt. Degree,</name>
+        <description>AISHE: C-26327
+University: Rayalaseema, University Kurnool
+Management: State Government
+District: Nandyal, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: www.gdcnandyal.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.463366,15.4755985,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SML Govt. Degree College</name>
+        <description>AISHE: C-26325
+University: Rayalaseema, University Kurnool
+Management: State Government
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.gdcyemmiganur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0342951,15.8311208,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SVB Govt. Degree College</name>
+        <description>AISHE: C-26318
+University: Rayalaseema, University Kurnool
+Management: State Government
+District: Nandyal, Andhra Pradesh
+NIRF: N/A
+NAAC: B
+Website: http://svbgdckoilkuntla.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3039792,15.2349526,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Ramakrishna Degree College (Autonomous)</name>
+        <description>AISHE: C-26302
+University: Rayalaseema, University Kurnool
+Management: Private Aided (Government Aided)
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: A
+Website: www.srkdc.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.03654929999999,15.8309383,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Sathya Sai Degree College</name>
+        <description>AISHE: C-26267
+University: Rayalaseema, University Kurnool
+Management: Private Un-Aided
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: srisatyasaidegreecollege039.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.03654929999999,15.8309383,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>G.V.S.M. GOVT. Degree College</name>
+        <description>AISHE: C-32724
+University: ANDHRA KESARI UNIVERSITY
+Management: State Government
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: gdculavapadu.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.97740329999999,14.4475366,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>T.R.R. Govt. Degree College</name>
+        <description>AISHE: C-32822
+University: ANDHRA KESARI UNIVERSITY
+Management: State Government
+District: Sri Potti Sriramulu Nellore, Andhra Pradesh
+NIRF: N/A
+NAAC: A+
+Website: www.gdckandukur.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.90112429999999,15.2238392,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT COLLEGE FOR MEN</name>
+        <description>AISHE: C-26263
+University: CLUSTER UNIVERSITY
+Management: State Government
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B+
+Website: www.gcmknl.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.043876,15.7965705,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KVR Govt. Degree College for Women</name>
+        <description>AISHE: C-26304
+University: CLUSTER UNIVERSITY
+Management: State Government
+District: Kurnool, Andhra Pradesh
+NIRF: N/A
+NAAC: B++
+Website: www.kvrgdcwa.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0342951,15.8311208,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

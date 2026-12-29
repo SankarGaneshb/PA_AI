@@ -95,12 +95,6 @@
   <div class="controls">
     <select id="stateSelect"><option value="">All States (select to filter)</option></select>
     <select id="districtSelect"><option value="">All Districts</option></select>
-    <select id="statusSelect">
-      <option value="">All Mapped Statuses</option>
-      <option value="geocoded">Geocoded</option>
-      <option value="approved">HIL Approved</option>
-      <option value="needs_review">Needs Review</option>
-    </select>
     <select id="colorBySelect" onchange="onColorByChange()">
       <option value="naac" selected>Color by: NAAC Grade</option>
       <option value="nirf">Color by: NIRF Rank Band</option>
@@ -112,8 +106,15 @@
     <label style="display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);cursor:pointer;">
       <input id="clusterToggle" type="checkbox" checked onchange="loadMapData()" /> Cluster
     </label>
+    <button id="nearMeBtn" class="secondary" onclick="activateNearMe()">📍 Near Me</button>
+    <select id="radiusSelect" onchange="onRadiusChange()">
+      <option value="">All Distances</option>
+      <option value="10">Within 10 km</option>
+      <option value="25">Within 25 km</option>
+      <option value="50">Within 50 km</option>
+      <option value="100">Within 100 km</option>
+    </select>
     <input id="searchInput" type="text" placeholder="Search name, AISHE, university..." />
-    <button onclick="loadMapData()">Apply</button>
     <button class="ok" onclick="exportStateMyMaps()">Export My Maps CSV/KML</button>
     <button class="secondary" onclick="document.getElementById('naacFileInput').click()">Import NAAC CSV/XLSX</button>
     <button class="secondary" onclick="syncLiveNirf()">Sync Live NIRF</button>
@@ -136,16 +137,102 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="https://unpkg.com/@googlemaps/markerclusterer/dist/index.min.js"></script>
   <script>
-    const map = L.map('map').setView([20.5937, 78.9629], 5);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution: '&copy; OpenStreetMap contributors'
-    }).addTo(map);
+    const DARK_MAP_STYLE = [
+      { elementType: 'geometry', stylers: [{ color: '#1e293b' }] },
+      { elementType: 'labels.text.stroke', stylers: [{ color: '#0f172a' }] },
+      { elementType: 'labels.text.fill', stylers: [{ color: '#94a3b8' }] },
+      { featureType: 'administrative.locality', elementType: 'labels.text.fill', stylers: [{ color: '#e2e8f0' }] },
+      { featureType: 'road', elementType: 'geometry', stylers: [{ color: '#334155' }] },
+      { featureType: 'road.highway', elementType: 'geometry', stylers: [{ color: '#475569' }] },
+      { featureType: 'water', elementType: 'geometry', stylers: [{ color: '#0f172a' }] }
+    ];
+
+    let useGoogleMaps = false;
+    let gMap = null;
+    let gInfoWindow = null;
+    let gMarkers = [];
+    let gClusterer = null;
+    let gNearCircle = null;
+    let gNearMarker = null;
+    let userLocation = null;
+
+    let map = null;
+    let clusterGroup = null;
+    let plainLayer = null;
+    let boundaryLayer = null;
+    let leafletNearCircle = null;
+
+    function initLeafletMap() {
+      map = L.map('map').setView([20.5937, 78.9629], 5);
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors'
+      }).addTo(map);
+      clusterGroup = L.markerClusterGroup({
+        maxClusterRadius: 35,
+        iconCreateFunction: (cluster) => {
+          const count = cluster.getChildCount();
+          const size = count >= 100 ? 42 : count >= 10 ? 36 : 30;
+          const cls = count >= 100 ? 'lg' : count >= 10 ? 'med' : '';
+          return L.divIcon({
+            html: `<div class="custom-cluster ${cls}" style="width:${size}px;height:${size}px">${count}</div>`,
+            className: '',
+            iconSize: L.point(size, size)
+          });
+        }
+      });
+      clusterGroup.on('clustermouseover', (a) => {
+        const children = a.layer.getAllChildMarkers();
+        const distCounts = {};
+        for (const m of children) {
+          const d = m.options.collegeDistrict || 'Unknown';
+          distCounts[d] = (distCounts[d] || 0) + 1;
+        }
+        const summary = Object.entries(distCounts)
+          .sort((x, y) => y[1] - x[1])
+          .slice(0, 4)
+          .map(([d, c]) => `${d}: <b>${c}</b>`)
+          .join('<br/>');
+        a.layer.bindTooltip(`<div><b>${children.length} colleges</b><br/>${summary}</div>`, { sticky: true, direction: 'top' }).openTooltip();
+      });
+      plainLayer = L.layerGroup();
+      boundaryLayer = L.layerGroup().addTo(map);
+      map.addLayer(clusterGroup);
+    }
+
+    function loadGoogleMapsScript(apiKey) {
+      return new Promise((resolve, reject) => {
+        if (window.google && window.google.maps) return resolve();
+        const s = document.createElement('script');
+        s.src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(apiKey)}&v=weekly`;
+        s.async = true;
+        s.onload = resolve;
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+
+    function initGoogleMap(theme) {
+      gMap = new google.maps.Map(document.getElementById('map'), {
+        center: { lat: 20.5937, lng: 78.9629 },
+        zoom: 5,
+        mapTypeControl: true,
+        streetViewControl: true,
+        fullscreenControl: true,
+        styles: theme === 'light' ? [] : DARK_MAP_STYLE
+      });
+      gInfoWindow = new google.maps.InfoWindow();
+    }
+
     function applyTheme(theme) {
       const isLight = theme === 'light';
       document.body.classList.toggle('light-theme', isLight);
-      document.getElementById('map').classList.toggle('dark-tiles', !isLight);
+      document.getElementById('map').classList.toggle('dark-tiles', !useGoogleMaps && !isLight);
+      if (useGoogleMaps && gMap) {
+        gMap.setOptions({ styles: isLight ? [] : DARK_MAP_STYLE });
+      }
       document.getElementById('themeBtn').textContent = isLight ? '🌙 Switch to Dark' : '☀️ Switch to Light';
       localStorage.setItem('atlas_theme', theme);
     }
@@ -154,38 +241,6 @@
       const next = document.body.classList.contains('light-theme') ? 'dark' : 'light';
       applyTheme(next);
     }
-
-    applyTheme(localStorage.getItem('atlas_theme') || 'dark');
-
-    let clusterGroup = L.markerClusterGroup({
-      maxClusterRadius: 35,
-      iconCreateFunction: (cluster) => {
-        const count = cluster.getChildCount();
-        const size = count >= 100 ? 42 : count >= 10 ? 36 : 30;
-        const cls = count >= 100 ? 'lg' : count >= 10 ? 'med' : '';
-        return L.divIcon({
-          html: `<div class="custom-cluster ${cls}" style="width:${size}px;height:${size}px">${count}</div>`,
-          className: '',
-          iconSize: L.point(size, size)
-        });
-      }
-    });
-    clusterGroup.on('clustermouseover', (a) => {
-      const children = a.layer.getAllChildMarkers();
-      const distCounts = {};
-      for (const m of children) {
-        const d = m.options.collegeDistrict || 'Unknown';
-        distCounts[d] = (distCounts[d] || 0) + 1;
-      }
-      const summary = Object.entries(distCounts)
-        .sort((x, y) => y[1] - x[1])
-        .slice(0, 4)
-        .map(([d, c]) => `${d}: <b>${c}</b>`)
-        .join('<br/>');
-      a.layer.bindTooltip(`<div><b>${children.length} colleges</b><br/>${summary}</div>`, { sticky: true, direction: 'top' }).openTooltip();
-    });
-    let plainLayer = L.layerGroup();
-    map.addLayer(clusterGroup);
 
     const PALETTE = ['#fb7185', '#38bdf8', '#34d399', '#fbbf24', '#c084fc', '#22d3ee', '#f472b6', '#a3e635', '#fb923c', '#818cf8'];
 
@@ -202,7 +257,10 @@
       document.getElementById('mapWrap').style.display = tab === 'map' ? 'block' : 'none';
       document.getElementById('reviewView').classList.toggle('active', tab === 'review');
       document.getElementById('duplicatesView').classList.toggle('active', tab === 'duplicates');
-      if (tab === 'map') setTimeout(() => map.invalidateSize(), 100);
+      if (tab === 'map') {
+        if (useGoogleMaps && gMap) setTimeout(() => google.maps.event.trigger(gMap, 'resize'), 100);
+        else if (map) setTimeout(() => map.invalidateSize(), 100);
+      }
       if (tab === 'review') loadReviewQueue('review');
       if (tab === 'duplicates') loadReviewQueue('duplicates');
     }
@@ -224,24 +282,43 @@
       loadQuota();
 
       const stateSel = document.getElementById('stateSelect');
+      const prevState = stateSel.value;
+      stateSel.innerHTML = '<option value="">All States (select to filter)</option>';
       filtersRes.states.forEach(st => {
+        const name = typeof st === 'string' ? st : st.name;
+        const label = typeof st === 'string' ? st : `${st.name} (${st.mapping_status})`;
         const opt = document.createElement('option');
-        opt.value = st;
-        opt.textContent = st;
+        opt.value = name;
+        opt.textContent = label;
         stateSel.appendChild(opt);
       });
-      stateSel.addEventListener('change', async () => {
+      if (prevState) stateSel.value = prevState;
+
+      if (!stateSel.dataset.bound) {
+        stateSel.dataset.bound = '1';
         const distSel = document.getElementById('districtSelect');
-        distSel.innerHTML = '<option value="">All Districts</option>';
-        if (stateSel.value) {
-          const dRes = await fetch('/api/filters?state=' + encodeURIComponent(stateSel.value)).then(r => r.json());
-          dRes.districts.forEach(d => {
-            const opt = document.createElement('option');
-            opt.value = d; opt.textContent = d;
-            distSel.appendChild(opt);
-          });
-        }
-      });
+        stateSel.addEventListener('change', async () => {
+          distSel.innerHTML = '<option value="">All Districts</option>';
+          if (stateSel.value) {
+            const dRes = await fetch('/api/filters?state=' + encodeURIComponent(stateSel.value)).then(r => r.json());
+            dRes.districts.forEach(d => {
+              const name = typeof d === 'string' ? d : d.name;
+              const label = typeof d === 'string' ? d : `${d.name} (${d.mapping_status})`;
+              const opt = document.createElement('option');
+              opt.value = name;
+              opt.textContent = label;
+              distSel.appendChild(opt);
+            });
+          }
+          loadMapData();
+        });
+        distSel.addEventListener('change', () => loadMapData());
+        let searchTimer = null;
+        document.getElementById('searchInput').addEventListener('input', () => {
+          clearTimeout(searchTimer);
+          searchTimer = setTimeout(() => loadMapData(), 250);
+        });
+      }
     }
 
     const NIRF_CAT_COLORS = {
@@ -285,7 +362,8 @@
       }
       if (colorBy === 'nirf_cat') {
         if (!entries.length) return { label: 'Not NIRF Ranked', color: '#64748b' };
-        if (entries.length > 1) return { label: 'Multi-Category (2+)', color: NIRF_CAT_COLORS['Multi-Category (2+)'] };
+        const distinctCats = new Set(entries.map(e => e.category).filter(Boolean));
+        if (distinctCats.size > 1) return { label: 'Multi-Category (2+)', color: NIRF_CAT_COLORS['Multi-Category (2+)'] };
         const cat = entries[0].category || 'Overall';
         return { label: cat, color: NIRF_CAT_COLORS[cat] || '#38bdf8' };
       }
@@ -353,9 +431,124 @@
       renderMapMarkers(false);
     }
 
+    function buildPopupHtml(r) {
+      const byCat = {};
+      for (const e of (r.nirf_entries || [])) {
+        if (!byCat[e.category]) byCat[e.category] = [];
+        byCat[e.category].push(e);
+      }
+      let nirfHtml = ' Not listed';
+      if (r.nirf_entries && r.nirf_entries.length) {
+        nirfHtml = Object.entries(byCat).map(([cat, list]) => {
+          const sorted = [...list].sort((a, b) => a.year - b.year);
+          if (sorted.length > 1) {
+            const w = 240, h = 92, padX = 24, padY = 18;
+            const ranks = sorted.map(d => d.rank || 100);
+            const scores = sorted.map(d => d.score || 0);
+            const minR = Math.min(...ranks), maxR = Math.max(...ranks);
+            const minS = Math.min(...scores), maxS = Math.max(...scores);
+            const xAt = i => padX + (i * (w - 2 * padX)) / (sorted.length - 1);
+            const yRank = v => padY + ((v - minR) / (maxR - minR || 1)) * (h - 2 * padY);
+            const yScore = v => (h - padY) - ((v - minS) / (maxS - minS || 1)) * (h - 2 * padY);
+            const rankPts = sorted.map((d, i) => `${xAt(i)},${yRank(d.rank)}`).join(' ');
+            const scorePts = sorted.map((d, i) => `${xAt(i)},${yScore(d.score || 0)}`).join(' ');
+            const pdfLinks = sorted.map(d => d.pdf_url ? `<a href="${d.pdf_url}" target="_blank">${d.year} PDF↗</a>` : d.year).join(' · ');
+            return `
+              <div style="margin:4px 0 6px 0;padding:5px 6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px">
+                <div style="font-size:11px;font-weight:600;color:#0f172a;display:flex;justify-content:space-between">
+                  <span>${cat} Trend</span>
+                  <span><span style="color:#0284c7">● Rank</span> &nbsp;<span style="color:#059669">● Score</span></span>
+                </div>
+                <svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block;margin-top:2px">
+                  <polyline fill="none" stroke="#0284c7" stroke-width="2" points="${rankPts}" />
+                  <polyline fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="3,2" points="${scorePts}" />
+                  ${sorted.map((d, i) => `
+                    <circle cx="${xAt(i)}" cy="${yRank(d.rank)}" r="3" fill="#0284c7" />
+                    <text x="${xAt(i)}" y="${yRank(d.rank) - 5}" font-size="9" text-anchor="middle" fill="#0284c7" font-weight="700">#${d.rank}</text>
+                    <circle cx="${xAt(i)}" cy="${yScore(d.score || 0)}" r="3" fill="#059669" />
+                    <text x="${xAt(i)}" y="${yScore(d.score || 0) + 11}" font-size="9" text-anchor="middle" fill="#059669">${d.score ?? ''}</text>
+                    <text x="${xAt(i)}" y="${h - 2}" font-size="9" text-anchor="middle" fill="#475569">${d.year}</text>
+                  `).join('')}
+                </svg>
+                <div style="font-size:10px;color:#475569">${pdfLinks}</div>
+              </div>`;
+          }
+          return sorted.map(e =>
+            `<br/>&nbsp;&nbsp;• <b>${e.year || 2025} ${e.category}:</b> Rank #${e.rank}${e.score != null ? ' · Score ' + e.score : ''}${e.pdf_url ? ` · <a href="${e.pdf_url}" target="_blank">PDF ↗</a>` : ''}`
+          ).join('');
+        }).join('');
+      }
+      const distBadge = r.distance_km != null ? ` · <b>${r.distance_km} km away</b>` : '';
+      return `
+        <div style="min-width:220px;color:#0f172a">
+          <b>${r.clean_name}</b><br/>
+          <small>AISHE: ${r.aishe_code} | ${r.status} (${r.geocode_source}, ${r.confidence})${distBadge}</small><br/>
+          <hr style="margin:6px 0"/>
+          <b>University:</b> ${r.university_name || 'N/A'}<br/>
+          <b>District:</b> ${r.district || 'N/A'}, ${r.state}<br/>
+          <b>Management:</b> ${r.management || 'N/A'}<br/>
+          <b>NIRF:</b> ${nirfHtml}<br/>
+          <b>NAAC:</b> ${r.naac_grade ? `Grade ${r.naac_grade}${r.naac_cgpa ? ' (CGPA ' + r.naac_cgpa + ')' : ''}${r.naac_cycle ? ' · Cycle ' + r.naac_cycle : ''}${r.naac_declared ? ' · ' + r.naac_declared : ''}` : 'Not imported'} · <a href="https://assessmentonline.naac.gov.in/public/index.php/hei_dashboard" target="_blank">NAAC HEI Dashboard ↗</a><br/>
+          <b>Address:</b> ${r.formatted_address || 'N/A'}<br/>
+          ${r.website ? `<a href="${r.website.startsWith('http') ? r.website : 'https://' + r.website}" target="_blank">Website</a> | ` : ''}
+          <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.clean_name + ' ' + (r.district || '') + ' ' + r.state)}" target="_blank">Google Maps</a> |
+          <a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${r.lat},${r.lng}" target="_blank">3D Street View ↗</a>
+          <div style="margin-top:6px">
+            <button style="padding:3px 8px;font-size:11px" onclick="loadAiInsight('${r.aishe_code}')">✨ AI Review Summary</button>
+            <div id="insight_${r.aishe_code}" style="margin-top:5px;font-size:11px;color:#334155;white-space:pre-wrap"></div>
+          </div>
+        </div>`;
+    }
+
     function renderMapMarkers(fit = true) {
       const colorBy = document.getElementById('colorBySelect').value;
       const useCluster = document.getElementById('clusterToggle').checked;
+
+      const dynamicMap = new Map();
+      const legendCounts = new Map();
+
+      if (useGoogleMaps && gMap) {
+        if (gClusterer) { gClusterer.clearMarkers(); gClusterer = null; }
+        for (const m of gMarkers) m.setMap(null);
+        gMarkers = [];
+        const gBounds = new google.maps.LatLngBounds();
+
+        for (const r of lastLoadedRows) {
+          const { label, color } = getCategoryAndColor(r, colorBy, dynamicMap);
+          if (label === 'Not NIRF Ranked' || label === 'NAAC Not Listed') continue;
+          if (!legendCounts.has(label)) legendCounts.set(label, { color, count: 0 });
+          legendCounts.get(label).count++;
+          if (activeLegendFilter && label !== activeLegendFilter) continue;
+
+          const pos = { lat: Number(r.lat), lng: Number(r.lng) };
+          const marker = new google.maps.Marker({
+            position: pos,
+            title: r.clean_name,
+            icon: {
+              path: google.maps.SymbolPath.CIRCLE,
+              scale: 7.5,
+              fillColor: color,
+              fillOpacity: 0.94,
+              strokeColor: '#ffffff',
+              strokeWeight: 1.8
+            }
+          });
+          marker.addListener('click', () => {
+            gInfoWindow.setContent(buildPopupHtml(r));
+            gInfoWindow.open(gMap, marker);
+          });
+          if (!useCluster) marker.setMap(gMap);
+          gMarkers.push(marker);
+          gBounds.extend(pos);
+        }
+
+        if (useCluster && gMarkers.length && window.markerClusterer) {
+          gClusterer = new markerClusterer.MarkerClusterer({ map: gMap, markers: gMarkers });
+        }
+        renderLegend(legendCounts, colorBy);
+        if (fit && gMarkers.length > 0) gMap.fitBounds(gBounds);
+        return;
+      }
 
       clusterGroup.clearLayers();
       plainLayer.clearLayers();
@@ -363,9 +556,6 @@
       map.removeLayer(plainLayer);
       const targetLayer = useCluster ? clusterGroup : plainLayer;
       map.addLayer(targetLayer);
-
-      const dynamicMap = new Map();
-      const legendCounts = new Map();
       const bounds = [];
 
       for (const r of lastLoadedRows) {
@@ -373,85 +563,45 @@
         if (label === 'Not NIRF Ranked' || label === 'NAAC Not Listed') continue;
         if (!legendCounts.has(label)) legendCounts.set(label, { color, count: 0 });
         legendCounts.get(label).count++;
-
         if (activeLegendFilter && label !== activeLegendFilter) continue;
 
         const marker = L.circleMarker([r.lat, r.lng], {
           radius: 8, fillColor: color, color: '#ffffff', weight: 2, fillOpacity: 0.95,
           collegeDistrict: r.district
         });
-        const byCat = {};
-        for (const e of (r.nirf_entries || [])) {
-          if (!byCat[e.category]) byCat[e.category] = [];
-          byCat[e.category].push(e);
-        }
-        let nirfHtml = ' Not listed';
-        if (r.nirf_entries && r.nirf_entries.length) {
-          nirfHtml = Object.entries(byCat).map(([cat, list]) => {
-            const sorted = [...list].sort((a, b) => a.year - b.year);
-            if (sorted.length > 1) {
-              const w = 240, h = 92, padX = 24, padY = 18;
-              const ranks = sorted.map(d => d.rank || 100);
-              const scores = sorted.map(d => d.score || 0);
-              const minR = Math.min(...ranks), maxR = Math.max(...ranks);
-              const minS = Math.min(...scores), maxS = Math.max(...scores);
-              const xAt = i => padX + (i * (w - 2 * padX)) / (sorted.length - 1);
-              // Invert Y for Rank (lower rank number = higher on chart)
-              const yRank = v => padY + ((v - minR) / (maxR - minR || 1)) * (h - 2 * padY);
-              const yScore = v => (h - padY) - ((v - minS) / (maxS - minS || 1)) * (h - 2 * padY);
-              const rankPts = sorted.map((d, i) => `${xAt(i)},${yRank(d.rank)}`).join(' ');
-              const scorePts = sorted.map((d, i) => `${xAt(i)},${yScore(d.score || 0)}`).join(' ');
-              const pdfLinks = sorted.map(d => d.pdf_url ? `<a href="${d.pdf_url}" target="_blank">${d.year} PDF↗</a>` : d.year).join(' · ');
-              return `
-                <div style="margin:4px 0 6px 0;padding:5px 6px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px">
-                  <div style="font-size:11px;font-weight:600;color:#0f172a;display:flex;justify-content:space-between">
-                    <span>${cat} Trend</span>
-                    <span><span style="color:#0284c7">● Rank</span> &nbsp;<span style="color:#059669">● Score</span></span>
-                  </div>
-                  <svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block;margin-top:2px">
-                    <polyline fill="none" stroke="#0284c7" stroke-width="2" points="${rankPts}" />
-                    <polyline fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="3,2" points="${scorePts}" />
-                    ${sorted.map((d, i) => `
-                      <circle cx="${xAt(i)}" cy="${yRank(d.rank)}" r="3" fill="#0284c7" />
-                      <text x="${xAt(i)}" y="${yRank(d.rank) - 5}" font-size="9" text-anchor="middle" fill="#0284c7" font-weight="700">#${d.rank}</text>
-                      <circle cx="${xAt(i)}" cy="${yScore(d.score || 0)}" r="3" fill="#059669" />
-                      <text x="${xAt(i)}" y="${yScore(d.score || 0) + 11}" font-size="9" text-anchor="middle" fill="#059669">${d.score ?? ''}</text>
-                      <text x="${xAt(i)}" y="${h - 2}" font-size="9" text-anchor="middle" fill="#475569">${d.year}</text>
-                    `).join('')}
-                  </svg>
-                  <div style="font-size:10px;color:#475569">${pdfLinks}</div>
-                </div>`;
-            }
-            return sorted.map(e =>
-              `<br/>&nbsp;&nbsp;• <b>${e.year || 2025} ${e.category}:</b> Rank #${e.rank}${e.score != null ? ' · Score ' + e.score : ''}${e.pdf_url ? ` · <a href="${e.pdf_url}" target="_blank">PDF ↗</a>` : ''}`
-            ).join('');
-          }).join('');
-        }
-        marker.bindPopup(`
-          <div style="min-width:220px;color:#0f172a">
-            <b>${r.clean_name}</b><br/>
-            <small>AISHE: ${r.aishe_code} | ${r.status} (${r.geocode_source}, ${r.confidence})</small><br/>
-            <hr style="margin:6px 0"/>
-            <b>University:</b> ${r.university_name || 'N/A'}<br/>
-            <b>District:</b> ${r.district}, ${r.state}<br/>
-            <b>Management:</b> ${r.management || 'N/A'}<br/>
-            <b>NIRF:</b> ${nirfHtml}<br/>
-            <b>NAAC:</b> ${r.naac_grade ? `Grade ${r.naac_grade}${r.naac_cgpa ? ' (CGPA ' + r.naac_cgpa + ')' : ''}${r.naac_cycle ? ' · Cycle ' + r.naac_cycle : ''}${r.naac_declared ? ' · ' + r.naac_declared : ''}` : 'Not imported'} · <a href="https://assessmentonline.naac.gov.in/public/index.php/hei_dashboard" target="_blank">NAAC HEI Dashboard ↗</a><br/>
-            <b>Address:</b> ${r.formatted_address || 'N/A'}<br/>
-            ${r.website ? `<a href="${r.website.startsWith('http') ? r.website : 'https://' + r.website}" target="_blank">Website</a> | ` : ''}
-            <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.clean_name + ' ' + r.district + ' ' + r.state)}" target="_blank">Google Maps</a> |
-            <a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${r.lat},${r.lng}" target="_blank">3D Street View ↗</a>
-            <div style="margin-top:6px">
-              <button style="padding:3px 8px;font-size:11px" onclick="loadAiInsight('${r.aishe_code}')">✨ AI Review Summary</button>
-              <div id="insight_${r.aishe_code}" style="margin-top:5px;font-size:11px;color:#334155;white-space:pre-wrap"></div>
-            </div>
-          </div>
-        `);
+        marker.bindPopup(buildPopupHtml(r));
         targetLayer.addLayer(marker);
         bounds.push([r.lat, r.lng]);
       }
       renderLegend(legendCounts, colorBy);
       if (fit && bounds.length > 0) map.fitBounds(bounds, { padding: [30, 30] });
+    }
+
+    function activateNearMe() {
+      if (!navigator.geolocation) {
+        toast('Geolocation is not supported in this browser.');
+        return;
+      }
+      toast('Detecting your location...');
+      navigator.geolocation.getCurrentPosition(
+        (pos) => {
+          userLocation = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+          const radSel = document.getElementById('radiusSelect');
+          if (!radSel.value) radSel.value = '25';
+          loadMapData();
+        },
+        (err) => toast('Location access denied: ' + err.message),
+        { enableHighAccuracy: true, timeout: 10000 }
+      );
+    }
+
+    function onRadiusChange() {
+      const rad = document.getElementById('radiusSelect').value;
+      if (rad && !userLocation) {
+        activateNearMe();
+        return;
+      }
+      loadMapData();
     }
 
     function onColorByChange() {
@@ -463,14 +613,88 @@
     }
 
     async function loadMapData() {
+      const stateVal = document.getElementById('stateSelect').value;
+      const districtVal = document.getElementById('districtSelect').value;
+      const radiusKm = Number(document.getElementById('radiusSelect').value || 0);
       const params = new URLSearchParams({
-        state: document.getElementById('stateSelect').value,
-        district: document.getElementById('districtSelect').value,
-        status: document.getElementById('statusSelect').value,
+        state: stateVal,
+        district: districtVal,
         q: document.getElementById('searchInput').value,
         limit: '10000'
       });
-      const data = await fetch('/api/colleges?' + params.toString()).then(r => r.json());
+      if (userLocation && radiusKm > 0) {
+        params.set('lat', String(userLocation.lat));
+        params.set('lng', String(userLocation.lng));
+        params.set('radiusKm', String(radiusKm));
+      }
+      const boundaryPromise = stateVal
+        ? fetch(`/api/boundaries?state=${encodeURIComponent(stateVal)}&district=${encodeURIComponent(districtVal)}`).then(r => r.json())
+        : Promise.resolve({ features: [] });
+      const [data, geo] = await Promise.all([
+        fetch('/api/colleges?' + params.toString()).then(r => r.json()),
+        boundaryPromise
+      ]);
+
+      const DIST_COLORS = [
+        '#38bdf8', '#10b981', '#f59e0b', '#f43f5e', '#a855f7', '#22d3ee',
+        '#fb7185', '#84cc16', '#f97316', '#6366f1', '#14b8a6', '#eab308'
+      ];
+      const colorForDistrict = (name) => {
+        let h = 0;
+        for (const ch of String(name || '')) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+        return DIST_COLORS[h % DIST_COLORS.length];
+      };
+
+      let geoBounds = null;
+      if (useGoogleMaps && gMap) {
+        gMap.data.forEach((f) => gMap.data.remove(f));
+        if (geo && geo.features && geo.features.length) {
+          gMap.data.addGeoJson(geo);
+          gMap.data.setStyle((feat) => {
+            const c = colorForDistrict(feat.getProperty('district'));
+            const sel = feat.getProperty('_selectedDistrict');
+            if (sel) return { strokeColor: c, strokeWeight: 3, strokeOpacity: 1, fillColor: c, fillOpacity: 0.24, clickable: false };
+            return districtVal
+              ? { strokeColor: c, strokeWeight: 1.2, strokeOpacity: 0.45, fillColor: c, fillOpacity: 0.04, clickable: false }
+              : { strokeColor: c, strokeWeight: 1.6, strokeOpacity: 0.85, fillColor: c, fillOpacity: 0.12, clickable: false };
+          });
+          geoBounds = new google.maps.LatLngBounds();
+          gMap.data.forEach((f) => f.getGeometry().forEachLatLng((ll) => geoBounds.extend(ll)));
+        }
+        if (gNearCircle) { gNearCircle.setMap(null); gNearCircle = null; }
+        if (gNearMarker) { gNearMarker.setMap(null); gNearMarker = null; }
+        if (userLocation && radiusKm > 0) {
+          gNearCircle = new google.maps.Circle({
+            map: gMap, center: userLocation, radius: radiusKm * 1000,
+            strokeColor: '#38bdf8', strokeOpacity: 0.8, strokeWeight: 2, fillColor: '#38bdf8', fillOpacity: 0.08
+          });
+          gNearMarker = new google.maps.Marker({ map: gMap, position: userLocation, title: 'Your Location' });
+        }
+      } else {
+        boundaryLayer.clearLayers();
+        if (leafletNearCircle) { map.removeLayer(leafletNearCircle); leafletNearCircle = null; }
+        if (geo && geo.features && geo.features.length) {
+          const geoLayer = L.geoJSON(geo, {
+            interactive: false,
+            style: (feat) => {
+              const c = colorForDistrict(feat.properties?.district);
+              if (feat.properties?._selectedDistrict) {
+                return { color: c, weight: 3, opacity: 1, fillColor: c, fillOpacity: 0.24 };
+              }
+              return districtVal
+                ? { color: c, weight: 1.2, opacity: 0.45, fillColor: c, fillOpacity: 0.04 }
+                : { color: c, weight: 1.6, opacity: 0.85, fillColor: c, fillOpacity: 0.12 };
+            }
+          }).addTo(boundaryLayer);
+          geoBounds = geoLayer.getBounds();
+        }
+        if (userLocation && radiusKm > 0) {
+          leafletNearCircle = L.circle([userLocation.lat, userLocation.lng], {
+            radius: radiusKm * 1000, color: '#38bdf8', fillColor: '#38bdf8', fillOpacity: 0.08, weight: 2
+          }).addTo(map);
+        }
+      }
+
       lastLoadedRows = data.rows || [];
       const colorBy = document.getElementById('colorBySelect').value;
       if (colorBy === 'naac' && activeLegendFilter === 'NAAC A++' && !lastLoadedRows.some(r => (r.naac_grade || '').toUpperCase().trim() === 'A++')) {
@@ -480,6 +704,10 @@
         activeLegendFilter = null;
       }
       renderMapMarkers(true);
+      if (geoBounds && lastLoadedRows.length === 0) {
+        if (useGoogleMaps && gMap && !geoBounds.isEmpty()) gMap.fitBounds(geoBounds);
+        else if (map && geoBounds.isValid && geoBounds.isValid()) map.fitBounds(geoBounds, { padding: [30, 30] });
+      }
       toast(`Loaded ${data.count} mapped colleges`);
     }
 
@@ -746,7 +974,27 @@
       }
     }
 
-    loadStatsAndFilters().then(loadMapData);
+    async function bootstrap() {
+      const savedTheme = localStorage.getItem('atlas_theme') || 'dark';
+      try {
+        const cfg = await fetch('/api/config').then(r => r.json());
+        if (cfg.googleMapsApiKey) {
+          await loadGoogleMapsScript(cfg.googleMapsApiKey);
+          useGoogleMaps = true;
+          initGoogleMap(savedTheme);
+        } else {
+          initLeafletMap();
+        }
+      } catch (_) {
+        useGoogleMaps = false;
+        initLeafletMap();
+      }
+      applyTheme(savedTheme);
+      await loadStatsAndFilters();
+      await loadMapData();
+    }
+
+    bootstrap();
   </script>
 </body>
 </html>

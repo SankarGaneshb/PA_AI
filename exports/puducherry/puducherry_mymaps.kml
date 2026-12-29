@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Puducherry - Affiliated Colleges</name>
+    <Folder>
+      <name>Pondicherry Univeristy, Puducherry</name>
+      <Placemark>
+        <name>Achariya College of Engineering Technology</name>
+        <description>AISHE: C-6516
+University: Pondicherry Univeristy, Puducherry
+Management: Local Body
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B++
+Website: www.acet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7545275,11.9029687,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bharathidasan Govt. College for Women</name>
+        <description>AISHE: C-6509
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B+
+Website: bgcw.puducherry.gov.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8305329,11.9444107,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christ College of Engineering and Technology</name>
+        <description>AISHE: C-6522
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B++
+Website: www.christcet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7734555,11.9290095,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. B.R. Ambedkar Government Law College</name>
+        <description>AISHE: C-6589
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: C
+Website: aglc1972.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8558418,12.0365126,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. S.R.K. Govt. Arts College</name>
+        <description>AISHE: C-6525
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B+
+Website: www.srkgacyanam.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8160516,11.9599328,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Indirani College of Nursing</name>
+        <description>AISHE: C-6563
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A
+Website: www.icon.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.69911739999999,11.9043513,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kanchi Mamunivar Government Institute for Postgraduate Studies and Research</name>
+        <description>AISHE: C-6502
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: Colleges #51 | Colleges #77 | Colleges #50
+NAAC: B++
+Website: https://kmcpgs.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8116673,11.9627174,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kasthurba College for Women</name>
+        <description>AISHE: C-6504
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B+
+Website: kcw.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7510628,11.9087805,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mahatma Gandhi Govt. Arts College Chalakkara Post</name>
+        <description>AISHE: C-6566
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Mahe, Puducherry
+NIRF: N/A
+NAAC: B++
+Website: www.mggacmahe.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>75.532958,11.7178407,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mahe Institute of Dental Sciences &amp; Hospital</name>
+        <description>AISHE: C-6503
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Mahe, Puducherry
+NIRF: N/A
+NAAC: A+
+Website: www.mahedentalcollege.org
+Source: google_places (0.45)</description>
+        <Point><coordinates>75.53812239999999,11.7200163,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>ManakulaVinayagar Institute of Technology</name>
+        <description>AISHE: C-6499
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A
+Website: mvit.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.6269161,11.9226737,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>PANDIT JAWAHARLAL NEHRU COLLEGE OF AGRICULTURE AND RESEARCH INSTITUTE</name>
+        <description>AISHE: C-45370
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Karaikal, Puducherry
+NIRF: N/A
+NAAC: B++
+Website: www.pajancoa.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>79.7796518,10.9503716,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Perunthalaivar Kamarajar Arts College</name>
+        <description>AISHE: C-6552
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B
+Website: www.pkac.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.6318309,11.9218127,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pondicherry Institute of Medical Sciences</name>
+        <description>AISHE: C-6549
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A+
+Website: http://www.pimsmmm.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8551148,12.0462822,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>RAAK COLLEGE OF ENGINEERING AND TECHNOLOGY</name>
+        <description>AISHE: C-61706
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B++
+Website: www.raakengg.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7677109,11.9223061,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rajiv Gandhi College of Engineering and Technology</name>
+        <description>AISHE: C-6580
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A+
+Website: www.rgcet.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.78266219999999,11.8277573,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rajiv Gandhi College of Veterinary &amp; Animal Sciences</name>
+        <description>AISHE: C-6519
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B+
+Website: www.river.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7644237,11.9409276,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRI VENKATESHWARAA COLLEGE OF ENGINEERING AND TECHNOLOGY</name>
+        <description>AISHE: C-52225
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A
+Website: www.svcet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7032449,11.9017375,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRI VENKATESHWARAA DENTAL COLLEGE</name>
+        <description>AISHE: C-62503
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A
+Website: https://www.svdcpondy.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.7014299,11.9042242,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Saradha Gangadharan College</name>
+        <description>AISHE: C-6576
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: B++
+Website: www.sgc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8029044,11.9139419,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Narayana College of Education</name>
+        <description>AISHE: C-6557
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Mahe, Puducherry
+NIRF: N/A
+NAAC: B
+Website: www.sncemahe.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>75.5368339,11.7029371,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Manakula Vinayagar Medical College and Hospital</name>
+        <description>AISHE: C-6550
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A+
+Website: www.smvmch.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.62823499999999,11.9213856,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateshwaraa Medical College Hospital and Research Centre</name>
+        <description>AISHE: C-6536
+University: Pondicherry Univeristy, Puducherry
+Management: Private Un-Aided
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A+
+Website: www.svmchrc.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.70166019999999,11.903647,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Tagore Government Arts and Science College</name>
+        <description>AISHE: C-6587
+University: Pondicherry Univeristy, Puducherry
+Management: State Government
+District: Puducherry, Puducherry
+NIRF: N/A
+NAAC: A
+Website: https://www.tgasc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.81233139999999,11.963397,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

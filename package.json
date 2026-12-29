@@ -4,6 +4,7 @@
   "main": "src/server/server.js",
   "scripts": {
     "ingest": "node src/pipeline/ingest.js",
+    "ingest-universities": "node src/pipeline/ingest_universities.js",
     "geocode": "node src/pipeline/geocode.js",
     "recheck": "node src/pipeline/recheck_review.js",
     "sync-nirf": "node src/pipeline/sync_nirf.js",

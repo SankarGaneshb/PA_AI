@@ -48,29 +48,47 @@ function expandAbbreviations(name) {
   return expandCollegeName(name);
 }
 
-async function queryGoogleFreeTier(db, query, expectedName, expectedDistrict = '', extractedAddress = '') {
+async function queryGoogleFreeTier(db, query, expectedName, expectedDistrict = '', extractedAddress = '', expectedState = '') {
   const apiKey = process.env.GOOGLE_MAPS_API_KEY;
   const maxCalls = Number(process.env.MAX_FREE_GOOGLE_CALLS || 0);
   if (!apiKey || maxCalls <= 0) return null;
 
   const periodKey = new Date().toISOString().slice(0, 7);
   db.prepare(`INSERT OR IGNORE INTO quota_guard (provider, period_key, calls_used, max_calls) VALUES ('google_places', ?, 0, ?)`).run(periodKey, maxCalls);
+  db.prepare(`UPDATE quota_guard SET max_calls = ? WHERE provider = 'google_places' AND period_key = ?`).run(maxCalls, periodKey);
   const row = db.prepare(`SELECT calls_used FROM quota_guard WHERE provider = 'google_places' AND period_key = ?`).get(periodKey);
   if (!row || row.calls_used >= maxCalls) {
     return null;
   }
 
+  const cleanQuery = String(query || '')
+    .replace(/[\u2018\u2019\uFFFD\x91\x92]/g, "'")
+    .replace(/[\u201C\u201D\x93\x94]/g, '"')
+    .replace(/[^\x20-\x7E]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
   db.prepare(`UPDATE quota_guard SET calls_used = calls_used + 1 WHERE provider = 'google_places' AND period_key = ?`).run(periodKey);
-  const url = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(query)}&region=in&key=${encodeURIComponent(apiKey)}`;
+  const url = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(cleanQuery)}&region=in&key=${encodeURIComponent(apiKey)}`;
   const data = await fetchJson(url);
   if (data.status !== 'OK' || !data.results?.length) return null;
   const top = data.results[0];
   const { lat, lng } = top.geometry.location;
   if (!inIndia(lat, lng)) return null;
-  const sim = tokenSimilarity(expectedName, top.formatted_address || '');
-  const distOk = expectedDistrict ? matchesDistrictOrCity(top.formatted_address || '', expectedDistrict, extractedAddress) : true;
+  const addr = top.formatted_address || '';
+  const sim = tokenSimilarity(expectedName, addr);
+  const distOk = expectedDistrict ? matchesDistrictOrCity(addr, expectedDistrict, extractedAddress) : true;
+  const stateOk = expectedState ? addr.toLowerCase().includes(expectedState.toLowerCase().slice(0, 5)) : true;
+  let within120 = true;
+  if (expectedState && expectedDistrict) {
+    const c = db.prepare(`SELECT lat, lng FROM district_centroids WHERE LOWER(state) = LOWER(?) AND LOWER(district) = LOWER(?)`).get(expectedState, expectedDistrict);
+    if (c && Number.isFinite(c.lat) && Number.isFinite(c.lng)) {
+      within120 = Math.abs(lat - c.lat) <= 1.2 && Math.abs(lng - c.lng) <= 1.2;
+    }
+  }
   let score = Number(Math.max(0.75, sim).toFixed(3));
-  if (expectedDistrict && !distOk) score = Math.min(score, 0.45);
+  if (!stateOk || (expectedDistrict && !distOk && !within120)) {
+    score = Math.min(score, 0.45);
+  }
   return {
     lat,
     lng,
@@ -226,7 +244,7 @@ async function geocodeBatch({ state = null, district = null, limit = 100, includ
       }
 
       try {
-        match = await queryGoogleFreeTier(db, q, scoreTarget, r.district, r.extracted_address);
+        match = await queryGoogleFreeTier(db, q, scoreTarget, r.district, r.extracted_address, r.state);
       } catch (err) {
         console.warn(`Warn Google [${r.aishe_code}]: ${err.message}`);
       }
@@ -302,7 +320,7 @@ function rescoreExisting({ state = null } = {}) {
   const whereState = state ? `AND LOWER(state) = LOWER(?)` : '';
   const params = state ? [state] : [];
   const rows = db.prepare(`
-    SELECT aishe_code, clean_name, state, district, extracted_address, formatted_address, geocode_source, confidence, status
+    SELECT aishe_code, clean_name, state, district, extracted_address, formatted_address, lat, lng, geocode_source, confidence, status
     FROM colleges
     WHERE is_duplicate = 0
       AND status IN ('geocoded', 'needs_review')
@@ -312,6 +330,7 @@ function rescoreExisting({ state = null } = {}) {
   `).all(...params);
 
   const upd = db.prepare(`UPDATE colleges SET confidence = ?, status = ?, updated_at = datetime('now') WHERE aishe_code = ?`);
+  const getCentroid = db.prepare(`SELECT lat, lng FROM district_centroids WHERE LOWER(state) = LOWER(?) AND LOWER(district) = LOWER(?)`);
   let promoted = 0;
   let demoted = 0;
   db.exec('BEGIN');
@@ -325,7 +344,20 @@ function rescoreExisting({ state = null } = {}) {
       const distMatch = matchesDistrictOrCity(r.formatted_address, r.district, r.extracted_address);
       const stateBonus = r.state && r.formatted_address.toLowerCase().includes(r.state.toLowerCase().slice(0, 5)) ? 0.25 : 0;
       let newConf = Number(Math.min(1, sim * 0.75 + (distMatch ? stateBonus : 0)).toFixed(3));
-      if (r.district && !distMatch) {
+      // Google Geocoding API returns street addresses (often omitting the college name);
+      // trust it when the State matches and either district matches or no centroid conflict exists
+      if (r.geocode_source === 'google_places') {
+        if (stateBonus > 0) {
+          const c = getCentroid.get(r.state, r.district);
+          const hasCentroid = c && Number.isFinite(r.lat) && Number.isFinite(r.lng);
+          const within120 = !hasCentroid || (Math.abs(r.lat - c.lat) <= 1.2 && Math.abs(r.lng - c.lng) <= 1.2);
+          newConf = (distMatch || within120)
+            ? Number(Math.max(0.75, sim * 0.75 + stateBonus).toFixed(3))
+            : Math.min(newConf, 0.45);
+        } else {
+          newConf = Math.min(newConf, 0.45);
+        }
+      } else if (r.district && !distMatch) {
         newConf = Math.min(newConf, 0.45);
       }
       const newStatus = newConf >= 0.65 ? 'geocoded' : 'needs_review';

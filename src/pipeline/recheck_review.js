@@ -78,7 +78,13 @@ async function geocodeGoogle(db, query) {
     if (qRow.calls_used >= maxCalls) throw new Error(`Free-tier quota cap (${maxCalls}) reached.`);
     db.prepare(`UPDATE quota_guard SET calls_used = calls_used + 1 WHERE provider = 'google_places' AND period_key = ?`).run(periodKey);
   }
-  const data = await fetchJson(`https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(query)}&region=in&key=${encodeURIComponent(apiKey)}`);
+  const cleanQuery = String(query || '')
+    .replace(/[\u2018\u2019\uFFFD\x91\x92]/g, "'")
+    .replace(/[\u201C\u201D\x93\x94]/g, '"')
+    .replace(/[^\x20-\x7E]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const data = await fetchJson(`https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(cleanQuery)}&region=in&key=${encodeURIComponent(apiKey)}`);
   if (data.status !== 'OK' || !data.results?.length) return null;
   const top = data.results[0];
   return {
@@ -272,7 +278,8 @@ async function runRecheck({ provider = 'google', apply = false, state = null, li
     }
 
     const sim = tokenSimilarity(name, res.matchName || res.formatted_address);
-    if (sim < 0.50) {
+    // Google Geocoding returns street addresses (often omitting college names), so trust district/city + 120km check for Google
+    if (provider !== 'google' && sim < 0.50) {
       console.log(`[${i + 1}/${rows.length}] REJECT ${r.aishe_code} | ${r.clean_name} -> low name match (${sim.toFixed(2)}) for "${res.matchName || res.formatted_address}"`);
       rejected++;
       await sleep(sleepSec * 1000);

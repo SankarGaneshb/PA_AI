@@ -1,0 +1,3441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Telangana - Affiliated Colleges</name>
+    <Folder>
+      <name>Jawaharlal Nehru Technological University, Hyderabad</name>
+      <Placemark>
+        <name>AVN Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19614
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.avniet.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.62237449999999,17.2462793,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Abdul Kalam Institute of Technological Sciences</name>
+        <description>AISHE: C-19892
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.akits.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>80.5789092,17.4981777,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Annamacharya Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-19623
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.aitshyd.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7366026,17.3076718,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Anu Bose Institute of Technology</name>
+        <description>AISHE: C-19776
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.abit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.68863929999999,17.611075,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Anurag Engineering College</name>
+        <description>AISHE: C-19538
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Suryapet, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.anurag.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.97782769999999,17.0396998,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Anurag Group of Institutions</name>
+        <description>AISHE: C-19747
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: Pharmacy #72 | Pharmacy #71 | Pharmacy #81
+NAAC: N/A
+Website: www.anurag.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6564798,17.4205848,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Anurag Pharmcy College</name>
+        <description>AISHE: C-19925
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Suryapet, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.anuragpharmacy.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.9764588,17.0401436,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Arjun College of Technology &amp; Science</name>
+        <description>AISHE: C-19572
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.arjunengg.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7254784,17.3123229,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Avanthi Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19730
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.aietg.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7090012,17.286088,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Avanthi Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-19789
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.aipsg.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7083059,17.2856457,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Azad College of Pharmacy</name>
+        <description>AISHE: C-19578
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: azadpharma.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2639465,17.334854,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>B.V Raju Institute of Technology</name>
+        <description>AISHE: C-19569
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Medak, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.bvrit.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2571511,17.7252584,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>BVRIT Hyderabad College of Engineering for women.</name>
+        <description>AISHE: C-48145
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.bvrithyderabad.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3709521,17.5269543,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Balaji Institute of Technology &amp; Science</name>
+        <description>AISHE: C-19874
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.bitswgl.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8492661,17.9377513,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bharat Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19637
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.biet.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.60109179999999,17.2064334,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhaskar Pharmacy College</name>
+        <description>AISHE: C-19656
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: http://www.bpc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.298132,17.330738,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Bhoj Reddy Engineering College for Women</name>
+        <description>AISHE: C-19576
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.brecw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5091363,17.3529399,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Brilliant Grammar School Educational Society's Group of Institutions- Integrated Campus</name>
+        <description>AISHE: C-19849
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: bgiic.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5505481,17.1999602,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Brilliant Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19758
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.b-iet.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7060624,17.3164957,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>CMR College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19735
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.cmrcet.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.48620509999999,17.6046142,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>CMR College of pharmacy</name>
+        <description>AISHE: C-19611
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: Pharmacy #95 | Pharmacy #85
+NAAC: N/A
+Website: www.cmrcp.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4861055,17.6037514,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>CMR Institute of Technology</name>
+        <description>AISHE: C-19837
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: https://cmrithyderabad.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4842762,17.6039984,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>CVR College of Engineering</name>
+        <description>AISHE: C-19607
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.cvr.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.596087,17.1965553,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Chillukur Balaji College of Pharmacy</name>
+        <description>AISHE: C-19549
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: C
+Website: www.chilkurbalajipharmacy.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3402189,17.3484187,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Christu Jyothi Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-19716
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.cjits.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.1995273,17.7249537,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>DRK Institute of Science &amp; Technology</name>
+        <description>AISHE: C-19930
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B
+Website: drkist.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.4006631,17.5495823,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. VRK Women's College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19950
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.drvrkwomenscollege.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3335985,17.3526088,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ellenki College of Engineering and Technology</name>
+        <description>AISHE: C-19518
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Sangareddy, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.ellenkicet.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.282851,17.5467008,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>G.Narayanamma Institute of Technology &amp; Science for Women</name>
+        <description>AISHE: C-19707
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.gnits.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.398698,17.4117143,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT ENGINEERING COLLEGE</name>
+        <description>AISHE: C-72821
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: State Government
+District: Narayanpet, Telangana
+NIRF: N/A
+NAAC: A
+Website: -
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.70560499999999,16.988424,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Geetanjali College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19593
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.geethanjaliinstitutions.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6310273,17.5205503,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Geethanjali College of Pharmacy</name>
+        <description>AISHE: C-27588
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.geethanjaliinstutions.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6294246,17.5199329,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Global College of Pharmacy</name>
+        <description>AISHE: C-19762
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.globalpharmacycollege.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2917245,17.3347373,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Global Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19722
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.globalhyd.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2921437,17.3353642,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Gokaraju Rangaraju Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19534
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.griet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.36713209999999,17.5207853,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Guru Nanak Institute of Technology</name>
+        <description>AISHE: C-19531
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.gnithyd.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.65835659999999,17.1620662,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Guru Nanak Institutions Technical Campus</name>
+        <description>AISHE: C-19515
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.gniindia.org
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.65835659999999,17.1620662,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Hyderabad Institute of Technology &amp; Management</name>
+        <description>AISHE: C-19850
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.hitam.org
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.47724389999999,17.406498,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Institute of Aeronautical Engineering</name>
+        <description>AISHE: C-19706
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.iare.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.4177253,17.599927,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>JB Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19615
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.jbiet.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2981997,17.3301012,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Jaya Prakash Narayan College of Engineering</name>
+        <description>AISHE: C-19643
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: jpnce.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>77.94060999999999,16.6989178,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Jayamukhi Institute of Technological Sciences</name>
+        <description>AISHE: C-19596
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.jayamukhi.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.8751836,17.8982044,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Joginpally B.R Engineering College</name>
+        <description>AISHE: C-19540
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.jbrec.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2985286,17.331312,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Joginpally B.R Pharmacy College</name>
+        <description>AISHE: C-19510
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: http://www.jbrpc.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2981314,17.3310924,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Jyothishmathi Institute of Technology &amp; Science</name>
+        <description>AISHE: C-19868
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: A
+Website: jits.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.1604263,18.3499772,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.G Reddy College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19579
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.kgr.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.28928669999999,17.3356042,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>K.V.K College of Pharmacy</name>
+        <description>AISHE: C-19663
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.kvkpharma.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6906127,17.2922216,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kamala Institute of Technology &amp; Science</name>
+        <description>AISHE: C-19928
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.kitssingapuram.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.3661092,18.2364251,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kasireddy Narayan Reddy College of Engineering &amp; Research</name>
+        <description>AISHE: C-19693
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.knrcer.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.70727289999999,17.3164182,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Keshav Memorial Institute of Technology</name>
+        <description>AISHE: C-19946
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.kmit.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.49060949999999,17.3983489,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kommuri Pratap Reddy Institute of Technology</name>
+        <description>AISHE: C-19602
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.kpritech.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.68534679999999,17.4331809,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ksatriya College of Engineering</name>
+        <description>AISHE: C-19781
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.kcea.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.327015,18.7873709,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MOTHER TERESA PHARMACY COLLEGE</name>
+        <description>AISHE: C-19504
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.mtpharma.co.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>80.827792,17.1885731,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mahatma Gandhi Institute of Technology</name>
+        <description>AISHE: C-19793
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.mgit.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.32198869999999,17.390362,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mahaveer Institute of Science &amp;Technology</name>
+        <description>AISHE: C-19608
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: principal.mahaveer@gmail.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4566035,17.3081985,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Malla Reddy College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19871
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.mrcet.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.44751699999999,17.5603577,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Malla Reddy Engineering College</name>
+        <description>AISHE: C-19830
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.mrec.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.45092679999999,17.5591668,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Malla Reddy Engineering College and Management Sciences</name>
+        <description>AISHE: C-19902
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.mrem.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5059599,17.632941,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Malla Reddy Engineering College for women</name>
+        <description>AISHE: C-19759
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.mallareddyecw.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.44945129999999,17.5601893,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Malla Reddy Institute of Engineering and Technology</name>
+        <description>AISHE: C-19562
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.mriet.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>78.45042839999999,17.5576573,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Malla Reddy Institute of Technology</name>
+        <description>AISHE: C-19734
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.mrit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.45770999999999,17.5612074,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Megha Institute of Engineering &amp; Technology For Women</name>
+        <description>AISHE: C-19916
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.meghaengg.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7130655,17.4256529,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Moonray Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-19923
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.moonraypharma.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.19015689999999,16.9965825,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mother Teresa Institute of Science &amp; Technology</name>
+        <description>AISHE: C-19901
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.mist.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>80.8277509,17.1881921,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nalla Narasimha Reddy Education Society Group of Institutions</name>
+        <description>AISHE: C-19726
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.nnrg.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5505481,17.1999602,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Pallavi Engineering College</name>
+        <description>AISHE: C-19691
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.pallaiengineeringcollege.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6090651,17.3497904,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Prathishtha Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-19938
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.pratishtapharmacy.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.26836229999999,17.0577054,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Princeton College of Pharmacy</name>
+        <description>AISHE: C-19889
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://pcop.ac.in/
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6433832,17.4201356,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Princeton Institute of Engineering &amp; Technology For Women</name>
+        <description>AISHE: C-19848
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Aided (Government Aided)
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.petw.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6419757,17.421093,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Priyadarshini Institute of Science &amp; Technology for Women</name>
+        <description>AISHE: C-19863
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.priw.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.12239749999999,17.2403996,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rishi M.S. Institute of Engineering &amp; Technology for Women</name>
+        <description>AISHE: C-19737
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.rishimsengg.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.390804,17.5005205,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SREE DATTHA INSTITUTE OF ENGINEERING AND SCIENCE</name>
+        <description>AISHE: C-19503
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.sreedattha.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6229555,17.2089683,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SREYAS INSTITUTE OF ENGINEERING &amp; TECHNOLOGY</name>
+        <description>AISHE: C-44949
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.sreyas.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>78.5939396,17.3550589,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SVS Group of Institutions</name>
+        <description>AISHE: C-19684
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.svsit.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.535905,18.0379531,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sai Spurthi Institute of Technology</name>
+        <description>AISHE: C-19890
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.saispurthi.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>80.89993299999999,17.1966247,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Samskruti College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19771
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.samskruti.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.69469,17.4612735,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Samskruti College of Pharmacy</name>
+        <description>AISHE: C-19679
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.samskruti.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.69477119999999,17.4611974,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sana Engineering College</name>
+        <description>AISHE: C-19941
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.sanaeng.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.9831875,16.9931875,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sana college of Pharmacy</name>
+        <description>AISHE: C-19926
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.sanacop.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.9868779,16.9920942,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Scient Institute of Technology</name>
+        <description>AISHE: C-19898
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.scient.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6598295,17.1743713,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shadan College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19570
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.scet.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.374826,17.3536356,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Shadan Women's College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19942
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.swcet.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4608787,17.4091585,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Siddhartha Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19939
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.siddhartha.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6662041,17.2091478,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Siddhartha Institute of Technology &amp; Science</name>
+        <description>AISHE: C-19915
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.siddharatha.co.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6662041,17.2091478,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sphoorthy Engineering College</name>
+        <description>AISHE: C-19528
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.sphoorthyengg.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.553765,17.282012,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Chaitanya College of Engineering</name>
+        <description>AISHE: C-27175
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.scce.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1556251,18.3671087,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Chaitanya Institute of Technological Sciences</name>
+        <description>AISHE: C-27178
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.scit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.15727729999999,18.3659098,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Dattha Group of Institutions</name>
+        <description>AISHE: C-19697
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.sreedattha.ac.in/sdgi
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6234711,17.2098131,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sree Dattha Institute of Pharmacy</name>
+        <description>AISHE: C-19865
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.sreedattha.ac.in/sdip/
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6225528,17.2089227,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sreenidi Institute of Science &amp;Technology</name>
+        <description>AISHE: C-19951
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.sreenidhi.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6608735,17.4560703,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Chaitanya Institute of Technology and Research (SCIT)</name>
+        <description>AISHE: C-19567
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://scitr.edu.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.0554988,17.2349228,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Indu College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19647
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://sriindu.ac.in/
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6107905,17.2117293,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Indu Institute of Engineering and Technology</name>
+        <description>AISHE: C-19692
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: https://siiet.ac.in/
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.611913,17.210076,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Indu Institute of Pharmacy</name>
+        <description>AISHE: C-19519
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.siip.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6104136,17.2104134,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sridevi Women's Engineering College</name>
+        <description>AISHE: C-19689
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.swec.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.29445799999999,17.4238428,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Mary's Engineering College</name>
+        <description>AISHE: C-19935
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.smecd.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.26836229999999,17.0577054,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Mary's Group of Institutions</name>
+        <description>AISHE: C-19906
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.smgoih.org
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7260098,17.331468,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sultan Ul Uloom College of Pharmacy</name>
+        <description>AISHE: C-19591
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.sucp.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.443585,17.4278714,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sumathi Reddy Institute of Technology For Women</name>
+        <description>AISHE: C-19954
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.sritw.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.473077,18.0911388,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Swami Vivekananda Institute of Technology</name>
+        <description>AISHE: C-19765
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.svit.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.4962949,17.4397419,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Swarna Bharathi Institute of Science and Technology</name>
+        <description>AISHE: C-19947
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.sbit.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.1623608,17.233763,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TKR College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19714
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Aided (Government Aided)
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.tkrcet.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>78.5366256,17.3235536,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TRINITY COLLEGE OF ENGINEERING AND TECHNOLOGY</name>
+        <description>AISHE: C-19671
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.tcek.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.155586,18.445845,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Talla Padmavathi College of Engineering</name>
+        <description>AISHE: C-19618
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: University
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.tpce.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.49292229999999,17.9917044,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Teegala Krishna Reddy Engineering College</name>
+        <description>AISHE: C-27173
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.tkrec.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.535657,17.323329,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Trinity College of Engineering &amp; Technology</name>
+        <description>AISHE: C-19698
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: http://trinityengineering.edu.in
+Source: google_places (1)</description>
+        <Point><coordinates>79.1559115,18.4468568,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>UNITY COLLEGE OF PHARMACY</name>
+        <description>AISHE: C-44961
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.unitycolleges.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.26836229999999,17.0577054,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VAAGESWARI COLLEGE OF PHARMACY, BESIDE LMD POLICE STATION</name>
+        <description>AISHE: C-21532
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.vcpk.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1645944,18.3486193,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VIKAS COLLEGE OF PHARMACEUTICAL SCIENCES</name>
+        <description>AISHE: C-44963
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.vikascps.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.5719381,17.1486451,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VNR Vignanajyothi Institute of Engineering &amp; Technology</name>
+        <description>AISHE: C-19667
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.vnrvjiet.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3864124,17.5406009,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaagdevi College of Engineering</name>
+        <description>AISHE: C-19948
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.vaagdevi.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5998924,17.8901225,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaagdevi Engineering College</name>
+        <description>AISHE: C-19861
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.vecw.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5998924,17.8901225,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaagdevi Pharmacy College</name>
+        <description>AISHE: C-19653
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.vaagdevipharmacycollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5929102,17.908914,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vageswari College of Engineering</name>
+        <description>AISHE: C-19628
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.vgsek.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.123526,18.4377494,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vardhaman College of Engineering</name>
+        <description>AISHE: C-19650
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.vardhaman.org
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3069956,17.2548494,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vidya Jythi Institute of Technology</name>
+        <description>AISHE: C-19582
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.vjit.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3235988,17.3455861,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vignan Institute of Technology &amp; Sciences</name>
+        <description>AISHE: C-19678
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: YADADRI BHUVANAGIRI, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.vignanits.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7282573,17.3463881,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vignan's Institute of Management &amp; Technology For Women</name>
+        <description>AISHE: C-19622
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: vmtw.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3670691,17.2112718,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vijay Rural Engineering College</name>
+        <description>AISHE: C-19635
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.vrec.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.14774320000001,18.7251192,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vishnu Institute of Pharmaceutical Education and Research</name>
+        <description>AISHE: C-19613
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Medak, Telangana
+NIRF: Pharmacy #87 | Pharmacy #75
+NAAC: A+
+Website: www.viper.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2556652,17.7287602,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Visvesvaraya College of Engineering Technology</name>
+        <description>AISHE: C-19859
+University: Jawaharlal Nehru Technological University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.vcethyd.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5884403,17.2239162,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Osmania University, Hyderabad</name>
+      <Placemark>
+        <name>A.V. College of Arts, Science &amp; Commerce</name>
+        <description>AISHE: C-25729
+University: Osmania University, Hyderabad
+Management: Private Aided (Government Aided)
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.avcollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.47904220000001,17.4088788,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Andhra Mahila Sabha College of Teacher Education</name>
+        <description>AISHE: C-25895
+University: Osmania University, Hyderabad
+Management: Private Aided (Government Aided)
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.amsteachereducation.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5167601,17.4073075,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Anwar-Ul-Uloom College of Business Management</name>
+        <description>AISHE: C-25612
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.aucbm.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.45341390000002,17.424249,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aurora's Degree &amp; PG College</name>
+        <description>AISHE: C-25547
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.adc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.49636149999999,17.3999296,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aurora's PG College (MBA)</name>
+        <description>AISHE: C-25847
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.apgcm.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5163689,17.3755544,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aurora's PG College (MCA)</name>
+        <description>AISHE: C-25968
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.apgcm.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4740836,17.3889159,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Aurora's PG College MCA</name>
+        <description>AISHE: C-25789
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.apgcu.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5297819,17.393152,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Avanthi Degree College</name>
+        <description>AISHE: C-25756
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: C
+Website: www.avanthicollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4992654,17.3940316,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>COLLEGE OF DEFENCE MANAGEMENT</name>
+        <description>AISHE: C-64701
+University: Osmania University, Hyderabad
+Management: Central Government
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: B+
+Website: web.cdm.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5359936,17.4922885,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr APJ Abdul Kalam Government Degree College (Patancheru)</name>
+        <description>AISHE: C-25824
+University: Osmania University, Hyderabad
+Management: State Government
+District: Medak, Telangana
+NIRF: N/A
+NAAC: B
+Website: -
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2645245,17.531566,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Dr. B.R. Ambedkar Law College</name>
+        <description>AISHE: C-25454
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: dbralc.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.49972509999999,17.4011377,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>G. Pulla Reddy College of Pharmacy</name>
+        <description>AISHE: C-26083
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.gprcp.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4365222,17.3925453,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE (NARSAPUR)</name>
+        <description>AISHE: C-49877
+University: Osmania University, Hyderabad
+Management: State Government
+District: Medak, Telangana
+NIRF: N/A
+NAAC: C
+Website: http://gdcts.cgg.gov.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.2816412,18.0704141,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE CHANCHALGUDA</name>
+        <description>AISHE: C-60124
+University: Osmania University, Hyderabad
+Management: State Government
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: C
+Website: http://gdctg.cgg.gov.in/chanchalguda.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.49556009999999,17.3663505,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ghulam Ahmed College of Education</name>
+        <description>AISHE: C-25524
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.gacoe.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.44390400000002,17.4280398,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Gajwel)</name>
+        <description>AISHE: C-26086
+University: Osmania University, Hyderabad
+Management: State Government
+District: Medak, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/gajwel.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.6842863,17.8430366,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Hayathnagar)</name>
+        <description>AISHE: C-25463
+University: Osmania University, Hyderabad
+Management: State Government
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/hayathnagar.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.61305999999999,17.3371599,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Medak)</name>
+        <description>AISHE: C-25964
+University: Osmania University, Hyderabad
+Management: State Government
+District: Medak, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdcts.cgg.gov.in/medak.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.2816412,18.0704141,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Narayankhed)</name>
+        <description>AISHE: C-25844
+University: Osmania University, Hyderabad
+Management: State Government
+District: Medak, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/narayankhed.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>77.8134987,18.0523242,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Sadasivpet)</name>
+        <description>AISHE: C-26180
+University: Osmania University, Hyderabad
+Management: State Government
+District: Sangareddy, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/sadasivpet.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>77.9547458,17.6045903,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Tandur)</name>
+        <description>AISHE: C-25641
+University: Osmania University, Hyderabad
+Management: State Government
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in.tandur
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.61305999999999,17.3371599,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Zaheerabad)</name>
+        <description>AISHE: C-25687
+University: Osmania University, Hyderabad
+Management: State Government
+District: Sangareddy, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.gdczahirabad.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>77.61385740000001,17.680543,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College for Women (Gajwel)</name>
+        <description>AISHE: C-25983
+University: Osmania University, Hyderabad
+Management: Central Government
+District: Siddipet, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/gajwelwomen.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.67768629999999,17.8340484,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College for Women (Sangareddy)</name>
+        <description>AISHE: C-26035
+University: Osmania University, Hyderabad
+Management: State Government
+District: Sangareddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.gdcwsangareddy.hpage.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0798191,17.6075232,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College for Women (Siddipet)</name>
+        <description>AISHE: C-25719
+University: Osmania University, Hyderabad
+Management: State Government
+District: Medak, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/siddipetwomen.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.8360446,18.1051645,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Ideal Degree College for Women</name>
+        <description>AISHE: C-25587
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: C
+Website: idealedu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5216216,17.3680921,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Indian Institute of Management and commerce</name>
+        <description>AISHE: C-25468
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.iimchyderabad.com / www.iimchyd.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4647066,17.406651,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KPRIT COLLEGE OF ENGINEERING</name>
+        <description>AISHE: C-25570
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.kpritcoe.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.68534679999999,17.4331809,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kasturba Gandhi Degree &amp; PG College for Women</name>
+        <description>AISHE: C-26105
+University: Osmania University, Hyderabad
+Management: Private Aided (Government Aided)
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.kasturbagandhicollege.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5074305,17.4484903,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Keshav Memorial Institute of Commerce and Sciences</name>
+        <description>AISHE: C-25928
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.kmics.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>78.4910695,17.3979381,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Little Flower Degree College</name>
+        <description>AISHE: C-25881
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.lfdc.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.55741139999999,17.4050481,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MNR College of Pharmacy</name>
+        <description>AISHE: C-25572
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Medak, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.mnrindia.org
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.1223993,17.6209386,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MVSR Engineering College</name>
+        <description>AISHE: C-25615
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.mvsrec.edu.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.53946549999999,17.2815065,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Malla Reddy Institute of Management</name>
+        <description>AISHE: C-25860
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.mrim.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.4616497,17.5584212,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Marwadi Siksha Samithi Law College</name>
+        <description>AISHE: C-25850
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A++
+Website: www.msslawcollege.co.in
+Source: google_places (1)</description>
+        <Point><coordinates>78.5261086,17.4128021,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mother Teresa College of Pharmacy</name>
+        <description>AISHE: C-25461
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: MEDCHAL MALKAJGIRI, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://motherteresagroupofcolleges.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7010274,17.4372959,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Muffakham Jah College of Engineering &amp; Technology</name>
+        <description>AISHE: C-25464
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.mjcollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.442908,17.428273,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Nehru Memorial Govt. Degree College</name>
+        <description>AISHE: C-25765
+University: Osmania University, Hyderabad
+Management: State Government
+District: Sangareddy, Telangana
+NIRF: N/A
+NAAC: C
+Website: www.jogipetgdc.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.0757936,17.8391415,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>New Government Degree College for Women</name>
+        <description>AISHE: C-53622
+University: Osmania University, Hyderabad
+Management: State Government
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: C
+Website: http://gdcts.cgg.gov.in/golconda.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.45921,17.4423348,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>OMEGA INSTITUTE OF SCIENCE AND TECHNOLOGY</name>
+        <description>AISHE: C-25569
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://omegainstituteofscienceandtechnology.com/
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7134791,17.425093,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Omega College of Pharmacy</name>
+        <description>AISHE: C-25716
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.omegacollegeofpharmacy.co.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.71355400000002,17.425408,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>R.G. Kedia Degree College</name>
+        <description>AISHE: C-25553
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.rgkediacollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.49240329999999,17.3813344,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>RBVRR Women's College of Pharmacy</name>
+        <description>AISHE: C-25722
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.rbvrrwcp.org
+Source: google_places (0.9)</description>
+        <Point><coordinates>78.4948459,17.3935051,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Rishi UBR Womens College</name>
+        <description>AISHE: C-25556
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.rishiubrcollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3907694,17.5003945,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sardar Patel College</name>
+        <description>AISHE: C-25518
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.sardarpatelcollege.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.508343,17.4242321,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sarojini Naidu Vanita Maha Vidyalaya</name>
+        <description>AISHE: C-25822
+University: Osmania University, Hyderabad
+Management: Private Aided (Government Aided)
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: https://snvanitahyd.ac.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.46918710000001,17.3846962,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sarojini Naidu Vanita Pharmacy Maha Vidyalaya</name>
+        <description>AISHE: C-25626
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.snvpharmacycollege.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.53225499999999,17.4301686,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Siva Sivani Degree College</name>
+        <description>AISHE: C-49895
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: -
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4845035,17.5344556,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Anns College of Education</name>
+        <description>AISHE: C-26005
+University: Osmania University, Hyderabad
+Management: Private Aided (Government Aided)
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.stannscoe.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5037013,17.4413569,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Mary's College</name>
+        <description>AISHE: C-26032
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.stmaryscollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4897979,17.4007308,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TAPASYA DEGREE COLLEGE LAKDIKAPOOL</name>
+        <description>AISHE: C-50243
+University: Osmania University, Hyderabad
+Management: University
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.tapasyaedu.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4643968,17.4010467,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-60599
+University: Osmania University, Hyderabad
+Management: State Government
+District: Medak, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://ttwrdcs.ac.in/Medak
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.2631756,18.0462192,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>VIvekananda P.G College</name>
+        <description>AISHE: C-25654
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.vieb.co.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.2190642,17.1793383,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Villa Marie Degree College for Women</name>
+        <description>AISHE: C-26065
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.villamariecollege.ac.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.4598601,17.421219,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vishwa Vishwani Institute of Systems &amp; Management</name>
+        <description>AISHE: C-25636
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.vishwavishwani.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.4777252,17.4061702,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vishwa Vishwani School of Business Hyderabad</name>
+        <description>AISHE: C-25628
+University: Osmania University, Hyderabad
+Management: Private Un-Aided
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: A+
+Website: www.vishwavishwani.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.5568991,17.5755828,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Kakatiya University, Warangal</name>
+      <Placemark>
+        <name>A.S.M. College for Women</name>
+        <description>AISHE: C-27325
+University: Kakatiya University, Warangal
+Management: Private Aided (Government Aided)
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.asmcollege.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5989592,17.9647218,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>ABV Government Degree College</name>
+        <description>AISHE: C-27267
+University: Kakatiya University, Warangal
+Management: State Government
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdcts.cgg.gov.in/jangaon.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.1494038,17.7309448,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Balaji Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-27265
+University: Kakatiya University, Warangal
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.bipswgl.org.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.8506038,17.9370895,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GRP Government Degree College</name>
+        <description>AISHE: C-27399
+University: Kakatiya University, Warangal
+Management: State Government
+District: Nirmal, Telangana
+NIRF: N/A
+NAAC: B
+Website: gdcts.cgg.gov.in/bhainsa.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.342975,19.0964117,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27353
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/adilabad.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.536295,19.6713587,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27455
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdctg.cgg.gov.in/bellampally.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.536295,19.6713587,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27346
+University: Kakatiya University, Warangal
+Management: State Government
+District: Bhadradri Kothagudem, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://gdcts.cgg.gov.in/bhadrachalam.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6187721,17.5433335,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27484
+University: Kakatiya University, Warangal
+Management: State Government
+District: JAYASHANKAR BHUPALAPALLY, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdctg.cgg.gov.in/bhoopalpalli.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8636683,18.4405329,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27385
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/chennoor.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.536295,19.6713587,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27573
+University: Kakatiya University, Warangal
+Management: State Government
+District: JAYASHANKAR BHUPALAPALLY, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://gdctg.cgg.gov.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.8636683,18.4405329,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27305
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdctg.cgg.gov.in/luxettipet.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.536295,19.6713587,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27275
+University: Kakatiya University, Warangal
+Management: State Government
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://gdcts.cgg.gov.in/mahabubabad.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5794142,17.9682728,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27449
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdcts.cgg.gov.in/mancherial.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.536295,19.6713587,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27511
+University: Kakatiya University, Warangal
+Management: State Government
+District: Bhadradri Kothagudem, Telangana
+NIRF: N/A
+NAAC: B
+Website: gdcmanuguru.cgg.gov.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6187721,17.5433335,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27232
+University: Kakatiya University, Warangal
+Management: Central Government
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/mulugu.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5794142,17.9682728,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27247
+University: Kakatiya University, Warangal
+Management: State Government
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdctg.cgg.gov.in/narsampet.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5794142,17.9682728,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27545
+University: Kakatiya University, Warangal
+Management: State Government
+District: Bhadradri Kothagudem, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdcts.cgg.gov.in/paloncha.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6187721,17.5433335,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27584
+University: Kakatiya University, Warangal
+Management: State Government
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://gdctg.cgg.gov.in/torrur.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5794142,17.9682728,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27482
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/utnoor.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.536295,19.6713587,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-27200
+University: Kakatiya University, Warangal
+Management: State Government
+District: Bhadradri Kothagudem, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/sudimalla.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6187721,17.5433335,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College for Women</name>
+        <description>AISHE: C-27444
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: gdcts.cgg.gov.in/adilabadac.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.536295,19.6713587,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College for Women</name>
+        <description>AISHE: C-27253
+University: Kakatiya University, Warangal
+Management: State Government
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdcts.cgg.gov.in/khammamwomen.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.13719789999999,17.2490124,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Jalagam Vengal Rao (JVR) Government College</name>
+        <description>AISHE: C-27354
+University: Kakatiya University, Warangal
+Management: State Government
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdcts.cgg.gov.in/sathupally.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.82471149999999,17.2121058,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Jayamukhi College of Pharmacy</name>
+        <description>AISHE: C-27246
+University: Kakatiya University, Warangal
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.jcpn.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5939818,17.9689232,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kakatiya Government College</name>
+        <description>AISHE: C-27519
+University: Kakatiya University, Warangal
+Management: State Government
+District: Hanumakonda, Telangana
+NIRF: Pharmacy #82
+NAAC: A+
+Website: https://www.gdctg.cgg.gov.in/hanamkonda.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.6168,18.0294386,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kakatiya Institute of Technology &amp; Science</name>
+        <description>AISHE: C-27400
+University: Kakatiya University, Warangal
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.kitsw.ac.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.5372888,18.0524883,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Kavitha Memorial Degree College</name>
+        <description>AISHE: C-27461
+University: Kakatiya University, Warangal
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.kavithacollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.14852789999999,17.2529481,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>S R Govt. Arts &amp; Science College</name>
+        <description>AISHE: C-27512
+University: Kakatiya University, Warangal
+Management: State Government
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdcts.cgg.gov.in/kothagudem.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.1514447,17.2472528,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SR &amp; BGNR Government Arts &amp; Science College (Autonomous)</name>
+        <description>AISHE: C-27254
+University: Kakatiya University, Warangal
+Management: State Government
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: A++
+Website: http://gdcts.cgg.gov.in/khammam.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.1627341,17.254258,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>St. Peter s Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-27569
+University: Kakatiya University, Warangal
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.stpeters.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5481744,18.0120053,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE (BOYS)</name>
+        <description>AISHE: C-60225
+University: Kakatiya University, Warangal
+Management: State Government
+District: Bhadradri Kothagudem, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://www.ttwrdcs.ac.in&gt;Manuguru
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.81785889999999,17.9385138,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE (GIRLS)</name>
+        <description>AISHE: C-60537
+University: Kakatiya University, Warangal
+Management: State Government
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://ttwrdcs.ac.in/Khammam
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.1514447,17.2472528,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE (GIRLS)</name>
+        <description>AISHE: C-60122
+University: Kakatiya University, Warangal
+Management: State Government
+District: Bhadradri Kothagudem, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.ttwrdcs.ac.in/Kothagudem
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.6169577,17.5559725,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE (GIRLS) ASIFABAD - 640</name>
+        <description>AISHE: C-59601
+University: Kakatiya University, Warangal
+Management: State Government
+District: Kumuram Bheem Asifabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: ttwrdcs.ac.in/Asifabad
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.2942759,19.3613425,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE(BOYS)</name>
+        <description>AISHE: C-59600
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://tgtwrdcs.telangana.gov.in/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.53208409999999,19.6765668,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE(GIRLS)</name>
+        <description>AISHE: C-60380
+University: Kakatiya University, Warangal
+Management: State Government
+District: Jangoan, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://ttwrdcs.ac.in/Janagaon
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.29021329999999,17.6600471,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGES (GIRLS) MAHABUBABAD</name>
+        <description>AISHE: C-60378
+University: Kakatiya University, Warangal
+Management: State Government
+District: Mahabubabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://ttwrdcs.ac.in/Mahabubabad/
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.86433749999999,17.4202481,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIALDEGREE COLLEGE (BOYS)MARIPEDA MAHABUBABAD DIST</name>
+        <description>AISHE: C-57735
+University: Kakatiya University, Warangal
+Management: State Government
+District: Mahabubabad, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://tgtwrdcs.telangana.gov.in/Maripeda/
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.86433749999999,17.4202481,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Telangana Tribal Welfare Residential Degree College (Girls)</name>
+        <description>AISHE: C-60517
+University: Kakatiya University, Warangal
+Management: State Government
+District: Adilabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://ttwrdcs.ac.in/Utnoor
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.53208409999999,19.6765668,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Telangana Tribal Welfare Residential Degree College(Girls)-Mulugu</name>
+        <description>AISHE: C-61074
+University: Kakatiya University, Warangal
+Management: State Government
+District: Mulugu, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://www.ttwrdcs.ac.in/Mulugu/
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.8823014,18.1692909,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaagdevi College of Pharmacy</name>
+        <description>AISHE: C-27290
+University: Kakatiya University, Warangal
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.vaagdevipharmacy.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5561151,18.0115036,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaagdevi Degree &amp; PG College</name>
+        <description>AISHE: C-27378
+University: Kakatiya University, Warangal
+Management: Private Un-Aided
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.vaagdevicolleges.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.5562704,18.0119206,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaagdevi Institute of Pharmaceutical Sciences</name>
+        <description>AISHE: C-27364
+University: Kakatiya University, Warangal
+Management: Private Aided (Government Aided)
+District: Warangal, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.vaagdeviips.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.6015943,17.889383,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Palamuru University,  Mahabubnagar</name>
+      <Placemark>
+        <name>Dr. BRR Govt. Degree College</name>
+        <description>AISHE: C-21969
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdcts.cgg.gov.in/jadcherla.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.1471792,16.763739,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-74680
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Narayanpet, Telangana
+NIRF: N/A
+NAAC: A
+Website: -
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.49544159999999,16.7440522,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-59328
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: JOGULAMBA GADWAL, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/shanthinagar.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.8367282,16.090818,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College(Sciences) Nagarkurnool.</name>
+        <description>AISHE: C-21966
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/nagarkurnool.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3345275,16.4748105,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree &amp; P.G College for Men</name>
+        <description>AISHE: C-22009
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.wanaparthygdcollege.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.3028721,16.1170044,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-22026
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/kalwakurthy.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.00351719999999,16.7488379,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-22039
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/kodangal.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.00351719999999,16.7488379,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-21947
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdctg.cgg.gov.in/kollapur.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3028721,16.1170044,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-21997
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Ranga Reddy, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/shadnagar.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.2090738,17.0735038,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College (Arts &amp; Commerce)</name>
+        <description>AISHE: C-22024
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B+
+Website: http://gdcts.cgg.gov.in/nagarkurnoolwomen.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3345275,16.4748105,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College for Women</name>
+        <description>AISHE: C-21998
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: JOGULAMBA GADWAL, Telangana
+NIRF: N/A
+NAAC: C
+Website: http://gdcts.cgg.gov.in/gadwalwomen.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.05761559999999,16.3603079,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College for Women</name>
+        <description>AISHE: C-21965
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdctg.cgg.gov.in/wanaparthywomen.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.05761559999999,16.3603079,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>M.V.S. Government Arts &amp; Science College</name>
+        <description>AISHE: C-22031
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: mvsgdcmahabubnagar.in
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.0113947,16.7301548,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MALD Govt. Degree College</name>
+        <description>AISHE: C-22004
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://gdcts.cgg.gov.in/gadwal.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>77.8007191,16.2367517,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>N. T.R. Govt. Degree &amp; P.G College for (W)</name>
+        <description>AISHE: C-21995
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/ntrwomen.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.146169,16.7635172,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Chittem Narsi Reddy Memorial Govt. Degree College</name>
+        <description>AISHE: C-21992
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/sldcnarayanpet.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>77.49544159999999,16.7440522,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri U. M. Govt. Degree College</name>
+        <description>AISHE: C-22046
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/kondanagula.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.6010707,16.3382689,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Venkateshwara Government Arts &amp; Science College</name>
+        <description>AISHE: C-21939
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/palem.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.0078978,16.7490867,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-61071
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://www.ttwrdcs.ac.in/Mahabubnagar/
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.00351719999999,16.7488379,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Telangana Tribal Welfare Residential Degree College for Men</name>
+        <description>AISHE: C-60954
+University: Palamuru University,  Mahabubnagar
+Management: State Government
+District: Nagarkurnool, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://ttwrdcs.ac.in/Nagarkurnool/
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.793656,16.5999812,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Satavahana University, Karimnagar</name>
+      <Placemark>
+        <name>AURORA DEGREE COLLEGE</name>
+        <description>AISHE: C-55493
+University: Satavahana University, Karimnagar
+Management: Private Un-Aided
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: A+
+Website: -
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1288412,18.4385553,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-21515
+University: Satavahana University, Karimnagar
+Management: State Government
+District: RAJANNA SIRCILLA, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/gambhiraopet.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.8215328,18.2961934,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-21493
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Jagitial, Telangana
+NIRF: N/A
+NAAC: B++
+Website: http://gdcts.cgg.gov.in/jagtialwomen.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.91204590000001,18.7894881,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT, DEGREE COLLEGE</name>
+        <description>AISHE: C-21542
+University: Satavahana University, Karimnagar
+Management: Central Government
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/peddapalli.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1661408,18.5539591,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-21477
+University: Satavahana University, Karimnagar
+Management: State Government
+District: RAJANNA SIRCILLA, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/sircilla.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.01929969999999,18.1124372,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-21556
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/godavarikhani.edu
+Source: google_places (1)</description>
+        <Point><coordinates>79.119264,18.4331443,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-21526
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/huzurabad.edu
+Source: google_places (1)</description>
+        <Point><coordinates>79.119264,18.4331443,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-21498
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdcts.cgg.gov.in/jammikunta.edu
+Source: google_places (1)</description>
+        <Point><coordinates>79.119264,18.4331443,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-21625
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Jagitial, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/koratla.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.7148019,18.8253939,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-21503
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B+
+Website: http://gdcts.cgg.gov.in/manthani.edu
+Source: google_places (1)</description>
+        <Point><coordinates>79.119264,18.4331443,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-21600
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: A
+Website: http://gdctg.cgg.gov.in/karimnagarwomen.edu
+Source: google_places (1)</description>
+        <Point><coordinates>79.119264,18.4331443,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SKNR GOVERNMENT ARTS &amp; SCIENCE COLLEGE</name>
+        <description>AISHE: C-21607
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Jagitial, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/jagtial.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.92255689999999,18.812013,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR BOYS KARIMNAGAR</name>
+        <description>AISHE: C-62388
+University: Satavahana University, Karimnagar
+Management: State Government
+District: Karimnagar, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://www.ttwrdcs.ac.in/Karimnagar/index.php
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.1288412,18.4385553,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-62314
+University: Satavahana University, Karimnagar
+Management: State Government
+District: RAJANNA SIRCILLA, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://www.ttwrdcs.ac.in/Siricilla/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.8092392,18.38895,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Mahatma Gandhi University, Nalgonda</name>
+      <Placemark>
+        <name>CHAITANYA BHARATHI DEGREE COLLEGE</name>
+        <description>AISHE: C-33192
+University: Mahatma Gandhi University, Nalgonda
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: A++
+Website: -
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.7828643,16.8471068,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNAMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-59394
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Suryapet, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdctg.cgg.gov.in/huzurnagar.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>79.8745659,16.9004602,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-33164
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.gdcts.cgg.gov.in.alair.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.27152660000002,17.0594983,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVERNMENT DEGREE COLLEGE</name>
+        <description>AISHE: C-33221
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/ramannapet.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.27152660000002,17.0594983,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>GOVT. DEGREE COLLEGE FOR WOMEN</name>
+        <description>AISHE: C-33155
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdctg.cgg.gov.in/ramagiri.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.27152660000002,17.0594983,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KNM GOVT. DEGREE COLLEGE</name>
+        <description>AISHE: C-33295
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: C
+Website: https://gdcts.cgg.gov.in/miryalaguda.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.58476329999999,16.8556906,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>KRR GOVERNMENT ARTS &amp; SCIENCE COLLEGE</name>
+        <description>AISHE: C-33160
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Suryapet, Telangana
+NIRF: N/A
+NAAC: B++
+Website: gdcts.cgg.gov.in/kodad.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.9485397,16.9823456,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>MKR GOVT DEGREE COLLEGE</name>
+        <description>AISHE: C-33285
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://gdcts.cgg.gov.in/devarakonda.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.32080530000002,16.7803529,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>NAGARJUNA GOVT. COLLEGE</name>
+        <description>AISHE: C-33207
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/nalgonda.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.26434309999999,17.0627052,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRI LAKSHMI NARASIMHA SWAMY COLLEGE</name>
+        <description>AISHE: C-33215
+University: Mahatma Gandhi University, Nalgonda
+Management: Private Aided (Government Aided)
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B
+Website: www.slnscollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.26836229999999,17.0577054,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>ST. FRANCIS COLLEGE OF EDUCATION</name>
+        <description>AISHE: C-33140
+University: Mahatma Gandhi University, Nalgonda
+Management: Private Un-Aided
+District: Nalgonda, Telangana
+NIRF: Colleges #98
+NAAC: N/A
+Website: stfranciseducation.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.6036519,17.169264,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN DEVARAKONDA</name>
+        <description>AISHE: C-61083
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Nalgonda, Telangana
+NIRF: N/A
+NAAC: B++
+Website: http://ttwrdcs.ac.in/Devarakonda
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.793656,16.5999812,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>TELANGANA TRIBAL WELFARE RESIDENTIAL DEGREE COLLEGE FOR WOMEN SURYAPET</name>
+        <description>AISHE: C-67471
+University: Mahatma Gandhi University, Nalgonda
+Management: State Government
+District: Suryapet, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://ttwrdcs.ac.in/Suryapeta/
+Source: google_places (0.75)</description>
+        <Point><coordinates>79.6204326,17.1417379,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Telangana University, Nizamabad</name>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-35057
+University: Telangana University, Nizamabad
+Management: State Government
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/armoor.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.1019153,18.6771355,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Government Degree College</name>
+        <description>AISHE: C-53330
+University: Telangana University, Nizamabad
+Management: State Government
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: gdctg.cgg.gov.in/dharpally.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.1019153,18.6771355,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Arts &amp; Science College</name>
+        <description>AISHE: C-35029
+University: Telangana University, Nizamabad
+Management: State Government
+District: Kamareddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdcts.cgg.gov.in/kamareddy.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3207694,18.3322331,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-35054
+University: Telangana University, Nizamabad
+Management: State Government
+District: Kamareddy, Telangana
+NIRF: N/A
+NAAC: A
+Website: https://gdcts.cgg.gov.in/bichkunda.edu
+Source: google_places (1)</description>
+        <Point><coordinates>78.3225573,18.332284,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-35050
+University: Telangana University, Nizamabad
+Management: State Government
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/bodhan.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.1019153,18.6771355,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-35037
+University: Telangana University, Nizamabad
+Management: State Government
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: B
+Website: http://gdcts.cgg.gov.in/morthad.edu
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.1019153,18.6771355,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Govt. Degree College</name>
+        <description>AISHE: C-35039
+University: Telangana University, Nizamabad
+Management: State Government
+District: Kamareddy, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://gdcts.cgg.gov.in/yellareddy.edu
+Source: google_places (1)</description>
+        <Point><coordinates>78.3225573,18.332284,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SRNK Govt. Degree College</name>
+        <description>AISHE: C-35076
+University: Telangana University, Nizamabad
+Management: State Government
+District: Kamareddy, Telangana
+NIRF: N/A
+NAAC: B+
+Website: https://gdcts.cgg.gov.in/banswada.edu
+Source: google_places (0.45)</description>
+        <Point><coordinates>77.88081059999999,18.4118282,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Sri Sai Raghavendra Degree College</name>
+        <description>AISHE: C-35067
+University: Telangana University, Nizamabad
+Management: Private Un-Aided
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: www.ssr.ac.in
+Source: google_places (1)</description>
+        <Point><coordinates>78.1036542,18.6737768,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Telangana Tribal Welfare Residential Degree College for MEN</name>
+        <description>AISHE: C-59422
+University: Telangana University, Nizamabad
+Management: State Government
+District: Kamareddy, Telangana
+NIRF: N/A
+NAAC: B
+Website: https://ttwrdcs.ac.in/Kamareddy/
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.3369523,18.3204832,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Telangana Tribal Welfare Residential Degree College of Life Sciences for Womens</name>
+        <description>AISHE: C-59485
+University: Telangana University, Nizamabad
+Management: State Government
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: B++
+Website: https://www.ttwrdcs.ac.in/Nizamabad
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.09408669999999,18.6725047,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>KALOJI NARAYANA RAO UNIVERSITY OF HEALTH SCIENCES</name>
+      <Placemark>
+        <name>Army College of Dental Sciences</name>
+        <description>AISHE: C-30603
+University: KALOJI NARAYANA RAO UNIVERSITY OF HEALTH SCIENCES
+Management: Private Un-Aided
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.acds.co.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.5785559,17.5234333,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Mamata Dental College</name>
+        <description>AISHE: C-30540
+University: KALOJI NARAYANA RAO UNIVERSITY OF HEALTH SCIENCES
+Management: Private Un-Aided
+District: Khammam, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.mamatadentalcollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>80.1626712,17.2382026,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Meghana Inst. of Dental Sciences</name>
+        <description>AISHE: C-30690
+University: KALOJI NARAYANA RAO UNIVERSITY OF HEALTH SCIENCES
+Management: Private Un-Aided
+District: Nizamabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.meghnadentalcollege.com
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.0547753,18.632549,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>Osmania Medical College</name>
+        <description>AISHE: C-30588
+University: KALOJI NARAYANA RAO UNIVERSITY OF HEALTH SCIENCES
+Management: State Government
+District: Hyderabad, Telangana
+NIRF: Medical #48 | Medical #48
+NAAC: N/A
+Website: www.osmaniamedicalcollege.org
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.48285729999999,17.3822473,0</coordinates></Point>
+      </Placemark>
+      <Placemark>
+        <name>SVS Institute of Dental Sciences</name>
+        <description>AISHE: C-30527
+University: KALOJI NARAYANA RAO UNIVERSITY OF HEALTH SCIENCES
+Management: Private Un-Aided
+District: Mahabubnagar, Telangana
+NIRF: N/A
+NAAC: B+
+Website: www.svsids.com
+Source: google_places (0.45)</description>
+        <Point><coordinates>78.0495579,16.7570146,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Jawarharlal Nehru Architecture and Fine Art University Hyderabad</name>
+      <Placemark>
+        <name>JBR ARCHITECTURE COLLEGE</name>
+        <description>AISHE: C-47711
+University: Jawarharlal Nehru Architecture and Fine Art University Hyderabad
+Management: Private Aided (Government Aided)
+District: Hyderabad, Telangana
+NIRF: N/A
+NAAC: A
+Website: www.jbrac.edu.in
+Source: google_places (0.75)</description>
+        <Point><coordinates>78.29995219999999,17.3289948,0</coordinates></Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

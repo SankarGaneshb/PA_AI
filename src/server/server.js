@@ -14,6 +14,16 @@ const { fetchCollegeInsight } = require('../pipeline/insights_gemini');
 
 const PORT = Number(process.env.PORT || 3456);
 const PUBLIC_DIR = path.join(__dirname, '..', '..', 'public');
+const GEO_PATH = path.join(__dirname, '..', '..', 'data', 'india_states.geojson');
+let cachedGeoFeatures = null;
+
+function getGeoFeatures() {
+  if (cachedGeoFeatures) return cachedGeoFeatures;
+  if (!fs.existsSync(GEO_PATH)) return [];
+  const parsed = JSON.parse(fs.readFileSync(GEO_PATH, 'utf8'));
+  cachedGeoFeatures = parsed.features || [];
+  return cachedGeoFeatures;
+}
 
 function sendJson(res, status, data) {
   const body = JSON.stringify(data);
@@ -85,12 +95,62 @@ function startServer(port = PORT) {
 
       if (req.method === 'GET' && pathname === '/api/filters') {
         const state = url.searchParams.get('state') || '';
-        const states = db.prepare(`SELECT DISTINCT state FROM colleges ORDER BY state`).all().map((r) => r.state);
+        const classifyStatus = (r) => {
+          if (!r.mapped) return 'not mapped';
+          if (r.mapped === r.total) return 'fully mapped';
+          if (r.pending === 0) return 'mapped';
+          return 'partially mapped';
+        };
+        const states = db.prepare(`
+          SELECT state AS name,
+            COUNT(*) AS total,
+            SUM(CASE WHEN status IN ('geocoded', 'approved') THEN 1 ELSE 0 END) AS mapped,
+            SUM(CASE WHEN status = 'pending' OR status IS NULL THEN 1 ELSE 0 END) AS pending
+          FROM colleges
+          WHERE COALESCE(is_duplicate, 0) = 0 AND state IS NOT NULL AND state != ''
+          GROUP BY state
+          ORDER BY state
+        `).all().map((r) => ({ ...r, mapping_status: classifyStatus(r) }));
+
         const districts = state
-          ? db.prepare(`SELECT DISTINCT district FROM colleges WHERE state = ? ORDER BY district`).all(state).map((r) => r.district)
+          ? db.prepare(`
+              SELECT district AS name,
+                COUNT(*) AS total,
+                SUM(CASE WHEN status IN ('geocoded', 'approved') THEN 1 ELSE 0 END) AS mapped,
+                SUM(CASE WHEN status = 'pending' OR status IS NULL THEN 1 ELSE 0 END) AS pending
+              FROM colleges
+              WHERE COALESCE(is_duplicate, 0) = 0 AND state = ? AND district IS NOT NULL AND district != ''
+              GROUP BY district
+              ORDER BY district
+            `).all(state).map((r) => ({ ...r, mapping_status: classifyStatus(r) }))
           : [];
         const managements = db.prepare(`SELECT DISTINCT management FROM colleges WHERE management != '' ORDER BY management`).all().map((r) => r.management);
         return sendJson(res, 200, { states, districts, managements });
+      }
+
+      if (req.method === 'GET' && pathname === '/api/config') {
+        return sendJson(res, 200, { googleMapsApiKey: process.env.GOOGLE_MAPS_API_KEY || '' });
+      }
+
+      if (req.method === 'GET' && pathname === '/api/boundaries') {
+        const stateRaw = (url.searchParams.get('state') || '').trim();
+        const districtRaw = (url.searchParams.get('district') || '').trim();
+        if (!stateRaw) return sendJson(res, 200, { type: 'FeatureCollection', features: [] });
+        const normState = stateRaw === 'The Dadra and Nagar Haveli and Daman and Diu'
+          ? 'Dadra and Nagar Haveli and Daman and Diu'
+          : stateRaw;
+        const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        const distKey = norm(districtRaw);
+        const features = getGeoFeatures()
+          .filter((f) => (f.properties?.st_nm || '').trim() === normState)
+          .map((f) => ({
+            ...f,
+            properties: {
+              ...f.properties,
+              _selectedDistrict: Boolean(distKey && norm(f.properties?.district) === distKey),
+            },
+          }));
+        return sendJson(res, 200, { type: 'FeatureCollection', features });
       }
 
       if (req.method === 'GET' && pathname === '/api/colleges') {
@@ -99,6 +159,10 @@ function startServer(port = PORT) {
         const management = url.searchParams.get('management') || '';
         const status = url.searchParams.get('status') || '';
         const q = url.searchParams.get('q') || '';
+        const nearLat = Number(url.searchParams.get('lat'));
+        const nearLng = Number(url.searchParams.get('lng'));
+        const radiusKm = Number(url.searchParams.get('radiusKm') || 0);
+        const hasNear = Number.isFinite(nearLat) && Number.isFinite(nearLng) && radiusKm > 0;
         const limit = Math.min(50000, Number(url.searchParams.get('limit') || 5000));
 
         const clauses = ['is_duplicate = 0', 'lat IS NOT NULL', 'lng IS NOT NULL'];
@@ -107,12 +171,19 @@ function startServer(port = PORT) {
         if (district) { clauses.push('district = ?'); params.push(district); }
         if (management) { clauses.push('management = ?'); params.push(management); }
         if (status) { clauses.push('status = ?'); params.push(status); }
+        if (hasNear) {
+          const dLat = radiusKm / 111.0;
+          const dLng = radiusKm / (111.0 * Math.max(0.2, Math.cos((nearLat * Math.PI) / 180)));
+          clauses.push('lat BETWEEN ? AND ?');
+          clauses.push('lng BETWEEN ? AND ?');
+          params.push(nearLat - dLat, nearLat + dLat, nearLng - dLng, nearLng + dLng);
+        }
         if (q) {
           clauses.push('(clean_name LIKE ? OR aishe_code LIKE ? OR university_name LIKE ?)');
           params.push(`%${q}%`, `%${q}%`, `%${q}%`);
         }
 
-        const rows = db.prepare(`
+        let rows = db.prepare(`
           SELECT c.aishe_code, c.clean_name, c.state, c.district, c.university_name, c.management,
                  c.college_type, c.website, c.formatted_address, c.lat, c.lng, c.geocode_source, c.confidence, c.status,
                  (SELECT n.rank FROM nirf_rankings n WHERE n.matched_aishe_code = c.aishe_code ORDER BY n.year DESC, n.rank ASC LIMIT 1) AS nirf_rank,
@@ -128,6 +199,20 @@ function startServer(port = PORT) {
           WHERE ${clauses.map(cl => cl.replace(/^(is_duplicate|lat|lng|state|district|management|status|clean_name|aishe_code|university_name)/g, 'c.$1')).join(' AND ').replace(/\((c\.)?/g, '(').replace(/OR (clean_name|aishe_code|university_name)/g, 'OR c.$1')}
           LIMIT ?
         `).all(...params, limit);
+
+        if (hasNear) {
+          const toRad = (d) => (d * Math.PI) / 180;
+          const haversine = (lat1, lng1, lat2, lng2) => {
+            const dLat = toRad(lat2 - lat1);
+            const dLng = toRad(lng2 - lng1);
+            const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
+            return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(Math.max(0, 1 - a)));
+          };
+          rows = rows
+            .map((r) => ({ ...r, distance_km: Number(haversine(nearLat, nearLng, r.lat, r.lng).toFixed(2)) }))
+            .filter((r) => r.distance_km <= radiusKm)
+            .sort((a, b) => a.distance_km - b.distance_km);
+        }
 
         const nirfRows = db.prepare(`
           SELECT matched_aishe_code, category, rank, score, year, pdf_url
@@ -197,7 +282,11 @@ function startServer(port = PORT) {
           FROM colleges c
           LEFT JOIN colleges canon ON c.duplicate_of = canon.aishe_code
           WHERE ${clauses.join(' AND ')}
-          ORDER BY c.state, c.district, c.clean_name
+          ORDER BY
+            CASE WHEN EXISTS(SELECT 1 FROM nirf_rankings n WHERE n.matched_aishe_code = c.aishe_code) THEN 1
+                 WHEN EXISTS(SELECT 1 FROM naac_accreditations a WHERE a.matched_aishe_code = c.aishe_code) THEN 2
+                 ELSE 3 END ASC,
+            c.state, c.district, c.clean_name
           LIMIT ?
         `).all(...params, limit).map((r) => {
           const { trustName, campusName } = extractTrustPrefix(r.clean_name);

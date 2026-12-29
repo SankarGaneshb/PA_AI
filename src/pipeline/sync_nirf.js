@@ -59,8 +59,8 @@ function parseNirfTable(html, year, category) {
 }
 
 function matchCollege(byAishe, dbCollegesByState, nirfRow) {
-  // 1. Direct AISHE code embedded in NIRF ID (e.g. IR-E-C-1269 -> C-1269)
-  const aisheMatch = String(nirfRow.nirf_id || '').match(/\b(C-\d+)\b/i);
+  // 1. Direct AISHE code embedded in NIRF ID (e.g. IR-E-C-1269 -> C-1269, IR-E-U-0456 -> U-0456)
+  const aisheMatch = String(nirfRow.nirf_id || '').match(/\b([CUIS]-\d+)\b/i);
   if (aisheMatch) {
     const code = aisheMatch[1].toUpperCase();
     if (byAishe.has(code)) {
