@@ -262,7 +262,7 @@ const DATA_SOURCES_GUIDE = [
     pipeline: 'Live Crawler (npm run sync-aicte & npm run sync-naac-ssr)',
     valuable_fields: ['Sponsoring Trust/Society', 'Trustees / Governing Council', 'Faculty & Lab/Hospital infra', 'ICC/Anti-Ragging links'],
     how_to_check_steps: [
-      'Open the Governance & Trust modal on any map pin and click Scan Website (or Source Document).',
+      'Open Role Lenses → Principal, Dean, President & Trustees on any map pin and click Scan Website (or Source Document).',
       'Inspect Mandatory Disclosure / NAAC Section 6 PDFs on the college website for trustees, faculty list, and statutory committees.',
     ],
   },
@@ -583,7 +583,7 @@ function buildStakeholderReport(college = {}, details = {}) {
       status: disclosureDocs.length ? 'VERIFIED' : 'ACTION_NEEDED',
       detail: disclosureDocs.length
         ? `Indexed: ${disclosureDocs.map((d) => `${d.doc_type} (${d.fetch_status})`).join(', ')}`
-        : 'No Mandatory Disclosure / NAAC SSR PDFs indexed yet — scan website in Governance & Trust.',
+        : 'No Mandatory Disclosure / NAAC SSR PDFs indexed yet — scan website in Role Lenses → Principal, Dean, President & Trustees.',
       proof: disclosureDocs.length
         ? { source: disclosureDocs[0].doc_type, pdf_url: disclosureDocs[0].doc_url || null, verified_at: disclosureDocs[0].fetched_at || null }
         : null,
@@ -635,7 +635,7 @@ function buildStakeholderReport(college = {}, details = {}) {
       status: disclosureDocs.length ? 'VERIFIED' : 'ACTION_NEEDED',
       detail: disclosureDocs.length
         ? `Governance/Disclosure Docs: ${disclosureDocs.map((d) => `${d.doc_type} (${d.fetch_status})`).join(', ')}`
-        : 'No Mandatory Disclosure / NAAC SSR PDFs indexed yet — scan website in Governance & Trust.',
+        : 'No Mandatory Disclosure / NAAC SSR PDFs indexed yet — scan website in Role Lenses → Principal, Dean, President & Trustees.',
       proof: disclosureDocs.length
         ? { source: disclosureDocs[0].doc_type, pdf_url: disclosureDocs[0].doc_url || null, verified_at: disclosureDocs[0].fetched_at || null }
         : null,
@@ -664,7 +664,7 @@ function buildStakeholderReport(college = {}, details = {}) {
       status: governance && governance.entity_name ? 'VERIFIED' : 'ACTION_NEEDED',
       detail: governance && governance.entity_name
         ? `Sponsoring Body: ${governance.entity_name} (${governance.entity_type || 'Trust/Society'}${governance.registration_number ? `, Reg: ${governance.registration_number}` : ''})`
-        : 'Sponsoring Trust/Society not yet verified — open Governance & Trust.',
+        : 'Sponsoring Trust/Society not yet verified — update in Role Lenses → Principal, Dean, President & Trustees.',
       proof: governance && governance.entity_name
         ? { source: governance.source_type || 'Governance Record', pdf_url: governance.source_url || null, verified_at: governance.updated_at || null }
         : null,

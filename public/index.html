@@ -235,20 +235,7 @@
     }
 
     function openPinnedStreetView(lat, lng) {
-      if (useGoogleMaps && gMap && window.google?.maps?.StreetViewService) {
-        const svService = new google.maps.StreetViewService();
-        svService.getPanorama({ location: { lat: Number(lat), lng: Number(lng) }, radius: 1000 }, (data, status) => {
-          if (status === 'OK' && data?.location?.pano) {
-            const sv = gMap.getStreetView();
-            sv.setPano(data.location.pano);
-            sv.setVisible(true);
-          } else {
-            toast('No Street View coverage within 1 km of this campus.');
-          }
-        });
-        return;
-      }
-      window.open(`https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}`, '_blank');
+      window.open(`https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}`, '_blank', 'noopener');
     }
 
     function applyTheme(theme) {
@@ -496,34 +483,11 @@
       }
       const distBadge = r.distance_km != null ? ` · <b>${r.distance_km} km away</b>` : '';
       const estYear = r.year_of_establishment ? ` · Est. <b>${r.year_of_establishment}</b>` : '';
-      const trustLine = r.trust_name
-        ? `<b>Trust / Body:</b> ${r.trust_name}${r.trust_reg_no ? ` (Reg: ${r.trust_reg_no})` : ''}<br/>`
-        : '';
-      const actLine = r.state_act_name ? `<b>State Act:</b> ${r.state_act_name}<br/>` : '';
-      const taxBadges = [
-        r.tax_exempt_12a && r.tax_exempt_12a !== 'Unknown' ? `12A: ${r.tax_exempt_12a}` : '',
-        r.tax_exempt_80g && r.tax_exempt_80g !== 'Unknown' ? `80G: ${r.tax_exempt_80g}` : '',
-        r.darpan_id ? `Darpan: ${r.darpan_id}` : '',
-      ].filter(Boolean).join(' · ');
-      const matchedCouncils = Array.isArray(r.matched_councils) ? r.matched_councils : [];
       const cachedApprovals = Array.isArray(r.council_approvals) ? r.council_approvals : [];
-      const matchedCodesJson = JSON.stringify(matchedCouncils.map(m => m.code)).replace(/"/g, '&quot;');
-      const safeCollegeName = String(r.clean_name || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
-      const approvalsHtml = cachedApprovals.length
-        ? `<div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">
-            ${cachedApprovals.slice(0, 4).map(a => {
-              const isBad = /withdraw|unapproved|under process/i.test(a.approval_status || '');
-              const bg = isBad ? '#fee2e2;color:#991b1b;border:1px solid #fca5a5' : '#dcfce7;color:#166534;border:1px solid #86efac';
-              return `<span style="padding:1px 6px;border-radius:4px;font-size:10px;font-weight:600;background:${bg}">${a.council_code}${a.course_name ? ' · ' + a.course_name : ''}: ${a.approval_status}${a.academic_year ? ' (' + a.academic_year + ')' : ''}</span>`;
-            }).join('')}
-          </div>`
-        : '';
-      const councilBox = (matchedCouncils.length || cachedApprovals.length)
-        ? `<div style="margin:6px 0;padding:6px 8px;background:#fffbeb;border:1px solid #f59e0b;border-radius:6px;font-size:11px;color:#78350f">
-            <b>🛡️ Council Check${matchedCouncils.length ? ` (${matchedCouncils.map(m => m.stream).join(', ')})` : ''}:</b>
-            ${matchedCouncils.length ? `Verify directly on ${matchedCouncils.map(m => `<a href="${m.url}" target="_blank" rel="noopener noreferrer" style="font-weight:700;color:#b45309">${m.domain} ↗</a>`).join(' · ')}` : 'Cached council records:'}
-            ${approvalsHtml}
-            <div style="margin-top:2px;color:#92400e">Never rely on "Applied for Approval" or "Under Process" in brochures.</div>
+      const flaggedApprovals = cachedApprovals.filter(a => /withdraw|unapproved|under process/i.test(a.approval_status || ''));
+      const warningBadge = flaggedApprovals.length
+        ? `<div style="margin:5px 0;padding:4px 8px;background:#fee2e2;border:1px solid #fca5a5;border-radius:6px;font-size:11px;color:#991b1b;font-weight:600">
+            🚩 ${flaggedApprovals.length} Council Warning (${flaggedApprovals.map(a => `${a.council_code}: ${a.approval_status}`).slice(0, 2).join(', ')}) — see Role Lenses
           </div>`
         : '';
       return `
@@ -531,7 +495,7 @@
           <b>${r.clean_name}</b><br/>
           <small>AISHE: ${r.aishe_code} | ${r.status} (${r.geocode_source}, ${r.confidence})${estYear}${distBadge}</small><br/>
           <hr style="margin:6px 0"/>
-          ${councilBox}${trustLine}${actLine}${taxBadges ? `<small style="color:#047857;font-weight:600">${taxBadges}</small><br/>` : ''}
+          ${warningBadge}
           <b>University:</b> ${r.university_name || 'N/A'}<br/>
           <b>District:</b> ${r.district || 'N/A'}, ${r.state}<br/>
           <b>Management:</b> ${r.management || 'N/A'}<br/>
@@ -539,10 +503,9 @@
           <b>NAAC:</b> ${r.naac_grade ? `Grade ${r.naac_grade}${r.naac_cgpa ? ' (CGPA ' + r.naac_cgpa + ')' : ''}${r.naac_cycle ? ' · Cycle ' + r.naac_cycle : ''}${r.naac_declared ? ' · ' + r.naac_declared : ''}` : 'Not imported'} · <a href="https://naac.gov.in/index.php/en/2-uncategorised/32-accreditation-status" target="_blank">NAAC Status ↗</a><br/>
           <b>Address:</b> ${r.formatted_address || 'N/A'}<br/>
           ${r.website ? `<a href="${r.website.startsWith('http') ? r.website : 'https://' + r.website}" target="_blank">Website</a> | ` : ''}
-          <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.clean_name + ' ' + (r.district || '') + ' ' + r.state)}" target="_blank">Google Maps</a> |
-          <a href="#" onclick="openPinnedStreetView(${r.lat}, ${r.lng}); return false;">3D Street View</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.clean_name + ' ' + (r.district || '') + ' ' + r.state)}" target="_blank" rel="noopener noreferrer">Google Maps</a> |
+          <a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${r.lat},${r.lng}" target="_blank" rel="noopener noreferrer">3D Street View</a>
           <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">
-            <button style="padding:3px 8px;font-size:11px" onclick="openGovernanceModal('${r.aishe_code}')">🏛️ Governance & Trust</button>
             <button style="padding:3px 8px;font-size:11px" onclick="openStakeholderModal('${r.aishe_code}')">🌐 Role Lenses</button>
             <button style="padding:3px 8px;font-size:11px" onclick="loadAiInsight('${r.aishe_code}')">✨ AI Review Summary</button>
           </div>
@@ -1150,41 +1113,20 @@
       }
     }
 
-    async function openGovernanceModal(aishe) {
-      let modal = document.getElementById('govModal');
-      if (!modal) {
-        modal = document.createElement('div');
-        modal.id = 'govModal';
-        modal.style.cssText = 'position:fixed;inset:0;background:rgba(2,6,23,0.75);z-index:10000;display:flex;align-items:center;justify-content:center;padding:16px;';
-        document.body.appendChild(modal);
-      }
-      modal.style.display = 'flex';
-      modal.innerHTML = `<div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:720px;width:100%;max-height:88vh;overflow:auto;padding:18px;">Loading governance details for ${aishe}...</div>`;
-      const [data] = await Promise.all([
-        fetch('/api/governance/' + encodeURIComponent(aishe)).then(r => r.json()),
-        getVerificationRuleData(),
-      ]);
-      if (data.error) {
-        modal.innerHTML = `<div style="background:var(--panel);padding:18px;border-radius:10px">${data.error} <button onclick="document.getElementById('govModal').style.display='none'">Close</button></div>`;
-        return;
-      }
-      const c = data.college;
-      const g = data.governance || {};
+    function openGovernanceModal(aishe) {
+      return openStakeholderModal(aishe, 'executive_leadership');
+    }
+
+    function renderGovernanceWorkbench(c, govData) {
+      const g = (govData && govData.governance) ? govData.governance : {};
       const trustees = Array.isArray(g.trustees) ? g.trustees : [];
       const trusteesHtml = trustees.length
         ? `<table style="width:100%;font-size:12px;margin-top:6px"><tr><th>Name</th><th>Role</th><th>Details</th></tr>${trustees.map(t => `<tr><td>${t.name || ''}</td><td>${t.role || ''}</td><td>${t.qualification || ''}</td></tr>`).join('')}</table>`
         : '<div style="color:var(--muted);font-size:12px">No trustees extracted yet. Scan Mandatory Disclosure or upload PDF below.</div>';
 
-      modal.innerHTML = `
-        <div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:740px;width:100%;max-height:88vh;overflow:auto;padding:18px;font-size:13px;">
-          <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
-            <div>
-              <h3 style="margin:0 0 4px 0">${c.clean_name}</h3>
-              <div style="color:var(--muted);font-size:12px">AISHE: ${c.aishe_code} · Est. ${c.year_of_establishment || 'N/A'} · ${c.management || 'N/A'} · ${c.district}, ${c.state}</div>
-            </div>
-            <button class="secondary" onclick="document.getElementById('govModal').style.display='none'">✕ Close</button>
-          </div>
-          <hr style="border-color:var(--border);margin:10px 0"/>
+      return `
+        <div style="margin-top:14px;padding:12px;background:var(--panel);border:1px solid var(--border);border-radius:8px">
+          <h4 style="margin:0 0 8px 0">🏛️ Governance, Sponsoring Trust &amp; Tax Exemption Workbench</h4>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
             <button onclick="discoverGovernance('${c.aishe_code}', 'AICTE_MANDATORY_DISCLOSURE')">🔍 Scan Website (Mandatory Disclosure)</button>
             <button class="secondary" onclick="discoverGovernance('${c.aishe_code}', 'NAAC_SSR')">📄 Scan Website (NAAC SSR)</button>
@@ -1216,8 +1158,7 @@
           </div>
           <h4 style="margin:10px 0 4px 0">Trustees / Governing Council (${trustees.length})</h4>
           ${trusteesHtml}
-          ${g.governance_summary ? `<h4 style="margin:10px 0 4px 0">NAAC Section 6 (Governance & Management)</h4><div style="font-size:12px;color:var(--muted);white-space:pre-wrap">${g.governance_summary}</div>` : ''}
-          ${renderCouncilApprovalsSection(c.aishe_code, data.council_approvals || [], (data.matched_councils || []).map(m => m.code))}
+          ${g.governance_summary ? `<h4 style="margin:10px 0 4px 0">NAAC Section 6 (Governance &amp; Management)</h4><div style="font-size:12px;color:var(--muted);white-space:pre-wrap">${g.governance_summary}</div>` : ''}
         </div>`;
     }
 
@@ -1276,7 +1217,7 @@
       }).then(r => r.json());
       if (res.ok) {
         toast('Council check saved!');
-        openGovernanceModal(aishe);
+        openStakeholderModal(aishe, window._activeStakeholderPersona || 'registrar_coe_admin');
         loadMapData();
       } else {
         toast(res.error || 'Failed to save council check');
@@ -1505,6 +1446,7 @@
     }
 
     function selectStakeholderPersona(personaId) {
+      window._activeStakeholderPersona = personaId;
       document.querySelectorAll('.stakeholder-tab-btn').forEach(btn => {
         const active = btn.getAttribute('data-persona') === personaId;
         btn.style.background = active ? 'var(--accent)' : 'var(--bg)';
@@ -1529,8 +1471,9 @@
       modal.style.display = 'flex';
       modal.innerHTML = `<div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:920px;width:100%;padding:18px;font-size:13px;">Loading ecosystem insights for ${aisheCode}...</div>`;
 
-      const [report] = await Promise.all([
+      const [report, govData] = await Promise.all([
         fetch('/api/stakeholders/' + encodeURIComponent(aisheCode)).then(r => r.json()).catch(() => null),
+        fetch('/api/governance/' + encodeURIComponent(aisheCode)).then(r => r.json()).catch(() => null),
         getVerificationRuleData(),
       ]);
       if (!report || report.error || !report.college) {
@@ -1594,7 +1537,7 @@
                         <b style="font-size:11.5px">${chk.source}</b>
                         <div style="display:flex;gap:6px;align-items:center">
                           ${checkBadge(chk.status)}
-                          <button class="secondary" style="padding:2px 7px;font-size:10.5px" onclick="toggleContributeForm('${p.id}', '${chk.source.replace(/'/g, "\\'")}')">📤 Contribute & Verify</button>
+                          ${chk.status !== 'VERIFIED' ? `<button class="secondary" style="padding:2px 7px;font-size:10.5px" onclick="toggleContributeForm('${p.id}', '${chk.source.replace(/'/g, "\\'")}')">📤 Contribute & Verify</button>` : ''}
                         </div>
                       </div>
                       <div style="font-size:11.5px;color:#cbd5e1;margin-top:3px">${chk.detail}</div>
@@ -1631,6 +1574,14 @@
                 </ul>
                 ${p.id === 'students_parents_alumni' ? `
                   ${renderAutomatedParentScorecard(report)}
+                ` : ''}
+                ${p.id === 'registrar_coe_admin' ? `
+                  <div style="margin-top:12px;padding:12px;background:var(--panel);border:1px solid var(--border);border-radius:8px">
+                    ${renderCouncilApprovalsSection(c.aishe_code, (govData && govData.council_approvals) || [], ((govData && govData.matched_councils) || []).map(m => m.code))}
+                  </div>
+                ` : ''}
+                ${p.id === 'executive_leadership' ? `
+                  ${renderGovernanceWorkbench(c, govData)}
                 ` : ''}
 
                 ${(ins.links && ins.links.length) ? `
@@ -1773,7 +1724,7 @@
       }).then(r => r.json());
       if (res.ok) {
         toast(`Scan finished: ${res.result?.status || 'done'}`);
-        openGovernanceModal(aishe);
+        openStakeholderModal(aishe, window._activeStakeholderPersona || 'executive_leadership');
         loadMapData();
       } else {
         toast(res.error || 'Discovery failed');
@@ -1794,7 +1745,7 @@
         }).then(r => r.json());
         if (res.ok) {
           toast('PDF parsed and saved!');
-          openGovernanceModal(aishe);
+          openStakeholderModal(aishe, window._activeStakeholderPersona || 'executive_leadership');
           loadMapData();
         } else {
           toast(res.error || 'PDF parse failed');
@@ -1821,7 +1772,7 @@
       }).then(r => r.json());
       if (res.ok) {
         toast('Governance record saved!');
-        openGovernanceModal(aishe);
+        openStakeholderModal(aishe, window._activeStakeholderPersona || 'executive_leadership');
         loadMapData();
       } else {
         toast(res.error || 'Save failed');
