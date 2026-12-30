@@ -35,10 +35,16 @@ test('HTTP server API endpoints respond accurately', async () => {
     assert.equal(idxRes.status, 200);
     assert.ok((await idxRes.text()).includes('<!DOCTYPE html>'));
 
-    // 2. Stats & Filters & Config
+    // 2. Stats & Filters & Config & Verification Rule
     const stats = await (await fetch(`${baseUrl}/api/stats`)).json();
     assert.equal(stats.summary.total, 3);
     assert.equal(stats.summary.approved, 1);
+
+    const verifyRule = await (await fetch(`${baseUrl}/api/councils/verification-rule`)).json();
+    assert.equal(verifyRule.rule.title, 'Quick Verification Rule for Parents');
+    assert.equal(verifyRule.councils.length, 5);
+    assert.ok(Array.isArray(verifyRule.universal_steps) && verifyRule.universal_steps.length >= 5);
+    assert.ok(Array.isArray(verifyRule.course_guides) && verifyRule.course_guides.length >= 10);
 
     const filters = await (await fetch(`${baseUrl}/api/filters?state=Goa`)).json();
     assert.equal(filters.states.length, 1);
@@ -50,6 +56,7 @@ test('HTTP server API endpoints respond accurately', async () => {
     // 3. Colleges search & filters & boundaries & accreditation & triage & review-queue & quota
     const cols = await (await fetch(`${baseUrl}/api/colleges?state=Goa&q=Alpha&status=approved&lat=15.5&lng=73.8&radiusKm=50&limit=10`)).json();
     assert.ok(cols.rows.length >= 1);
+    assert.ok(Array.isArray(cols.rows[0].matched_councils));
 
     const bounds = await (await fetch(`${baseUrl}/api/boundaries?state=Goa`)).json();
     assert.ok(bounds && typeof bounds === 'object');
@@ -101,6 +108,20 @@ test('HTTP server API endpoints respond accurately', async () => {
 
     const audit = await (await fetch(`${baseUrl}/api/duplicates/audit?state=Goa`)).json();
     assert.equal(audit.rows.length, 1);
+
+    // 8. Automated Parent Check for a pinned college
+    const parentCheck = await (await fetch(`${baseUrl}/api/parent-check/C-101`)).json();
+    assert.equal(parentCheck.college.aishe_code, 'C-101');
+    assert.equal(parentCheck.automated_steps.length, 5);
+    assert.ok(Array.isArray(parentCheck.detected_authorities) && parentCheck.detected_authorities.length >= 1);
+
+    // 9. Stakeholder Ecosystem playbook & per-college report
+    const playbook = await (await fetch(`${baseUrl}/api/stakeholders/playbook`)).json();
+    assert.equal(playbook.personas.length, 5);
+    assert.equal(playbook.data_sources.length, 22);
+    const stakeholder = await (await fetch(`${baseUrl}/api/stakeholders/C-101`)).json();
+    assert.equal(stakeholder.college.aishe_code, 'C-101');
+    assert.equal(stakeholder.personas.length, 5);
     assert.equal(audit.rows[0].aishe_code, 'C-103');
 
     // 8. 404 fallback

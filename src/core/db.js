@@ -161,6 +161,120 @@ function getDb() {
       model TEXT,
       updated_at TEXT DEFAULT (datetime('now'))
     );
+
+    CREATE TABLE IF NOT EXISTS governance_entities (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      entity_name TEXT NOT NULL,
+      normalized_name TEXT NOT NULL,
+      entity_type TEXT DEFAULT 'Other',
+      registration_number TEXT,
+      registration_date TEXT,
+      registration_act TEXT,
+      pan TEXT,
+      darpan_id TEXT,
+      tax_exempt_12a TEXT DEFAULT 'Unknown',
+      tax_exempt_10_23c TEXT DEFAULT 'Unknown',
+      tax_exempt_80g TEXT DEFAULT 'Unknown',
+      tax_verified_source TEXT,
+      tax_verified_at TEXT,
+      state TEXT,
+      created_at TEXT DEFAULT (datetime('now')),
+      updated_at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE INDEX IF NOT EXISTS idx_gov_ent_norm ON governance_entities(normalized_name);
+    CREATE INDEX IF NOT EXISTS idx_gov_ent_state ON governance_entities(state);
+
+    CREATE TABLE IF NOT EXISTS institution_governance (
+      aishe_code TEXT PRIMARY KEY,
+      entity_id INTEGER REFERENCES governance_entities(id),
+      source_type TEXT NOT NULL,
+      source_url TEXT,
+      state_act_name TEXT,
+      state_act_year INTEGER,
+      trustees_json TEXT,
+      governance_summary TEXT,
+      extraction_confidence REAL DEFAULT 0,
+      verified_status TEXT DEFAULT 'unverified',
+      raw_excerpt TEXT,
+      updated_at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE INDEX IF NOT EXISTS idx_inst_gov_entity ON institution_governance(entity_id);
+    CREATE INDEX IF NOT EXISTS idx_inst_gov_status ON institution_governance(verified_status);
+
+    CREATE TABLE IF NOT EXISTS governance_documents (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      aishe_code TEXT NOT NULL,
+      doc_type TEXT NOT NULL,
+      doc_url TEXT,
+      fetch_status TEXT DEFAULT 'discovered',
+      http_status INTEGER,
+      error_message TEXT,
+      fetched_at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE INDEX IF NOT EXISTS idx_gov_docs_aishe ON governance_documents(aishe_code);
+
+    CREATE TABLE IF NOT EXISTS council_approvals (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      council_code TEXT NOT NULL,
+      institution_name TEXT NOT NULL,
+      course_name TEXT,
+      academic_year TEXT,
+      approval_status TEXT DEFAULT 'Unknown',
+      intake INTEGER,
+      state TEXT,
+      district TEXT,
+      matched_aishe_code TEXT,
+      match_confidence REAL DEFAULT 0,
+      source_url TEXT,
+      source_type TEXT DEFAULT 'IMPORT',
+      verified_at TEXT DEFAULT (datetime('now')),
+      notes TEXT
+    );
+    CREATE INDEX IF NOT EXISTS idx_council_aishe ON council_approvals(matched_aishe_code);
+    CREATE INDEX IF NOT EXISTS idx_council_code_state ON council_approvals(council_code, state);
+
+    CREATE TABLE IF NOT EXISTS ugc_fake_universities (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      institution_name TEXT NOT NULL,
+      state TEXT,
+      address TEXT,
+      matched_aishe_code TEXT,
+      match_confidence REAL DEFAULT 0,
+      source_url TEXT,
+      updated_at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE INDEX IF NOT EXISTS idx_fake_univ_aishe ON ugc_fake_universities(matched_aishe_code);
+    CREATE INDEX IF NOT EXISTS idx_fake_univ_state ON ugc_fake_universities(state);
+
+    CREATE TABLE IF NOT EXISTS portal_sync_log (
+      portal_code TEXT PRIMARY KEY,
+      status TEXT NOT NULL,
+      scope TEXT,
+      fetched_count INTEGER DEFAULT 0,
+      matched_count INTEGER DEFAULT 0,
+      error_message TEXT,
+      last_synced_at TEXT DEFAULT (datetime('now'))
+    );
+
+    CREATE TABLE IF NOT EXISTS community_verifications (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      aishe_code TEXT NOT NULL,
+      source_code TEXT NOT NULL,
+      contributor_role TEXT NOT NULL,
+      contributor_name TEXT,
+      submitted_value TEXT NOT NULL,
+      source_url TEXT NOT NULL,
+      evidence_filename TEXT,
+      evidence_mime TEXT,
+      evidence_path TEXT,
+      notes TEXT,
+      status TEXT DEFAULT 'pending',
+      review_notes TEXT,
+      submitted_at TEXT DEFAULT (datetime('now')),
+      reviewed_at TEXT
+    );
+    CREATE INDEX IF NOT EXISTS idx_comm_ver_aishe ON community_verifications(aishe_code);
+    CREATE INDEX IF NOT EXISTS idx_comm_ver_status ON community_verifications(status);
   `);
 
   // Seed district_centroids from any cached district:* rows in geocode_cache

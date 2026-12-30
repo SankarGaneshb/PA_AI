@@ -19,14 +19,16 @@
       --legend-bg: rgba(255, 255, 255, 0.94);
     }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); }
-    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: var(--panel); border-bottom: 1px solid var(--border); }
-    header h1 { margin: 0; font-size: 18px; font-weight: 600; }
-    .stats-bar { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12px; }
-    .pill { background: var(--bg); border: 1px solid var(--border); padding: 4px 10px; border-radius: 999px; }
+    html, body { height: 100dvh; margin: 0; overflow: hidden; display: flex; flex-direction: column; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); }
+    * { scrollbar-width: none; -ms-overflow-style: none; }
+    *::-webkit-scrollbar { display: none; }
+    header { flex-shrink: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 16px; background: var(--panel); border-bottom: 1px solid var(--border); }
+    header h1 { margin: 0; font-size: 16px; font-weight: 600; }
+    .stats-bar { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; }
+    .pill { background: var(--bg); border: 1px solid var(--border); padding: 3px 9px; border-radius: 999px; }
     .pill b { color: var(--accent); }
-    .theme-btn { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 12px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
-    .controls { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 20px; background: var(--subpanel); border-bottom: 1px solid var(--border); align-items: center; }
+    .theme-btn { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 4px 10px; font-size: 12px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+    .controls { flex-shrink: 0; display: flex; flex-wrap: wrap; gap: 6px; padding: 8px 16px; background: var(--subpanel); border-bottom: 1px solid var(--border); align-items: center; }
     select, input, button { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; font-size: 13px; }
     button { cursor: pointer; background: #0284c7; border-color: #0284c7; font-weight: 500; }
     button.secondary { background: var(--panel); border-color: var(--border); }
@@ -35,11 +37,11 @@
     .tabs { display: flex; gap: 4px; margin-left: auto; }
     .tab-btn { background: var(--panel); border: 1px solid var(--border); }
     .tab-btn.active { background: var(--accent); color: #0f172a; border-color: var(--accent); font-weight: 600; }
-    #map { height: calc(100vh - 115px); width: 100%; background: #0f172a; }
+    #map { height: 100%; width: 100%; background: #0f172a; }
     #map.dark-tiles .leaflet-tile-pane {
       filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(85%);
     }
-    .map-wrap { position: relative; }
+    .map-wrap { position: relative; flex: 1; min-height: 0; overflow: hidden; }
     .map-legend {
       position: absolute; bottom: 24px; left: 16px; z-index: 1000;
       background: var(--legend-bg); backdrop-filter: blur(6px);
@@ -69,7 +71,7 @@
     }
     .custom-cluster.med { border-color: #f59e0b; box-shadow: 0 0 12px rgba(245, 158, 11, 0.45); }
     .custom-cluster.lg { border-color: #f43f5e; box-shadow: 0 0 14px rgba(244, 63, 94, 0.5); }
-    .panel-view { display: none; padding: 16px 20px; max-height: calc(100vh - 115px); overflow-y: auto; }
+    .panel-view { display: none; flex: 1; min-height: 0; padding: 16px 20px; overflow-y: auto; }
     .panel-view.active { display: block; }
     table { width: 100%; border-collapse: collapse; font-size: 13px; }
     th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
@@ -85,7 +87,7 @@
 </head>
 <body>
   <header>
-    <h1>Pragya Amudham AI (PA AI) — Higher Education Atlas (49,230 AISHE)</h1>
+    <h1>Pragya Amudham AI (PA AI) — Higher Education Atlas</h1>
     <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
       <div class="stats-bar" id="statsBar">Loading stats...</div>
       <button id="themeBtn" class="theme-btn" onclick="toggleTheme()">🌙 Dark Theme</button>
@@ -93,37 +95,43 @@
   </header>
 
   <div class="controls">
-    <select id="stateSelect"><option value="">All States (select to filter)</option></select>
-    <select id="districtSelect"><option value="">All Districts</option></select>
+    <button id="nearMeBtn" class="secondary" onclick="activateNearMe()">📍 Near Me</button>
+    <select id="radiusSelect" onchange="onRadiusChange()">
+      <option value="">All India (All Distances)</option>
+      <option value="10">Within 10 km</option>
+      <option value="25">Within 25 km</option>
+      <option value="50">Within 50 km</option>
+      <option value="100">Within 100 km</option>
+      <option value="250">Within 250 km</option>
+      <option value="500">Within 500 km</option>
+    </select>
     <select id="colorBySelect" onchange="onColorByChange()">
       <option value="naac" selected>Color by: NAAC Grade</option>
+      <option value="disclosure">Color by: Unrated / Non-NAAC Disclosure</option>
       <option value="nirf">Color by: NIRF Rank Band</option>
       <option value="nirf_cat">Color by: NIRF Category</option>
       <option value="status">Color by: Status</option>
       <option value="university">Color by: University</option>
       <option value="management">Color by: Management</option>
     </select>
+    <select id="yearFilterSelect" onchange="loadMapData()">
+      <option value="">All Est. Years</option>
+      <option value="year:2026">Opened 2026</option>
+      <option value="min:2025">Opened 2025–2026</option>
+      <option value="min:2024">Opened 2024–2026</option>
+      <option value="min:2020">Opened 2020+</option>
+    </select>
     <label style="display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted);cursor:pointer;">
       <input id="clusterToggle" type="checkbox" checked onchange="loadMapData()" /> Cluster
     </label>
-    <button id="nearMeBtn" class="secondary" onclick="activateNearMe()">📍 Near Me</button>
-    <select id="radiusSelect" onchange="onRadiusChange()">
-      <option value="">All Distances</option>
-      <option value="10">Within 10 km</option>
-      <option value="25">Within 25 km</option>
-      <option value="50">Within 50 km</option>
-      <option value="100">Within 100 km</option>
-    </select>
     <input id="searchInput" type="text" placeholder="Search name, AISHE, university..." />
     <button class="ok" onclick="exportStateMyMaps()">Export My Maps CSV/KML</button>
-    <button class="secondary" onclick="document.getElementById('naacFileInput').click()">Import NAAC CSV/XLSX</button>
-    <button class="secondary" onclick="syncLiveNirf()">Sync Live NIRF</button>
     <button class="secondary" onclick="runLiveGeocode()">Live Geocode (25)</button>
-    <input id="naacFileInput" type="file" accept=".csv,.xlsx,.xls" style="display:none" onchange="uploadNaacFile(this)" />
+    <button class="secondary" onclick="openParentVerificationModal()" title="Verification Guide — Universal Critical Steps & Course-Specific Checks (All Stakeholders)">🛡️ Verification Guide</button>
+    <button class="secondary" onclick="openDataSourcesGuideModal()" title="Step-by-Step Guide for All 22 Data Sources (All Stakeholders)">📚 22 Data Sources</button>
     <div class="tabs">
       <button class="tab-btn active" onclick="switchTab('map', this)">Map</button>
       <button class="tab-btn" onclick="switchTab('review', this)">HIL Review Queue</button>
-      <button class="tab-btn" onclick="switchTab('duplicates', this)">Duplicates</button>
     </div>
   </div>
 
@@ -219,11 +227,28 @@
         center: { lat: 20.5937, lng: 78.9629 },
         zoom: 5,
         mapTypeControl: true,
-        streetViewControl: true,
+        streetViewControl: false,
         fullscreenControl: true,
         styles: theme === 'light' ? [] : DARK_MAP_STYLE
       });
       gInfoWindow = new google.maps.InfoWindow();
+    }
+
+    function openPinnedStreetView(lat, lng) {
+      if (useGoogleMaps && gMap && window.google?.maps?.StreetViewService) {
+        const svService = new google.maps.StreetViewService();
+        svService.getPanorama({ location: { lat: Number(lat), lng: Number(lng) }, radius: 1000 }, (data, status) => {
+          if (status === 'OK' && data?.location?.pano) {
+            const sv = gMap.getStreetView();
+            sv.setPano(data.location.pano);
+            sv.setVisible(true);
+          } else {
+            toast('No Street View coverage within 1 km of this campus.');
+          }
+        });
+        return;
+      }
+      window.open(`https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}`, '_blank');
     }
 
     function applyTheme(theme) {
@@ -244,11 +269,12 @@
 
     const PALETTE = ['#fb7185', '#38bdf8', '#34d399', '#fbbf24', '#c084fc', '#22d3ee', '#f472b6', '#a3e635', '#fb923c', '#818cf8'];
 
-    function toast(msg) {
+    function toast(msg, durationMs = 3500) {
       const el = document.getElementById('toast');
       el.textContent = msg;
       el.style.display = 'block';
-      setTimeout(() => { el.style.display = 'none'; }, 3500);
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => { el.style.display = 'none'; }, durationMs);
     }
 
     function switchTab(tab, btn) {
@@ -281,40 +307,11 @@
       `;
       loadQuota();
 
-      const stateSel = document.getElementById('stateSelect');
-      const prevState = stateSel.value;
-      stateSel.innerHTML = '<option value="">All States (select to filter)</option>';
-      filtersRes.states.forEach(st => {
-        const name = typeof st === 'string' ? st : st.name;
-        const label = typeof st === 'string' ? st : `${st.name} (${st.mapping_status})`;
-        const opt = document.createElement('option');
-        opt.value = name;
-        opt.textContent = label;
-        stateSel.appendChild(opt);
-      });
-      if (prevState) stateSel.value = prevState;
-
-      if (!stateSel.dataset.bound) {
-        stateSel.dataset.bound = '1';
-        const distSel = document.getElementById('districtSelect');
-        stateSel.addEventListener('change', async () => {
-          distSel.innerHTML = '<option value="">All Districts</option>';
-          if (stateSel.value) {
-            const dRes = await fetch('/api/filters?state=' + encodeURIComponent(stateSel.value)).then(r => r.json());
-            dRes.districts.forEach(d => {
-              const name = typeof d === 'string' ? d : d.name;
-              const label = typeof d === 'string' ? d : `${d.name} (${d.mapping_status})`;
-              const opt = document.createElement('option');
-              opt.value = name;
-              opt.textContent = label;
-              distSel.appendChild(opt);
-            });
-          }
-          loadMapData();
-        });
-        distSel.addEventListener('change', () => loadMapData());
+      const searchEl = document.getElementById('searchInput');
+      if (searchEl && !searchEl.dataset.bound) {
+        searchEl.dataset.bound = '1';
         let searchTimer = null;
-        document.getElementById('searchInput').addEventListener('input', () => {
+        searchEl.addEventListener('input', () => {
           clearTimeout(searchTimer);
           searchTimer = setTimeout(() => loadMapData(), 250);
         });
@@ -343,6 +340,15 @@
         if (r.status === 'geocoded') return { label: 'Verified / Geocoded', color: '#059669' };
         if (r.geocode_source === 'district_centroid') return { label: 'District Centroid (Needs Review)', color: '#9333ea' };
         return { label: 'Low Confidence (Needs Review)', color: '#d97706' };
+      }
+      if (colorBy === 'disclosure') {
+        const hasNaacOrNirf = Boolean(r.naac_grade) || entries.length > 0;
+        if (hasNaacOrNirf) return { label: 'Accredited (NAAC / NIRF)', color: '#64748b' };
+        if (r.governance_verified_status === 'hil_verified' || (r.governance_source_type && r.governance_source_type !== 'NAME_PREFIX')) {
+          return { label: 'Unrated · Disclosure Verified', color: '#10b981' };
+        }
+        if (r.trust_name) return { label: 'Unrated · Trust Seeded Only', color: '#38bdf8' };
+        return { label: 'Unrated · No Disclosure Yet', color: '#f59e0b' };
       }
       if (colorBy === 'naac') {
         const g = (r.naac_grade || '').toUpperCase().trim();
@@ -383,14 +389,17 @@
     let lastLoadedRows = [];
     let activeLegendFilter = 'NAAC A++';
 
-    function renderLegend(countsMap, colorBy) {
+    function renderLegend(countsMap, colorBy, latestNirfYear = 2025) {
+      const hasNaac2026 = lastLoadedRows.some(r => String(r.naac_declared || '').includes('2026'));
+      const naacYearLabel = hasNaac2026 ? '2026' : '2025';
       const titleMap = {
         status: 'Legend — Verification Status',
         university: 'Legend — University',
         management: 'Legend — Management',
-        naac: 'Legend — NAAC Grade',
-        nirf: 'Legend — NIRF Rank Band',
-        nirf_cat: 'Legend — NIRF Category'
+        naac: `Legend — NAAC Grade (${naacYearLabel})`,
+        disclosure: 'Legend — Unrated / Non-NAAC Disclosure',
+        nirf: `Legend — NIRF Rank Band (${latestNirfYear})`,
+        nirf_cat: `Legend — NIRF Category (${latestNirfYear})`
       };
       const entries = [...countsMap.entries()].sort((a, b) => {
         if (colorBy === 'naac') {
@@ -486,25 +495,71 @@
         }).join('');
       }
       const distBadge = r.distance_km != null ? ` · <b>${r.distance_km} km away</b>` : '';
+      const estYear = r.year_of_establishment ? ` · Est. <b>${r.year_of_establishment}</b>` : '';
+      const trustLine = r.trust_name
+        ? `<b>Trust / Body:</b> ${r.trust_name}${r.trust_reg_no ? ` (Reg: ${r.trust_reg_no})` : ''}<br/>`
+        : '';
+      const actLine = r.state_act_name ? `<b>State Act:</b> ${r.state_act_name}<br/>` : '';
+      const taxBadges = [
+        r.tax_exempt_12a && r.tax_exempt_12a !== 'Unknown' ? `12A: ${r.tax_exempt_12a}` : '',
+        r.tax_exempt_80g && r.tax_exempt_80g !== 'Unknown' ? `80G: ${r.tax_exempt_80g}` : '',
+        r.darpan_id ? `Darpan: ${r.darpan_id}` : '',
+      ].filter(Boolean).join(' · ');
+      const matchedCouncils = Array.isArray(r.matched_councils) ? r.matched_councils : [];
+      const cachedApprovals = Array.isArray(r.council_approvals) ? r.council_approvals : [];
+      const matchedCodesJson = JSON.stringify(matchedCouncils.map(m => m.code)).replace(/"/g, '&quot;');
+      const safeCollegeName = String(r.clean_name || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;');
+      const approvalsHtml = cachedApprovals.length
+        ? `<div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:4px">
+            ${cachedApprovals.slice(0, 4).map(a => {
+              const isBad = /withdraw|unapproved|under process/i.test(a.approval_status || '');
+              const bg = isBad ? '#fee2e2;color:#991b1b;border:1px solid #fca5a5' : '#dcfce7;color:#166534;border:1px solid #86efac';
+              return `<span style="padding:1px 6px;border-radius:4px;font-size:10px;font-weight:600;background:${bg}">${a.council_code}${a.course_name ? ' · ' + a.course_name : ''}: ${a.approval_status}${a.academic_year ? ' (' + a.academic_year + ')' : ''}</span>`;
+            }).join('')}
+          </div>`
+        : '';
+      const councilBox = (matchedCouncils.length || cachedApprovals.length)
+        ? `<div style="margin:6px 0;padding:6px 8px;background:#fffbeb;border:1px solid #f59e0b;border-radius:6px;font-size:11px;color:#78350f">
+            <b>🛡️ Council Check${matchedCouncils.length ? ` (${matchedCouncils.map(m => m.stream).join(', ')})` : ''}:</b>
+            ${matchedCouncils.length ? `Verify directly on ${matchedCouncils.map(m => `<a href="${m.url}" target="_blank" rel="noopener noreferrer" style="font-weight:700;color:#b45309">${m.domain} ↗</a>`).join(' · ')}` : 'Cached council records:'}
+            ${approvalsHtml}
+            <div style="margin-top:2px;color:#92400e">Never rely on "Applied for Approval" or "Under Process" in brochures.</div>
+          </div>`
+        : '';
       return `
         <div style="min-width:220px;color:#0f172a">
           <b>${r.clean_name}</b><br/>
-          <small>AISHE: ${r.aishe_code} | ${r.status} (${r.geocode_source}, ${r.confidence})${distBadge}</small><br/>
+          <small>AISHE: ${r.aishe_code} | ${r.status} (${r.geocode_source}, ${r.confidence})${estYear}${distBadge}</small><br/>
           <hr style="margin:6px 0"/>
+          ${councilBox}${trustLine}${actLine}${taxBadges ? `<small style="color:#047857;font-weight:600">${taxBadges}</small><br/>` : ''}
           <b>University:</b> ${r.university_name || 'N/A'}<br/>
           <b>District:</b> ${r.district || 'N/A'}, ${r.state}<br/>
           <b>Management:</b> ${r.management || 'N/A'}<br/>
           <b>NIRF:</b> ${nirfHtml}<br/>
-          <b>NAAC:</b> ${r.naac_grade ? `Grade ${r.naac_grade}${r.naac_cgpa ? ' (CGPA ' + r.naac_cgpa + ')' : ''}${r.naac_cycle ? ' · Cycle ' + r.naac_cycle : ''}${r.naac_declared ? ' · ' + r.naac_declared : ''}` : 'Not imported'} · <a href="https://assessmentonline.naac.gov.in/public/index.php/hei_dashboard" target="_blank">NAAC HEI Dashboard ↗</a><br/>
+          <b>NAAC:</b> ${r.naac_grade ? `Grade ${r.naac_grade}${r.naac_cgpa ? ' (CGPA ' + r.naac_cgpa + ')' : ''}${r.naac_cycle ? ' · Cycle ' + r.naac_cycle : ''}${r.naac_declared ? ' · ' + r.naac_declared : ''}` : 'Not imported'} · <a href="https://naac.gov.in/index.php/en/2-uncategorised/32-accreditation-status" target="_blank">NAAC Status ↗</a><br/>
           <b>Address:</b> ${r.formatted_address || 'N/A'}<br/>
           ${r.website ? `<a href="${r.website.startsWith('http') ? r.website : 'https://' + r.website}" target="_blank">Website</a> | ` : ''}
           <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.clean_name + ' ' + (r.district || '') + ' ' + r.state)}" target="_blank">Google Maps</a> |
-          <a href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${r.lat},${r.lng}" target="_blank">3D Street View ↗</a>
-          <div style="margin-top:6px">
+          <a href="#" onclick="openPinnedStreetView(${r.lat}, ${r.lng}); return false;">3D Street View</a>
+          <div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">
+            <button style="padding:3px 8px;font-size:11px" onclick="openGovernanceModal('${r.aishe_code}')">🏛️ Governance & Trust</button>
+            <button style="padding:3px 8px;font-size:11px" onclick="openStakeholderModal('${r.aishe_code}')">🌐 Role Lenses</button>
             <button style="padding:3px 8px;font-size:11px" onclick="loadAiInsight('${r.aishe_code}')">✨ AI Review Summary</button>
-            <div id="insight_${r.aishe_code}" style="margin-top:5px;font-size:11px;color:#334155;white-space:pre-wrap"></div>
           </div>
+          <div id="insight_${r.aishe_code}" style="margin-top:5px;font-size:11px;color:#334155;white-space:pre-wrap"></div>
         </div>`;
+    }
+
+    const _pinSvgCache = new Map();
+    function makePinSvgUrl(color) {
+      if (_pinSvgCache.has(color)) return _pinSvgCache.get(color);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="26" height="36" viewBox="0 0 26 36">
+        <path d="M13 1C6.4 1 1 6.4 1 13c0 8.8 12 22 12 22s12-13.2 12-22C25 6.4 19.6 1 13 1z" fill="${color}" stroke="#ffffff" stroke-width="1.8"/>
+        <circle cx="13" cy="13" r="4.8" fill="#0f172a" fill-opacity="0.35"/>
+      </svg>`;
+      const url = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+      _pinSvgCache.set(color, url);
+      return url;
     }
 
     function renderMapMarkers(fit = true) {
@@ -538,12 +593,9 @@
             position: pos,
             title: r.clean_name,
             icon: {
-              path: google.maps.SymbolPath.CIRCLE,
-              scale: 7.5,
-              fillColor: color,
-              fillOpacity: 0.94,
-              strokeColor: '#ffffff',
-              strokeWeight: 1.8
+              url: makePinSvgUrl(color),
+              scaledSize: new google.maps.Size(22, 30),
+              anchor: new google.maps.Point(11, 30)
             }
           });
           marker._catColor = color;
@@ -592,7 +644,7 @@
           };
           gClusterer = new markerClusterer.MarkerClusterer({ map: gMap, markers: gMarkers, renderer });
         }
-        renderLegend(legendCounts, colorBy);
+        renderLegend(legendCounts, colorBy, latestNirfYear);
         if (fit && gMarkers.length > 0) gMap.fitBounds(gBounds);
         return;
       }
@@ -612,15 +664,20 @@
         legendCounts.get(label).count++;
         if (activeLegendFilter && label !== activeLegendFilter) continue;
 
-        const marker = L.circleMarker([r.lat, r.lng], {
-          radius: 8, fillColor: color, color: '#ffffff', weight: 2, fillOpacity: 0.95,
+        const marker = L.marker([r.lat, r.lng], {
+          icon: L.icon({
+            iconUrl: makePinSvgUrl(color),
+            iconSize: [22, 30],
+            iconAnchor: [11, 30],
+            popupAnchor: [0, -28]
+          }),
           collegeDistrict: r.district
         });
         marker.bindPopup(buildPopupHtml(r));
         targetLayer.addLayer(marker);
         bounds.push([r.lat, r.lng]);
       }
-      renderLegend(legendCounts, colorBy);
+      renderLegend(legendCounts, colorBy, latestNirfYear);
       if (fit && bounds.length > 0) map.fitBounds(bounds, { padding: [30, 30] });
     }
 
@@ -634,7 +691,7 @@
         (pos) => {
           userLocation = { lat: pos.coords.latitude, lng: pos.coords.longitude };
           const radSel = document.getElementById('radiusSelect');
-          if (!radSel.value) radSel.value = '25';
+          if (!radSel.value) radSel.value = '50';
           loadMapData();
         },
         (err) => toast('Location access denied: ' + err.message),
@@ -660,15 +717,18 @@
     }
 
     async function loadMapData() {
-      const stateVal = document.getElementById('stateSelect').value;
-      const districtVal = document.getElementById('districtSelect').value;
+      const stateVal = document.getElementById('stateSelect')?.value || '';
+      const districtVal = document.getElementById('districtSelect')?.value || '';
       const radiusKm = Number(document.getElementById('radiusSelect').value || 0);
+      const yearVal = document.getElementById('yearFilterSelect').value;
       const params = new URLSearchParams({
         state: stateVal,
         district: districtVal,
         q: document.getElementById('searchInput').value,
         limit: '50000'
       });
+      if (yearVal.startsWith('year:')) params.set('year', yearVal.slice(5));
+      if (yearVal.startsWith('min:')) params.set('minYear', yearVal.slice(4));
       if (userLocation && radiusKm > 0) {
         params.set('lat', String(userLocation.lat));
         params.set('lng', String(userLocation.lng));
@@ -758,13 +818,79 @@
       toast(`Loaded ${data.count} mapped colleges`);
     }
 
+    async function reviewCommunitySubmission(id, action) {
+      const pinEl = document.getElementById('adminHilPinInput');
+      const adminPin = pinEl ? pinEl.value.trim() : '';
+      const reviewNotes = action === 'reject' ? (prompt('Optional rejection reason:') || '') : '';
+      const res = await fetch(`/api/verifications/${id}/review`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          ...(adminPin ? { 'x-admin-pin': adminPin } : {}),
+        },
+        body: JSON.stringify({ action, review_notes: reviewNotes, ...(adminPin ? { admin_pin: adminPin } : {}) }),
+      }).then(r => r.json());
+      if (res.ok) {
+        toast(`Submission #${id} ${res.status}`);
+        loadReviewQueue('review');
+      } else {
+        toast(res.error || 'Review action failed');
+      }
+    }
+
     async function loadReviewQueue(mode) {
-      const state = document.getElementById('stateSelect').value;
-      const data = await fetch(`/api/review-queue?mode=${mode}&state=${encodeURIComponent(state)}&limit=100`).then(r => r.json());
+      const state = document.getElementById('stateSelect')?.value || '';
       const target = document.getElementById(mode === 'review' ? 'reviewView' : 'duplicatesView');
 
+      let communityHtml = '';
+      if (mode === 'review') {
+        const comm = await fetch('/api/verifications/queue?status=pending').then(r => r.json()).catch(() => ({ rows: [] }));
+        const cRows = Array.isArray(comm.rows) ? comm.rows : [];
+        communityHtml = `
+          <div style="margin-bottom:20px;padding:12px;background:var(--panel);border:1px solid var(--border);border-radius:8px">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+              <h3 style="margin:0">📥 Community Verification Submissions (${cRows.length} Pending HIL)</h3>
+              ${comm.admin_pin_required ? `<input id="adminHilPinInput" type="password" placeholder="Admin PIN (required)" style="font-size:12px;padding:4px 8px;width:160px" />` : ''}
+            </div>
+            ${cRows.length ? `
+              <table>
+                <thead><tr><th>Institution</th><th>Source</th><th>Contributor</th><th>Finding & Source URL</th><th>Proof</th><th>Actions</th></tr></thead>
+                <tbody>
+                  ${cRows.map(cv => `
+                    <tr>
+                      <td><b>${cv.clean_name || cv.aishe_code}</b><br/><small style="color:var(--muted)">${cv.aishe_code} · ${cv.district || ''}, ${cv.state || ''}</small></td>
+                      <td><b>${cv.source_code}</b></td>
+                      <td>${cv.contributor_role}${cv.contributor_name ? `<br/><small>${cv.contributor_name}</small>` : ''}</td>
+                      <td>
+                        <div>${cv.submitted_value}</div>
+                        <a href="${cv.source_url}" target="_blank" rel="noopener noreferrer" style="font-size:11px;color:var(--accent)">Official Source ↗</a>
+                        ${cv.notes ? `<div style="font-size:11px;color:var(--muted)">${cv.notes}</div>` : ''}
+                      </td>
+                      <td>
+                        ${cv.evidence_path ? (
+                          String(cv.evidence_mime || '').startsWith('image/')
+                            ? `<a href="/api/evidence/${cv.id}" target="_blank"><img src="/api/evidence/${cv.id}" alt="Proof" style="max-width:90px;max-height:56px;border-radius:4px;border:1px solid var(--border)" /></a>`
+                            : `<a href="/api/evidence/${cv.id}" target="_blank" style="font-size:12px">📄 ${cv.evidence_filename || 'View PDF'} ↗</a>`
+                        ) : '<span style="color:var(--muted);font-size:11px">No file</span>'}
+                      </td>
+                      <td>
+                        <div style="display:flex;gap:6px;flex-wrap:wrap">
+                          <button class="ok" style="padding:4px 8px;font-size:11px" onclick="reviewCommunitySubmission(${cv.id}, 'approve')">✅ Approve</button>
+                          <button class="danger" style="padding:4px 8px;font-size:11px" onclick="reviewCommunitySubmission(${cv.id}, 'reject')">❌ Reject</button>
+                        </div>
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            ` : `<p style="margin:4px 0 0 0;color:var(--muted);font-size:12px">No pending community verification submissions.</p>`}
+          </div>`;
+      }
+
+      const data = await fetch(`/api/review-queue?mode=${mode}&state=${encodeURIComponent(state)}&limit=100`).then(r => r.json());
+
       if (!data.rows.length) {
-        target.innerHTML = `<p style="color:var(--muted)">No items in ${mode} queue for the current filter.</p>`;
+        target.innerHTML = `${communityHtml}<p style="color:var(--muted)">No items in ${mode} geocode queue for the current filter.</p>`;
         return;
       }
 
@@ -819,6 +945,7 @@
         target.innerHTML = flaggedHtml + auditHtml;
       } else {
         target.innerHTML = `
+          ${communityHtml}
           <h3>Human-in-the-Loop (HIL) Review Queue (${data.rows.length})</h3>
           <table>
             <thead><tr><th>AISHE & Source</th><th>Excel Raw & Parsed Provenance</th><th>University & District</th><th>Geocoder Match</th><th>Coordinates & Approve</th></tr></thead>
@@ -918,7 +1045,7 @@
     }
 
     async function exportStateMyMaps() {
-      const state = document.getElementById('stateSelect').value;
+      const state = document.getElementById('stateSelect')?.value || '';
       const res = await fetch('/api/export', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ state })
@@ -963,23 +1090,25 @@
       reader.readAsDataURL(file);
     }
 
-    async function syncLiveNirf() {
-      const state = document.getElementById('stateSelect').value;
-      toast(`Syncing live NIRF 2025 (${state || 'All India'})...`);
+    async function syncLiveNirf(targetYear = 2026) {
+      const state = document.getElementById('stateSelect')?.value || '';
+      toast(`Checking 2026 updates (NIRF & NAAC)...`);
       const res = await fetch('/api/sync/nirf', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ year: 2025, state })
+        body: JSON.stringify({ year: targetYear, state })
       }).then(r => r.json());
-      if (res.ok) {
-        toast(`NIRF synced: ${res.totalFetched} stored, ${res.totalMatched} matched`);
+      if (res.ok && res.totalFetched > 0) {
+        toast(`NIRF ${targetYear} synced: ${res.totalFetched} stored, ${res.totalMatched} matched. NAAC updates on a rolling cycle—use "Import NAAC CSV/XLSX" for new grades.`, 7000);
         loadMapData();
+      } else if (res.ok) {
+        toast(`No new NIRF ${targetYear} rankings published yet (showing 2025; NIRF releases annually Aug–Sep). NAAC updates on a rolling cycle—use "Import NAAC CSV/XLSX" for latest grades.`, 8000);
       } else {
-        toast(res.error || 'NIRF sync failed');
+        toast(res.error || 'Sync 2026 failed');
       }
     }
 
     async function runLiveGeocode() {
-      const state = document.getElementById('stateSelect').value;
+      const state = document.getElementById('stateSelect')?.value || '';
       toast(`Running live geocode batch (${state || 'All India'}, limit 25)...`);
       const res = await fetch('/api/geocode/run', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -1021,6 +1150,684 @@
       }
     }
 
+    async function openGovernanceModal(aishe) {
+      let modal = document.getElementById('govModal');
+      if (!modal) {
+        modal = document.createElement('div');
+        modal.id = 'govModal';
+        modal.style.cssText = 'position:fixed;inset:0;background:rgba(2,6,23,0.75);z-index:10000;display:flex;align-items:center;justify-content:center;padding:16px;';
+        document.body.appendChild(modal);
+      }
+      modal.style.display = 'flex';
+      modal.innerHTML = `<div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:720px;width:100%;max-height:88vh;overflow:auto;padding:18px;">Loading governance details for ${aishe}...</div>`;
+      const [data] = await Promise.all([
+        fetch('/api/governance/' + encodeURIComponent(aishe)).then(r => r.json()),
+        getVerificationRuleData(),
+      ]);
+      if (data.error) {
+        modal.innerHTML = `<div style="background:var(--panel);padding:18px;border-radius:10px">${data.error} <button onclick="document.getElementById('govModal').style.display='none'">Close</button></div>`;
+        return;
+      }
+      const c = data.college;
+      const g = data.governance || {};
+      const trustees = Array.isArray(g.trustees) ? g.trustees : [];
+      const trusteesHtml = trustees.length
+        ? `<table style="width:100%;font-size:12px;margin-top:6px"><tr><th>Name</th><th>Role</th><th>Details</th></tr>${trustees.map(t => `<tr><td>${t.name || ''}</td><td>${t.role || ''}</td><td>${t.qualification || ''}</td></tr>`).join('')}</table>`
+        : '<div style="color:var(--muted);font-size:12px">No trustees extracted yet. Scan Mandatory Disclosure or upload PDF below.</div>';
+
+      modal.innerHTML = `
+        <div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:740px;width:100%;max-height:88vh;overflow:auto;padding:18px;font-size:13px;">
+          <div style="display:flex;justify-content:space-between;align-items:start;gap:12px">
+            <div>
+              <h3 style="margin:0 0 4px 0">${c.clean_name}</h3>
+              <div style="color:var(--muted);font-size:12px">AISHE: ${c.aishe_code} · Est. ${c.year_of_establishment || 'N/A'} · ${c.management || 'N/A'} · ${c.district}, ${c.state}</div>
+            </div>
+            <button class="secondary" onclick="document.getElementById('govModal').style.display='none'">✕ Close</button>
+          </div>
+          <hr style="border-color:var(--border);margin:10px 0"/>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px">
+            <button onclick="discoverGovernance('${c.aishe_code}', 'AICTE_MANDATORY_DISCLOSURE')">🔍 Scan Website (Mandatory Disclosure)</button>
+            <button class="secondary" onclick="discoverGovernance('${c.aishe_code}', 'NAAC_SSR')">📄 Scan Website (NAAC SSR)</button>
+            <label class="secondary" style="padding:6px 10px;border-radius:6px;border:1px solid var(--border);cursor:pointer;font-size:12px">
+              📤 Upload Disclosure / Act / SSR PDF
+              <input type="file" accept=".pdf" style="display:none" onchange="uploadGovernancePdf('${c.aishe_code}', this)" />
+            </label>
+            <select id="govUploadType" style="font-size:12px">
+              <option value="AICTE_MD">PDF Type: AICTE Mandatory Disclosure</option>
+              <option value="STATE_ACT">PDF Type: State Act (Univ)</option>
+              <option value="NAAC_SSR">PDF Type: NAAC SSR</option>
+            </select>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+            <div><label style="font-size:11px;color:var(--muted)">Trust / Society / Sponsoring Body</label><input id="govEntityName" style="width:100%" value="${(g.entity_name || '').replace(/"/g, '&quot;')}" /></div>
+            <div><label style="font-size:11px;color:var(--muted)">Entity Type</label><input id="govEntityType" style="width:100%" value="${(g.entity_type || '').replace(/"/g, '&quot;')}" /></div>
+            <div><label style="font-size:11px;color:var(--muted)">Registration Number</label><input id="govRegNo" style="width:100%" value="${(g.registration_number || '').replace(/"/g, '&quot;')}" /></div>
+            <div><label style="font-size:11px;color:var(--muted)">Registration Date</label><input id="govRegDate" style="width:100%" value="${(g.registration_date || '').replace(/"/g, '&quot;')}" /></div>
+            <div><label style="font-size:11px;color:var(--muted)">State Act Name (Private Univ)</label><input id="govStateAct" style="width:100%" value="${(g.state_act_name || '').replace(/"/g, '&quot;')}" /></div>
+            <div><label style="font-size:11px;color:var(--muted)">NGO Darpan ID</label><input id="govDarpanId" style="width:100%" value="${(g.darpan_id || '').replace(/"/g, '&quot;')}" /></div>
+            <div><label style="font-size:11px;color:var(--muted)">12A Status</label><input id="gov12a" style="width:100%" value="${(g.tax_exempt_12a || 'Unknown').replace(/"/g, '&quot;')}" /></div>
+            <div><label style="font-size:11px;color:var(--muted)">80G Status</label><input id="gov80g" style="width:100%" value="${(g.tax_exempt_80g || 'Unknown').replace(/"/g, '&quot;')}" /></div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px">
+            <button class="ok" onclick="saveGovernanceHil('${c.aishe_code}')">💾 Save Verified Governance</button>
+            <a href="https://ngodarpan.gov.in/#/search-ngo" target="_blank" style="font-size:12px">NGO Darpan Search ↗</a>
+            <a href="https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/exempted-institutions" target="_blank" style="font-size:12px">IT Exempted Institutions ↗</a>
+            ${g.source_url ? `<a href="${g.source_url}" target="_blank" style="font-size:12px">Source Document ↗</a>` : ''}
+          </div>
+          <h4 style="margin:10px 0 4px 0">Trustees / Governing Council (${trustees.length})</h4>
+          ${trusteesHtml}
+          ${g.governance_summary ? `<h4 style="margin:10px 0 4px 0">NAAC Section 6 (Governance & Management)</h4><div style="font-size:12px;color:var(--muted);white-space:pre-wrap">${g.governance_summary}</div>` : ''}
+          ${renderCouncilApprovalsSection(c.aishe_code, data.council_approvals || [], (data.matched_councils || []).map(m => m.code))}
+        </div>`;
+    }
+
+    function renderCouncilApprovalsSection(aishe, approvals = [], matchedCodes = []) {
+      const defaultCouncil = matchedCodes[0] || 'NMC';
+      const rowsHtml = approvals.length
+        ? `<table style="width:100%;font-size:12px;margin-top:6px">
+            <tr><th>Council</th><th>Course</th><th>Year</th><th>Status</th><th>Intake</th><th>Source</th></tr>
+            ${approvals.map(a => `
+              <tr>
+                <td><b>${a.council_code}</b></td>
+                <td>${a.course_name || '—'}</td>
+                <td>${a.academic_year || '—'}</td>
+                <td><span class="badge ${/withdraw|unapproved|under process/i.test(a.approval_status || '') ? 'not_found' : 'approved'}">${a.approval_status}</span></td>
+                <td>${a.intake ?? '—'}</td>
+                <td>${a.source_type || 'IMPORT'}${a.verified_at ? ` · ${String(a.verified_at).slice(0, 10)}` : ''}</td>
+              </tr>`).join('')}
+          </table>`
+        : `<div style="color:var(--muted);font-size:12px;margin-top:4px">No cached council approval records yet. Verify on the official council site and record below.</div>`;
+
+      return `
+        <h4 style="margin:12px 0 4px 0">Cached Statutory Council Approvals (${approvals.length})</h4>
+        ${rowsHtml}
+        <div style="margin-top:8px;padding:10px;background:var(--subpanel);border:1px solid var(--border);border-radius:6px">
+          <div style="font-size:12px;font-weight:600;margin-bottom:6px">Record Official Council Check (HIL)</div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px">
+            <select id="hilCouncilCode">
+              ${['UGC_GENERAL', 'AICTE', 'NMC', 'DCI', 'AYUSH', 'INC', 'BCI', 'PCI', 'COA', 'NCTE', 'ICAR', 'UGC_DEB'].map(c => `<option value="${c}" ${c === defaultCouncil ? 'selected' : ''}>${c}</option>`).join('')}
+            </select>
+            <input id="hilCouncilCourse" placeholder="Course (e.g. B.Pharm)" />
+            <input id="hilCouncilYear" placeholder="Year (e.g. 2026-27)" value="2026-27" />
+            <select id="hilCouncilStatus">
+              <option value="Approved">Approved (Active)</option>
+              <option value="Conditional">Conditional</option>
+              <option value="Under Process (Unapproved)">Under Process (Unapproved)</option>
+              <option value="Withdrawn">Withdrawn</option>
+            </select>
+            <input id="hilCouncilIntake" type="number" placeholder="Intake (optional)" />
+            <button class="ok" onclick="saveCouncilApprovalHil('${aishe}')">💾 Save Check</button>
+          </div>
+        </div>`;
+    }
+
+    async function saveCouncilApprovalHil(aishe) {
+      const payload = {
+        aishe_code: aishe,
+        council_code: document.getElementById('hilCouncilCode').value,
+        course_name: document.getElementById('hilCouncilCourse').value,
+        academic_year: document.getElementById('hilCouncilYear').value,
+        approval_status: document.getElementById('hilCouncilStatus').value,
+        intake: document.getElementById('hilCouncilIntake').value,
+      };
+      const res = await fetch('/api/councils/verify', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(r => r.json());
+      if (res.ok) {
+        toast('Council check saved!');
+        openGovernanceModal(aishe);
+        loadMapData();
+      } else {
+        toast(res.error || 'Failed to save council check');
+      }
+    }
+
+    let _cachedVerificationData = null;
+    async function getVerificationRuleData() {
+      if (_cachedVerificationData) return _cachedVerificationData;
+      try {
+        _cachedVerificationData = await fetch('/api/councils/verification-rule').then(r => r.json());
+      } catch (_) {
+        _cachedVerificationData = {
+          rule: {
+            title: 'Quick Verification Rule for Parents',
+            warning: 'Never take a college brochure\'s phrase "Applied for Approval" or "Under Process" at face value. Before paying an admission fee for any course or stream:',
+            checklist: [
+              'The college name appears on the approved list.',
+              'The specific course (e.g., B.Pharm vs. Pharm.D, or 3-year vs. 5-year LL.B.) is explicitly approved.',
+              'The approval status is active/valid for the batch your child is joining (since approvals are renewed periodically and can be withdrawn for non-compliance).'
+            ]
+          },
+          councils: [
+            { code: 'NMC', stream: 'Medical', council_name: 'National Medical Commission (NMC)', domain: 'nmc.org.in', url: 'https://www.nmc.org.in', example_courses: 'MBBS, MD, MS, DM, M.Ch' },
+            { code: 'BCI', stream: 'Law', council_name: 'Bar Council of India (BCI)', domain: 'barcouncilofindia.org', url: 'https://www.barcouncilofindia.org', example_courses: '3-year LL.B., 5-year Integrated LL.B., LL.M.' },
+            { code: 'PCI', stream: 'Pharmacy', council_name: 'Pharmacy Council of India (PCI)', domain: 'pci.nic.in', url: 'https://www.pci.nic.in', example_courses: 'D.Pharm, B.Pharm, Pharm.D, M.Pharm' },
+            { code: 'COA', stream: 'Architecture', council_name: 'Council of Architecture (COA)', domain: 'coa.gov.in', url: 'https://www.coa.gov.in', example_courses: 'B.Arch, M.Arch' },
+            { code: 'NCTE', stream: 'Teacher Education', council_name: 'National Council for Teacher Education (NCTE)', domain: 'ncte.gov.in', url: 'https://ncte.gov.in', example_courses: 'B.Ed, D.El.Ed, M.Ed, B.P.Ed' }
+          ],
+          universal_steps: [],
+          course_guides: []
+        };
+      }
+      return _cachedVerificationData;
+    }
+
+    function filterCourseGuides(query) {
+      const q = String(query || '').trim().toLowerCase();
+      document.querySelectorAll('.course-guide-card').forEach(card => {
+        const hay = (card.getAttribute('data-search') || '').toLowerCase();
+        card.style.display = !q || hay.includes(q) ? 'block' : 'none';
+      });
+    }
+
+    function renderParentVerificationBlock(highlightCodes = [], collegeName = '') {
+      const highlightSet = new Set(Array.isArray(highlightCodes) ? highlightCodes : []);
+      const data = _cachedVerificationData || {};
+      const universalSteps = Array.isArray(data.universal_steps) ? data.universal_steps : [];
+      const courseGuides = Array.isArray(data.course_guides) && data.course_guides.length
+        ? data.course_guides
+        : (data.councils || []).map(c => ({
+            code: c.code,
+            stream: c.stream,
+            authority: c.council_name,
+            domain: c.domain,
+            url: c.url,
+            courses: c.example_courses,
+            what_to_verify: [
+              'College name appears on the official approved list.',
+              'Specific course is explicitly approved.',
+              'Approval is active/valid for the joining batch.'
+            ]
+          }));
+
+      return `
+        <div style="margin-top:14px;padding:12px;background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.45);border-radius:8px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px">
+            <h4 style="margin:0;color:#fbbf24">🛡️ Universal Verification Guide (All Courses & Stakeholders)</h4>
+            ${highlightSet.size ? `<span class="badge needs_review">Matched Stream: ${[...highlightSet].join(', ')}</span>` : ''}
+          </div>
+          ${collegeName ? `<div style="font-size:12px;color:var(--muted);margin-bottom:6px">Checking: <b>${collegeName}</b></div>` : ''}
+          <div style="font-size:12px;line-height:1.5;margin-bottom:10px;padding:8px 10px;background:rgba(239,68,68,0.12);border-left:3px solid #ef4444;border-radius:4px">
+            <b>Golden Rule:</b> Never take a brochure or website phrase <b>"Applied for Approval"</b>, <b>"Affiliation Under Process"</b>, or <b>"Recognition Awaited"</b> at face value. When a source is not yet automatically verified in Atlas, verify directly on official portals using the steps below.
+          </div>
+
+          ${universalSteps.length ? `
+            <div style="font-size:13px;font-weight:700;margin:10px 0 6px 0;color:var(--text)">Part 1: Critical Verification Steps (Applicable to ALL Courses)</div>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px">
+              ${universalSteps.map(step => `
+                <div style="padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:6px">
+                  <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;font-weight:600;font-size:12px;color:#fbbf24">
+                    <input type="checkbox" style="margin-top:2px" />
+                    <span>Step ${step.step_number}: ${step.title}</span>
+                  </label>
+                  <div style="font-size:11px;color:var(--muted);margin:4px 0 6px 22px"><i>Why critical:</i> ${step.why_critical}</div>
+                  <div style="font-size:11px;font-weight:600;margin:0 0 3px 22px">What needs to be verified:</div>
+                  <ul style="margin:0 0 6px 36px;padding:0;font-size:11.5px;line-height:1.45">
+                    ${(step.what_to_verify || []).map(item => `<li>${item}</li>`).join('')}
+                  </ul>
+                  ${(step.red_flags && step.red_flags.length) ? `
+                    <div style="font-size:11px;color:#fca5a5;margin:4px 0 6px 22px">
+                      <b>🚩 Red Flags:</b> ${step.red_flags.join(' · ')}
+                    </div>` : ''}
+                  ${(step.official_portals && step.official_portals.length) ? `
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-left:22px">
+                      ${step.official_portals.map(p => `<a href="${p.url}" target="_blank" rel="noopener noreferrer" style="font-size:11px;color:var(--accent);text-decoration:none">${p.label} ↗</a>`).join('')}
+                    </div>` : ''}
+                </div>
+              `).join('')}
+            </div>
+          ` : ''}
+
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 6px 0">
+            <div style="font-size:13px;font-weight:700;color:var(--text)">Part 2: Course & Stream-Specific Verification (${courseGuides.length} Streams)</div>
+            <input type="text" placeholder="Filter course (e.g. B.Tech, MBBS, B.Com, LL.B, B.Ed)..." oninput="filterCourseGuides(this.value)" style="font-size:11px;padding:4px 8px;min-width:230px" />
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:8px;">
+            ${courseGuides.map(c => {
+              const active = highlightSet.has(c.code);
+              const searchBlob = `${c.code} ${c.stream} ${c.authority} ${c.courses} ${c.domain}`;
+              return `
+                <div class="course-guide-card" data-search="${searchBlob.replace(/"/g, '&quot;')}" style="padding:9px 10px;border-radius:6px;background:${active ? 'rgba(56,189,248,0.14)' : 'var(--bg)'};border:1px solid ${active ? 'var(--accent)' : 'var(--border)'}">
+                  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:6px">
+                    <b style="font-size:12px;color:${active ? '#38bdf8' : 'var(--text)'}">${c.stream}</b>
+                    <a href="${c.url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-size:11px;white-space:nowrap;text-decoration:none">${c.domain} ↗</a>
+                  </div>
+                  <div style="font-size:11px;color:var(--muted);margin-top:2px"><b>Authority:</b> ${c.authority}</div>
+                  <div style="font-size:11px;color:#cbd5e1;margin-top:2px"><b>Courses:</b> ${c.courses}</div>
+                  <div style="font-size:11px;font-weight:600;margin-top:6px;color:#fbbf24">What to verify:</div>
+                  <ul style="margin:3px 0 0 16px;padding:0;font-size:11px;line-height:1.4">
+                    ${(c.what_to_verify || []).map(v => `<li>${v}</li>`).join('')}
+                  </ul>
+                </div>`;
+            }).join('')}
+          </div>
+        </div>`;
+    }
+
+    function renderAutomatedParentScorecard(report) {
+      if (!report || !report.college) return '';
+      const c = report.college;
+      const auths = Array.isArray(report.detected_authorities) ? report.detected_authorities : [];
+      const steps = Array.isArray(report.automated_steps) ? report.automated_steps : [];
+      const fakeFlag = report.fake_university_flag || null;
+      const syncMeta = Array.isArray(report.sync_metadata) ? report.sync_metadata : [];
+      const statusBadge = (status) => {
+        if (status === 'VERIFIED') return '<span class="badge approved">✅ Verified in Atlas</span>';
+        if (status === 'WARNING') return '<span class="badge not_found">🚩 Warning</span>';
+        if (status === 'PARENT_CHECK') return '<span class="badge needs_review">📋 Manual Check</span>';
+        return '<span class="badge needs_review">⚠️ Needs Verification</span>';
+      };
+      return `
+        <div style="margin-top:12px;padding:12px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.45);border-radius:8px;">
+          ${fakeFlag ? `
+            <div style="margin-bottom:10px;padding:8px 10px;background:rgba(239,68,68,0.18);border:1px solid #ef4444;border-radius:6px;color:#fecaca;font-size:12px">
+              <b>🚩 UGC FAKE UNIVERSITY ALERT:</b> Matches UGC Fake Universities entry <b>${fakeFlag.institution_name}</b>${fakeFlag.state ? ` (${fakeFlag.state})` : ''}. Do NOT pay fees without verifying directly on <a href="${fakeFlag.source_url || 'https://www.ugc.gov.in/universitydetails/Fakeuniversity'}" target="_blank" style="color:#fca5a5">ugc.gov.in ↗</a>.
+            </div>` : ''}
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap">
+            <div>
+              <h4 style="margin:0;color:#38bdf8">⚡ Automated Verification Scorecard — ${c.clean_name}</h4>
+              <div style="font-size:11.5px;color:var(--muted);margin-top:3px">
+                AISHE: <b>${c.aishe_code}</b> · ${c.district || 'N/A'}, ${c.state}
+                ${c.university_name ? ` · Univ: <b>${c.university_name}</b>` : ''}
+                ${c.management ? ` · ${c.management}` : ''}
+              </div>
+            </div>
+            ${c.website ? `<a href="${c.website.startsWith('http') ? c.website : 'https://' + c.website}" target="_blank" rel="noopener noreferrer" style="font-size:11.5px;color:var(--accent)">Official Website ↗</a>` : ''}
+          </div>
+          ${syncMeta.length ? `
+            <div style="margin-top:6px;font-size:10.5px;color:var(--muted)">
+              Live Portal Syncs: ${syncMeta.filter(m => m.status === 'ok').slice(0, 6).map(m => `${m.portal_code} (${String(m.last_synced_at).slice(0, 10)})`).join(' · ') || 'None yet'}
+            </div>` : ''}
+          ${auths.length ? `
+            <div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11px">
+              <span style="color:var(--muted)">Detected Streams:</span>
+              ${auths.map(a => `<a href="${a.url}" target="_blank" rel="noopener noreferrer" style="padding:2px 8px;border-radius:999px;background:rgba(56,189,248,0.16);border:1px solid var(--accent);color:var(--text);text-decoration:none">${a.stream} (${a.domain}) ↗</a>`).join('')}
+            </div>` : ''}
+          <div style="display:flex;flex-direction:column;gap:6px;margin-top:10px">
+            ${steps.map(s => `
+              <div style="padding:8px 10px;background:var(--bg);border:1px solid var(--border);border-radius:6px">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+                  <b style="font-size:12px">Step ${s.step_number}: ${s.title}</b>
+                  ${statusBadge(s.status)}
+                </div>
+                <ul style="margin:4px 0 4px 16px;padding:0;font-size:11px;line-height:1.45;color:#cbd5e1">
+                  ${(s.findings || []).map(f => `<li>${f}</li>`).join('')}
+                </ul>
+                ${s.proof ? `
+                  <div style="font-size:10.5px;color:#94a3b8;margin:2px 0 4px 0">
+                    <b>Proof:</b> ${s.proof.source || 'Verified'}${s.proof.verified_at ? ` · <b>Verified at:</b> ${String(s.proof.verified_at).replace('T', ' ').slice(0, 19)}` : ''}
+                    ${s.proof.url ? ` · <a href="${s.proof.url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Source ↗</a>` : ''}
+                    ${s.proof.pdf_url && s.proof.pdf_url !== s.proof.url ? ` · <a href="${s.proof.pdf_url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">PDF Proof ↗</a>` : ''}
+                  </div>` : ''}
+                ${(s.portals && s.portals.length) ? `
+                  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:2px">
+                    ${s.portals.map(p => `<a href="${p.url}" target="_blank" rel="noopener noreferrer" style="font-size:11px;color:var(--accent);text-decoration:none">${p.label} ↗</a>`).join('')}
+                  </div>` : ''}
+              </div>
+            `).join('')}
+          </div>
+        </div>`;
+    }
+
+    async function openParentVerificationModal(highlightCodes = [], collegeName = '', aisheCode = '') {
+      let modal = document.getElementById('parentVerifyModal');
+      if (!modal) {
+        modal = document.createElement('div');
+        modal.id = 'parentVerifyModal';
+        modal.style.cssText = 'position:fixed;inset:0;background:rgba(2,6,23,0.78);z-index:10001;display:flex;align-items:center;justify-content:center;padding:16px;';
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) modal.style.display = 'none';
+        });
+        document.body.appendChild(modal);
+      }
+      modal.style.display = 'flex';
+      modal.innerHTML = `<div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:900px;width:100%;padding:18px;font-size:13px;">Loading automated verification report...</div>`;
+
+      const [_, report] = await Promise.all([
+        getVerificationRuleData(),
+        aisheCode ? fetch('/api/parent-check/' + encodeURIComponent(aisheCode)).then(r => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null),
+      ]);
+      const mergedHighlights = [...new Set([
+        ...(Array.isArray(highlightCodes) ? highlightCodes : []),
+        ...((report && Array.isArray(report.detected_authorities)) ? report.detected_authorities.map(a => a.code) : []),
+      ])];
+
+      modal.innerHTML = `
+        <div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:900px;width:100%;max-height:90vh;overflow:auto;padding:18px;font-size:13px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+            <h3 style="margin:0">🛡️ Verification Guide</h3>
+            <button class="secondary" onclick="document.getElementById('parentVerifyModal').style.display='none'">✕ Close</button>
+          </div>
+          ${renderAutomatedParentScorecard(report)}
+          ${renderParentVerificationBlock(mergedHighlights, collegeName)}
+        </div>`;
+    }
+
+    function selectStakeholderPersona(personaId) {
+      document.querySelectorAll('.stakeholder-tab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-persona') === personaId;
+        btn.style.background = active ? 'var(--accent)' : 'var(--bg)';
+        btn.style.color = active ? '#0f172a' : 'var(--text)';
+      });
+      document.querySelectorAll('.stakeholder-panel').forEach(panel => {
+        panel.style.display = panel.getAttribute('data-persona') === personaId ? 'block' : 'none';
+      });
+    }
+
+    async function openStakeholderModal(aisheCode, defaultPersona = 'students_parents_alumni') {
+      let modal = document.getElementById('stakeholderModal');
+      if (!modal) {
+        modal = document.createElement('div');
+        modal.id = 'stakeholderModal';
+        modal.style.cssText = 'position:fixed;inset:0;background:rgba(2,6,23,0.78);z-index:10002;display:flex;align-items:center;justify-content:center;padding:16px;';
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) modal.style.display = 'none';
+        });
+        document.body.appendChild(modal);
+      }
+      modal.style.display = 'flex';
+      modal.innerHTML = `<div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:920px;width:100%;padding:18px;font-size:13px;">Loading ecosystem insights for ${aisheCode}...</div>`;
+
+      const [report] = await Promise.all([
+        fetch('/api/stakeholders/' + encodeURIComponent(aisheCode)).then(r => r.json()).catch(() => null),
+        getVerificationRuleData(),
+      ]);
+      if (!report || report.error || !report.college) {
+        modal.innerHTML = `<div style="background:var(--panel);color:var(--text);padding:18px;border-radius:10px">Failed to load stakeholder report. <button class="secondary" onclick="document.getElementById('stakeholderModal').style.display='none'">Close</button></div>`;
+        return;
+      }
+
+      const c = report.college;
+      const personas = Array.isArray(report.personas) ? report.personas : [];
+      const mergedHighlights = (report.detected_authorities || []).map(a => a.code);
+      const statusBadge = (st, vCount, tCount) => {
+        const countTxt = tCount ? ` (${vCount || 0}/${tCount})` : '';
+        if (st === 'VERIFIED') return `<span class="badge approved" style="color:#0f172a;font-weight:700">✅ All Verified${countTxt}</span>`;
+        if (st === 'WARNING') return `<span class="badge not_found" style="color:#0f172a;font-weight:700">🚩 Attention / Warning</span>`;
+        if (st === 'PARTIAL') return `<span class="badge" style="background:var(--accent);color:#0f172a;font-weight:700">⚠️ Partially Verified${countTxt}</span>`;
+        return `<span class="badge needs_review" style="color:#0f172a;font-weight:700">⚠️ Needs Action${countTxt}</span>`;
+      };
+      const checkBadge = (st) => {
+        if (st === 'VERIFIED') return '<span class="badge approved">✅ Verified</span>';
+        if (st === 'WARNING') return '<span class="badge not_found">🚩 Warning</span>';
+        if (st === 'MANUAL_CHECK') return '<span class="badge needs_review">📋 Manual Check</span>';
+        return '<span class="badge needs_review">⚠️ Needs Action</span>';
+      };
+
+      modal.innerHTML = `
+        <div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:960px;width:100%;max-height:90vh;overflow:auto;padding:18px;font-size:13px;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+            <div>
+              <h3 style="margin:0">🌐 Higher Education Ecosystem — Role Lenses</h3>
+              <div style="font-size:12px;color:var(--muted);margin-top:3px"><b>${c.clean_name}</b> (${c.aishe_code}) · ${c.district || 'N/A'}, ${c.state}</div>
+            </div>
+            <button class="secondary" onclick="document.getElementById('stakeholderModal').style.display='none'">✕ Close</button>
+          </div>
+
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin:12px 0">
+            ${personas.map(p => {
+              const ins = p.insights || {};
+              const countTag = ins.total_count ? ` (${ins.verified_count || 0}/${ins.total_count})` : '';
+              return `
+                <button class="stakeholder-tab-btn" data-persona="${p.id}" onclick="selectStakeholderPersona('${p.id}')" style="padding:6px 10px;font-size:11.5px;border-radius:6px;border:1px solid var(--border);cursor:pointer;font-weight:600">
+                  ${p.label}${countTag}
+                </button>`;
+            }).join('')}
+          </div>
+
+          ${personas.map(p => {
+            const ins = p.insights || {};
+            const checks = Array.isArray(ins.source_checks) ? ins.source_checks : [];
+            return `
+              <div class="stakeholder-panel" data-persona="${p.id}" style="display:none;padding:12px;background:var(--bg);border:1px solid var(--border);border-radius:8px">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+                  <div style="font-size:12px;color:var(--muted)"><b>Roles:</b> ${(p.roles || []).join(' · ')}</div>
+                  ${statusBadge(ins.status, ins.verified_count, ins.total_count)}
+                </div>
+
+                <div style="margin-top:10px;font-size:12px;font-weight:700;color:#0f172a">Per-Source Verification Status</div>
+                <div style="display:flex;flex-direction:column;gap:6px;margin:6px 0 10px 0">
+                  ${checks.map(chk => `
+                    <div style="padding:7px 9px;background:var(--panel);border:1px solid var(--border);border-radius:6px">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+                        <b style="font-size:11.5px">${chk.source}</b>
+                        <div style="display:flex;gap:6px;align-items:center">
+                          ${checkBadge(chk.status)}
+                          <button class="secondary" style="padding:2px 7px;font-size:10.5px" onclick="toggleContributeForm('${p.id}', '${chk.source.replace(/'/g, "\\'")}')">📤 Contribute & Verify</button>
+                        </div>
+                      </div>
+                      <div style="font-size:11.5px;color:#cbd5e1;margin-top:3px">${chk.detail}</div>
+                      ${chk.proof ? `
+                        <div style="font-size:10.5px;color:#94a3b8;margin-top:3px">
+                          <b>Source:</b> ${chk.proof.source || chk.source}${chk.proof.verified_at ? ` · <b>Verified at:</b> ${String(chk.proof.verified_at).replace('T', ' ').slice(0, 19)}` : ''}
+                          ${chk.proof.pdf_url ? ` · <a href="${chk.proof.pdf_url}" target="_blank" rel="noopener noreferrer" style="color:#34d399;font-weight:600">PDF Proof ↗</a>` : ''}
+                          ${chk.proof.portal_url ? ` · <a href="${chk.proof.portal_url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">${chk.status === 'VERIFIED' ? 'Official Source ↗' : 'Verify on Portal ↗'}</a>` : ''}
+                        </div>` : ''}
+                      <div id="contrib_${p.id}_${chk.source.replace(/[^a-zA-Z0-9_]/g, '_')}" style="display:none;margin-top:8px;padding:8px;background:var(--bg);border:1px dashed var(--accent);border-radius:6px">
+                        <div style="font-size:11px;font-weight:600;margin-bottom:6px;color:#38bdf8">Submit Official Verification Proof (Pending Admin HIL Approval)</div>
+                        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:6px">
+                          <select class="contrib-role" style="font-size:11px;padding:4px">
+                            <option value="Student">Student</option>
+                            <option value="Parent">Parent</option>
+                            <option value="Alumni">Alumni</option>
+                            <option value="Faculty / Staff">Faculty / Staff</option>
+                            <option value="Admin / Registrar">College Admin / Registrar</option>
+                          </select>
+                          <input class="contrib-name" placeholder="Your Name (optional)" style="font-size:11px;padding:4px" />
+                          <input class="contrib-value" placeholder="Verified finding (e.g. Approved 2026-27)" style="font-size:11px;padding:4px" />
+                          <input class="contrib-url" placeholder="Official source URL (https://...)" value="${chk.proof?.portal_url || ''}" style="font-size:11px;padding:4px" />
+                          <input class="contrib-file" type="file" accept=".png,.jpg,.jpeg,.webp,.pdf" style="font-size:11px;padding:3px" />
+                          <button class="ok" style="font-size:11px;padding:4px 8px" onclick="submitCommunityVerification('${c.aishe_code}', '${p.id}', '${chk.source.replace(/'/g, "\\'")}', this)">Submit for HIL Review</button>
+                        </div>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+
+                <div style="font-size:12px;font-weight:600;color:#cbd5e1">Day-to-Day Workflows</div>
+                <ul style="margin:4px 0 10px 18px;padding:0;font-size:11.5px;line-height:1.45;color:var(--muted)">
+                  ${(p.daily_use_cases || []).map(u => `<li>${u}</li>`).join('')}
+                </ul>
+                ${p.id === 'students_parents_alumni' ? `
+                  ${renderAutomatedParentScorecard(report)}
+                ` : ''}
+
+                ${(ins.links && ins.links.length) ? `
+                  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
+                    ${ins.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" style="font-size:11.5px;color:var(--accent);text-decoration:none">${l.label} ↗</a>`).join('')}
+                  </div>` : ''}
+              </div>`;
+          }).join('')}
+        </div>`;
+
+      selectStakeholderPersona(defaultPersona);
+    }
+
+    function toggleContributeForm(personaId, sourceCode) {
+      const id = `contrib_${personaId}_${String(sourceCode).replace(/[^a-zA-Z0-9_]/g, '_')}`;
+      const el = document.getElementById(id);
+      if (el) el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    }
+
+    async function submitCommunityVerification(aisheCode, personaId, rawSourceCode, btn) {
+      const box = btn.closest('div[id^="contrib_"]');
+      const role = box.querySelector('.contrib-role').value;
+      const name = box.querySelector('.contrib-name').value.trim();
+      const val = box.querySelector('.contrib-value').value.trim();
+      const srcUrl = box.querySelector('.contrib-url').value.trim();
+      const fileInput = box.querySelector('.contrib-file');
+      const sourceCode = String(rawSourceCode).split(',')[0].trim();
+
+      if (!val || !srcUrl) {
+        toast('Please enter the verified finding and official source URL');
+        return;
+      }
+
+      let filePayload = {};
+      if (fileInput && fileInput.files && fileInput.files[0]) {
+        const f = fileInput.files[0];
+        const b64 = await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(reader.result);
+          reader.onerror = reject;
+          reader.readAsDataURL(f);
+        });
+        filePayload = { file_name: f.name, file_mime: f.type, file_base64: b64 };
+      }
+
+      const res = await fetch('/api/verifications/contribute', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          aishe_code: aisheCode,
+          source_code: sourceCode,
+          contributor_role: role,
+          contributor_name: name,
+          submitted_value: val,
+          source_url: srcUrl,
+          ...filePayload,
+        }),
+      }).then(r => r.json());
+
+      if (res.ok) {
+        toast('Submitted! Pending Admin HIL approval.');
+        openStakeholderModal(aisheCode, personaId);
+      } else {
+        toast(res.error || 'Submission failed');
+      }
+    }
+
+    function filterDataSourcesGuide(query) {
+      const q = String(query || '').trim().toLowerCase();
+      document.querySelectorAll('.data-source-guide-card').forEach(card => {
+        const hay = (card.getAttribute('data-search') || '').toLowerCase();
+        card.style.display = !q || hay.includes(q) ? 'block' : 'none';
+      });
+    }
+
+    async function openDataSourcesGuideModal() {
+      let modal = document.getElementById('dataSourcesModal');
+      if (!modal) {
+        modal = document.createElement('div');
+        modal.id = 'dataSourcesModal';
+        modal.style.cssText = 'position:fixed;inset:0;background:rgba(2,6,23,0.78);z-index:10002;display:flex;align-items:center;justify-content:center;padding:16px;';
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) modal.style.display = 'none';
+        });
+        document.body.appendChild(modal);
+      }
+      modal.style.display = 'flex';
+      modal.innerHTML = `<div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:940px;width:100%;padding:18px;font-size:13px;">Loading 22 Data Sources Guide...</div>`;
+
+      const playbook = await fetch('/api/stakeholders/playbook').then(r => r.json()).catch(() => null);
+      const sources = (playbook && Array.isArray(playbook.data_sources)) ? playbook.data_sources : [];
+      if (!sources.length) {
+        modal.innerHTML = `<div style="background:var(--panel);color:var(--text);padding:18px;border-radius:10px">Failed to load data sources guide. <button class="secondary" onclick="document.getElementById('dataSourcesModal').style.display='none'">Close</button></div>`;
+        return;
+      }
+
+      modal.innerHTML = `
+        <div style="background:var(--panel);color:var(--text);border:1px solid var(--border);border-radius:10px;max-width:940px;width:100%;max-height:90vh;overflow:auto;padding:18px;font-size:13px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <div>
+              <h3 style="margin:0">📚 Step-by-Step Guide: All 22 Ecosystem Data Sources</h3>
+              <div style="font-size:11.5px;color:var(--muted);margin-top:2px">For Students, Faculty, Placement, Registrar, CoE, HR, Facilities, ICC, Security & Leadership</div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <input type="text" placeholder="Filter source, code, field, or pipeline..." oninput="filterDataSourcesGuide(this.value)" style="font-size:11.5px;padding:5px 8px;min-width:240px" />
+              <button class="secondary" onclick="document.getElementById('dataSourcesModal').style.display='none'">✕ Close</button>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(390px,1fr));gap:10px;margin-top:12px">
+            ${sources.map(s => {
+              const hay = `${s.code} ${s.category} ${s.name} ${s.domain} ${s.pipeline} ${(s.valuable_fields || []).join(' ')}`;
+              return `
+                <div class="data-source-guide-card" data-search="${hay.replace(/"/g, '&quot;')}" style="padding:10px 12px;background:var(--bg);border:1px solid var(--border);border-radius:8px">
+                  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px">
+                    <div>
+                      <span style="font-size:10px;color:#38bdf8;font-weight:700">#${s.number} · ${s.category} · ${s.code}</span>
+                      <div style="font-weight:700;font-size:12.5px;margin-top:2px">${s.name}</div>
+                    </div>
+                    ${s.url ? `<a href="${s.url}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-size:11px;white-space:nowrap;text-decoration:none">${s.domain} ↗</a>` : `<span style="font-size:11px;color:var(--muted)">${s.domain}</span>`}
+                  </div>
+                  <div style="font-size:11px;color:#94a3b8;margin-top:4px"><b>Ingestion / Pipeline:</b> ${s.pipeline}</div>
+                  <div style="font-size:11px;font-weight:600;color:#fbbf24;margin-top:6px">Valuable Fields Retrieved:</div>
+                  <div style="font-size:11px;color:#cbd5e1;margin-top:2px">${(s.valuable_fields || []).join(' · ')}</div>
+                  <div style="font-size:11px;font-weight:600;color:#38bdf8;margin-top:6px">Step-by-Step How to Check / Retrieve:</div>
+                  <ol style="margin:3px 0 0 16px;padding:0;font-size:11px;line-height:1.45">
+                    ${(s.how_to_check_steps || []).map(st => `<li>${st}</li>`).join('')}
+                  </ol>
+                </div>`;
+            }).join('')}
+          </div>
+        </div>`;
+    }
+
+    async function discoverGovernance(aishe, docType) {
+      toast(`Scanning website for ${docType}...`);
+      const res = await fetch('/api/governance/discover', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ aishe_code: aishe, doc_type: docType })
+      }).then(r => r.json());
+      if (res.ok) {
+        toast(`Scan finished: ${res.result?.status || 'done'}`);
+        openGovernanceModal(aishe);
+        loadMapData();
+      } else {
+        toast(res.error || 'Discovery failed');
+      }
+    }
+
+    async function uploadGovernancePdf(aishe, input) {
+      const file = input.files?.[0];
+      if (!file) return;
+      const docType = document.getElementById('govUploadType')?.value || 'AICTE_MD';
+      const reader = new FileReader();
+      reader.onload = async () => {
+        const base64 = String(reader.result).split(',')[1];
+        toast('Parsing uploaded PDF...');
+        const res = await fetch('/api/governance/upload-pdf', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ aishe_code: aishe, doc_type: docType, filename: file.name, base64 })
+        }).then(r => r.json());
+        if (res.ok) {
+          toast('PDF parsed and saved!');
+          openGovernanceModal(aishe);
+          loadMapData();
+        } else {
+          toast(res.error || 'PDF parse failed');
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    async function saveGovernanceHil(aishe) {
+      const payload = {
+        aishe_code: aishe,
+        entity_name: document.getElementById('govEntityName').value,
+        entity_type: document.getElementById('govEntityType').value,
+        registration_number: document.getElementById('govRegNo').value,
+        registration_date: document.getElementById('govRegDate').value,
+        state_act_name: document.getElementById('govStateAct').value,
+        darpan_id: document.getElementById('govDarpanId').value,
+        tax_exempt_12a: document.getElementById('gov12a').value,
+        tax_exempt_80g: document.getElementById('gov80g').value,
+      };
+      const res = await fetch('/api/governance/verify', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(r => r.json());
+      if (res.ok) {
+        toast('Governance record saved!');
+        openGovernanceModal(aishe);
+        loadMapData();
+      } else {
+        toast(res.error || 'Save failed');
+      }
+    }
+
     async function bootstrap() {
       const savedTheme = localStorage.getItem('atlas_theme') || 'dark';
       try {
@@ -1038,6 +1845,31 @@
       }
       applyTheme(savedTheme);
       await loadStatsAndFilters();
+
+      // Default to Near Me (Within 50 km) if location is enabled; otherwise fall back to All India (All Distances) + NAAC A++
+      const radSel = document.getElementById('radiusSelect');
+      if (navigator.geolocation) {
+        const gotLoc = await new Promise((resolve) => {
+          navigator.geolocation.getCurrentPosition(
+            (pos) => {
+              userLocation = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+              if (radSel) radSel.value = '50';
+              resolve(true);
+            },
+            () => resolve(false),
+            { enableHighAccuracy: false, timeout: 5000, maximumAge: 60000 }
+          );
+        });
+        if (!gotLoc) {
+          userLocation = null;
+          if (radSel) radSel.value = '';
+          toast('Location disabled — showing All India (NAAC A++)');
+        }
+      } else {
+        userLocation = null;
+        if (radSel) radSel.value = '';
+      }
+
       await loadMapData();
     }
 

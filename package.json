@@ -9,6 +9,13 @@
     "recheck": "node src/pipeline/recheck_review.js",
     "sync-nirf": "node src/pipeline/sync_nirf.js",
     "import-naac": "node src/pipeline/import_naac.js",
+    "import-councils": "node src/pipeline/import_council_approvals.js",
+    "sync-portals": "node src/pipeline/sync_all_portals.js",
+    "sync-fake-univs": "node src/pipeline/sync_ugc_fake_universities.js",
+    "seed-governance": "node src/pipeline/seed_governance.js",
+    "sync-aicte": "node src/pipeline/sync_aicte_disclosure.js",
+    "sync-private-univs": "node src/pipeline/sync_private_universities.js",
+    "sync-naac-ssr": "node src/pipeline/sync_naac_ssr.js",
     "triage": "node src/pipeline/triage.js",
     "export": "node src/pipeline/export_mymaps.js",
     "serve": "node src/server/server.js",
@@ -20,6 +27,7 @@
   "license": "ISC",
   "description": "Pragya Amudham AI (PA AI) — Higher Education Atlas, Geocoder, HIL Review & Accreditation Pipeline",
   "dependencies": {
+    "pdf-parse": "^2.4.5",
     "xlsx": "^0.18.5"
   }
 }
